@@ -191,7 +191,7 @@
                     "description": "Conception d'APIs, de services et d'applications web typées sur infrastructure cloud.",
                     "topics": [
                         "APIs et intégration de services",
-                        "TypeScript et Node.js",
+                        "TypeScript, Node.js et Python",
                         "SQL et modélisation de données",
                         "Infrastructure cloud (AWS)",
                         "Tests et CI/CD"
@@ -356,11 +356,7 @@
         "companies_across_regions": "Marchés et portée internationale",
         "companies_and_countries_lived_in": "Pays où j'ai vécu, travaillé et étudié",
         "academic_foundation": "Niveau d'études et certifications vérifiées appuyant l'exécution technique.",
-        "countries": [
-            "Venezuela",
-            "Argentine",
-            "Espagne"
-        ],
+        "countries": ["Venezuela", "Argentine", "Espagne"],
         "full_countries": [
             "Venezuela",
             "Argentine",

@@ -191,7 +191,7 @@
                     "description": "Building APIs, services, and type-safe web applications on cloud infrastructure.",
                     "topics": [
                         "APIs & service integration",
-                        "TypeScript & Node.js",
+                        "TypeScript, Node.js & Python",
                         "SQL & data modeling",
                         "Cloud infrastructure (AWS)",
                         "Testing & CI/CD"
@@ -356,11 +356,7 @@
         "companies_across_regions": "International Reach & Markets",
         "companies_and_countries_lived_in": "Countries Lived, Worked, and Studied in",
         "academic_foundation": "Level of formal education and verified credentials supporting technical execution.",
-        "countries": [
-            "Venezuela",
-            "Argentina",
-            "Spain"
-        ],
+        "countries": ["Venezuela", "Argentina", "Spain"],
         "full_countries": [
             "Venezuela",
             "Argentina",
