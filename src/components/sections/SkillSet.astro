@@ -27,8 +27,11 @@ const stylesMap: Record<string, StyleItem> = {
   product: { text: 'text-cyan-400', bg: 'bg-cyan-500/40' },
   coding: { text: 'text-fuchsia-400', bg: 'bg-fuchsia-500/40' },
   data: { text: 'text-emerald-400', bg: 'bg-emerald-500/40' },
+  systems: { text: 'text-emerald-400', bg: 'bg-emerald-500/40' },
   ai: { text: 'text-violet-400', bg: 'bg-violet-500/40' }
 };
+
+const svgConnectorYPositions = [45, 120, 195, 275];
 
 const skills = section_about.expertise.subjects.map((subject) => {
   const key = subject.category.toLowerCase();
@@ -69,10 +72,15 @@ const skills = section_about.expertise.subjects.map((subject) => {
       </div>
       <svg class="absolute inset-0 w-full h-full pointer-events-none z-0 hidden md:block" viewBox="0 0 896 320" preserveAspectRatio="none">
         <g fill="none" class="graph-lines">
-          <path d="M 120,160 L 140,160 C 165,160 165,45 225,45" class="laser-path line-product"></path>
-          <path d="M 120,160 L 140,160 C 165,160 165,120 225,120" class="laser-path line-coding"></path>
-          <path d="M 120,160 L 140,160 C 165,160 165,195 225,195" class="laser-path line-data"></path>
-          <path d="M 120,160 L 140,160 C 165,160 165,275 225,275" class="laser-path line-ai"></path>
+          {skills.map((skill, index) => {
+            const targetY = svgConnectorYPositions[index] ?? 160;
+            return (
+              <path
+                d={`M 120,160 L 140,160 C 165,160 165,${targetY} 225,${targetY}`}
+                class={`laser-path line-${skill.id}`}
+              />
+            );
+          })}
         </g>
       </svg>
       <div class="w-full md:w-4/5 flex flex-col md:flex-row gap-6 items-stretch relative">
@@ -354,7 +362,8 @@ const skills = section_about.expertise.subjects.map((subject) => {
     --pillar-accent-border: rgba(192, 38, 211, 0.32);
   }
 
-  .pilar-data {
+  .pilar-data,
+  .pilar-systems {
     --pillar-accent: #059669;
     --pillar-label-color: #047857;
     --pillar-accent-border: rgba(5, 150, 105, 0.34);
@@ -382,7 +391,8 @@ const skills = section_about.expertise.subjects.map((subject) => {
     --pillar-label-color: #e879f9;
   }
 
-  :global(html[data-theme="dark"]) .pilar-data {
+  :global(html[data-theme="dark"]) .pilar-data,
+  :global(html[data-theme="dark"]) .pilar-systems {
     --pillar-label-color: #34d399;
   }
 
@@ -434,7 +444,8 @@ const skills = section_about.expertise.subjects.map((subject) => {
 
   .topics-product { border-color: rgba(56, 189, 248, 0.52); }
   .topics-coding { border-color: rgba(244, 114, 182, 0.52); }
-  .topics-data { border-color: rgba(52, 211, 153, 0.52); }
+  .topics-data,
+  .topics-systems { border-color: rgba(52, 211, 153, 0.52); }
   .topics-ai { border-color: rgba(192, 132, 252, 0.52); }
 
   .topic-pill {
@@ -466,7 +477,8 @@ const skills = section_about.expertise.subjects.map((subject) => {
 
   svg .line-product { stroke: #0284c7 !important; opacity: 0.55 !important; }
   svg .line-coding { stroke: #c026d3 !important; opacity: 0.55 !important; }
-  svg .line-data { stroke: #059669 !important; opacity: 0.55 !important; }
+  svg .line-data,
+  svg .line-systems { stroke: #059669 !important; opacity: 0.55 !important; }
   svg .line-ai { stroke: #7c3aed !important; opacity: 0.55 !important; }
 
   /* Atenúa las líneas inactivas en hover */
@@ -494,7 +506,8 @@ const skills = section_about.expertise.subjects.map((subject) => {
     animation: laserStream 1.4s linear infinite !important;
   }
 
-  .group-main:has(.pilar-data:hover) svg .line-data { 
+  .group-main:has(.pilar-data:hover) svg .line-data,
+  .group-main:has(.pilar-systems:hover) svg .line-systems { 
     stroke: #059669 !important;
     filter: drop-shadow(0 0 2px rgba(5, 150, 105, 0.4)) !important;
     opacity: 1 !important;
@@ -521,7 +534,8 @@ const skills = section_about.expertise.subjects.map((subject) => {
     stroke: #f472b6 !important; 
     filter: drop-shadow(0 0 3px rgba(244, 114, 182, 0.5)) !important;
   }
-  html[data-theme="dark"] .group-main:has(.pilar-data:hover) svg .line-data { 
+  html[data-theme="dark"] .group-main:has(.pilar-data:hover) svg .line-data,
+  html[data-theme="dark"] .group-main:has(.pilar-systems:hover) svg .line-systems { 
     stroke: #34d399 !important; 
     filter: drop-shadow(0 0 3px rgba(52, 211, 153, 0.5)) !important;
   }
@@ -534,6 +548,7 @@ const skills = section_about.expertise.subjects.map((subject) => {
   .group-main:has(.pilar-product:hover) .topics-product,
   .group-main:has(.pilar-coding:hover) .topics-coding,
   .group-main:has(.pilar-data:hover) .topics-data,
+  .group-main:has(.pilar-systems:hover) .topics-systems,
   .group-main:has(.pilar-ai:hover) .topics-ai {
     display: flex !important;
     opacity: 1 !important;
@@ -548,6 +563,7 @@ const skills = section_about.expertise.subjects.map((subject) => {
   .group-main:has(.pilar-product:hover) .vshape-target,
   .group-main:has(.pilar-coding:hover) .vshape-target,
   .group-main:has(.pilar-data:hover) .vshape-target,
+  .group-main:has(.pilar-systems:hover) .vshape-target,
   .group-main:has(.pilar-ai:hover) .vshape-target { 
     background-color: rgba(2, 132, 199, 0.1);
     border-color: #0284c7;
@@ -558,7 +574,8 @@ const skills = section_about.expertise.subjects.map((subject) => {
     border-color: #c026d3;
   }
 
-  .group-main:has(.pilar-data:hover) .vshape-target {
+  .group-main:has(.pilar-data:hover) .vshape-target,
+  .group-main:has(.pilar-systems:hover) .vshape-target {
     background-color: rgba(5, 150, 105, 0.1);
     border-color: #059669;
   }
@@ -574,59 +591,70 @@ const skills = section_about.expertise.subjects.map((subject) => {
 
   .group-main:has(.pilar-product:hover) .vshape-target { border-color: #38bdf8 !important; box-shadow: 0 0 20px rgba(2, 132, 199, 0.4) !important; }
   .group-main:has(.pilar-coding:hover) .vshape-target { border-color: #f472b6 !important; box-shadow: 0 0 20px rgba(192, 38, 211, 0.4) !important; }
-  .group-main:has(.pilar-data:hover) .vshape-target { border-color: #34d399 !important; box-shadow: 0 0 20px rgba(5, 150, 105, 0.4) !important; }
+  .group-main:has(.pilar-data:hover) .vshape-target,
+  .group-main:has(.pilar-systems:hover) .vshape-target { border-color: #34d399 !important; box-shadow: 0 0 20px rgba(5, 150, 105, 0.4) !important; }
   .group-main:has(.pilar-ai:hover) .vshape-target { border-color: #c084fc !important; box-shadow: 0 0 20px rgba(124, 58, 237, 0.4) !important; }
 
   html[data-theme="dark"] .group-main:has(.pilar-product:hover) .vshape-target { border-color: #38bdf8 !important; box-shadow: 0 0 20px rgba(56, 189, 248, 0.4) !important; }
   html[data-theme="dark"] .group-main:has(.pilar-coding:hover) .vshape-target { border-color: #f472b6 !important; box-shadow: 0 0 20px rgba(244, 114, 182, 0.4) !important; }
-  html[data-theme="dark"] .group-main:has(.pilar-data:hover) .vshape-target { border-color: #34d399 !important; box-shadow: 0 0 20px rgba(52, 211, 153, 0.4) !important; }
+  html[data-theme="dark"] .group-main:has(.pilar-data:hover) .vshape-target,
+  html[data-theme="dark"] .group-main:has(.pilar-systems:hover) .vshape-target { border-color: #34d399 !important; box-shadow: 0 0 20px rgba(52, 211, 153, 0.4) !important; }
   html[data-theme="dark"] .group-main:has(.pilar-ai:hover) .vshape-target { border-color: #c084fc !important; box-shadow: 0 0 20px rgba(192, 132, 252, 0.4) !important; }
 
   .group-main:has(.pilar-product:hover) .vshape-text { color: #38bdf8 !important; }
   .group-main:has(.pilar-coding:hover) .vshape-text { color: #f472b6 !important; }
-  .group-main:has(.pilar-data:hover) .vshape-text { color: #34d399 !important; }
+  .group-main:has(.pilar-data:hover) .vshape-text,
+  .group-main:has(.pilar-systems:hover) .vshape-text { color: #34d399 !important; }
   .group-main:has(.pilar-ai:hover) .vshape-text { color: #c084fc !important; }
 
   html[data-theme="dark"] .group-main:has(.pilar-product:hover) .vshape-text { color: #38bdf8 !important; }
   html[data-theme="dark"] .group-main:has(.pilar-coding:hover) .vshape-text { color: #f472b6 !important; }
-  html[data-theme="dark"] .group-main:has(.pilar-data:hover) .vshape-text { color: #34d399 !important; }
+  html[data-theme="dark"] .group-main:has(.pilar-data:hover) .vshape-text,
+  html[data-theme="dark"] .group-main:has(.pilar-systems:hover) .vshape-text { color: #34d399 !important; }
   html[data-theme="dark"] .group-main:has(.pilar-ai:hover) .vshape-text { color: #c084fc !important; }
 
   .pilar-product:hover { background-color: color-mix(in srgb, var(--color-base-100) 92%, #0284c7); }
   .pilar-coding:hover { background-color: color-mix(in srgb, var(--color-base-100) 92%, #c026d3); }
-  .pilar-data:hover { background-color: color-mix(in srgb, var(--color-base-100) 92%, #059669); }
+  .pilar-data:hover,
+  .pilar-systems:hover { background-color: color-mix(in srgb, var(--color-base-100) 92%, #059669); }
   .pilar-ai:hover { background-color: color-mix(in srgb, var(--color-base-100) 92%, #7c3aed); }
 
   .pilar-product:hover { border-color: #0284c7 !important; box-shadow: 0 8px 22px -18px #0284c7 !important; }
   .pilar-coding:hover { border-color: #c026d3 !important; box-shadow: 0 8px 22px -18px #c026d3 !important; }
-  .pilar-data:hover { border-color: #059669 !important; box-shadow: 0 8px 22px -18px #059669 !important; }
+  .pilar-data:hover,
+  .pilar-systems:hover { border-color: #059669 !important; box-shadow: 0 8px 22px -18px #059669 !important; }
   .pilar-ai:hover { border-color: #7c3aed !important; box-shadow: 0 8px 22px -18px #7c3aed !important; }
 
   :global(html[data-theme="dark"]) .pilar-product:hover { background-color: #142638 !important; border-color: #38bdf8 !important; box-shadow: 0 8px 22px -18px #38bdf8 !important; }
   :global(html[data-theme="dark"]) .pilar-coding:hover { background-color: #2a1b30 !important; border-color: #f472b6 !important; box-shadow: 0 8px 22px -18px #f472b6 !important; }
-  :global(html[data-theme="dark"]) .pilar-data:hover { background-color: #142820 !important; border-color: #34d399 !important; box-shadow: 0 8px 22px -18px #34d399 !important; }
+  :global(html[data-theme="dark"]) .pilar-data:hover,
+  :global(html[data-theme="dark"]) .pilar-systems:hover { background-color: #142820 !important; border-color: #34d399 !important; box-shadow: 0 8px 22px -18px #34d399 !important; }
   :global(html[data-theme="dark"]) .pilar-ai:hover { background-color: #241b35 !important; border-color: #c084fc !important; box-shadow: 0 8px 22px -18px #c084fc !important; }
 
   .pilar-product:hover .pillar-name { color: #38bdf8 !important; }
   .pilar-coding:hover .pillar-name { color: #f472b6 !important; }
-  .pilar-data:hover .pillar-name { color: #34d399 !important; }
+  .pilar-data:hover .pillar-name,
+  .pilar-systems:hover .pillar-name { color: #34d399 !important; }
   .pilar-ai:hover .pillar-name { color: #c084fc !important; }
 
   html[data-theme="dark"] .pilar-product:hover .pillar-name { color: #38bdf8 !important; }
   html[data-theme="dark"] .pilar-coding:hover .pillar-name { color: #f472b6 !important; }
-  html[data-theme="dark"] .pilar-data:hover .pillar-name { color: #34d399 !important; }
+  html[data-theme="dark"] .pilar-data:hover .pillar-name,
+  html[data-theme="dark"] .pilar-systems:hover .pillar-name { color: #34d399 !important; }
   html[data-theme="dark"] .pilar-ai:hover .pillar-name { color: #c084fc !important; }
 
   /* Topic Pills Styling */
   .topic-pill--product { color: white; border-color: rgba(6, 182, 212, 1); background: rgba(6, 182, 212, 0.2); }
   .topic-pill--coding { color: white; border-color: rgba(219, 39, 119, 1); background: rgba(219, 39, 119, 0.2); }
-  .topic-pill--data { color: white; border-color: rgba(5, 150, 105, 1); background: rgba(5, 150, 105, 0.2); }
+  .topic-pill--data,
+  .topic-pill--systems { color: white; border-color: rgba(5, 150, 105, 1); background: rgba(5, 150, 105, 0.2); }
   .topic-pill--ai { color: white; border-color: rgba(124, 58, 237, 1); background: rgba(124, 58, 237, 0.2); }
 
-  :global(html[theme="dark"]) .topic-pill--product { color: #22d3ee; border-color: rgba(34, 211, 238, 0.5); background: rgba(34, 211, 238, 0.15); }
-  :global(html[theme="dark"]) .topic-pill--coding { color: #f472b6; border-color: rgba(244, 114, 182, 0.5); background: rgba(244, 114, 182, 0.15); }
-  :global(html[theme="dark"]) .topic-pill--data { color: #34d399; border-color: rgba(52, 211, 153, 0.5); background: rgba(52, 211, 153, 0.15); }
-  :global(html[theme="dark"]) .topic-pill--ai { color: #a78bfa; border-color: rgba(167, 139, 250, 0.5); background: rgba(167, 139, 250, 0.15); }
+  :global(html[data-theme="dark"]) .topic-pill--product { color: #22d3ee; border-color: rgba(34, 211, 238, 0.5); background: rgba(34, 211, 238, 0.15); }
+  :global(html[data-theme="dark"]) .topic-pill--coding { color: #f472b6; border-color: rgba(244, 114, 182, 0.5); background: rgba(244, 114, 182, 0.15); }
+  :global(html[data-theme="dark"]) .topic-pill--data,
+  :global(html[data-theme="dark"]) .topic-pill--systems { color: #34d399; border-color: rgba(52, 211, 153, 0.5); background: rgba(52, 211, 153, 0.15); }
+  :global(html[data-theme="dark"]) .topic-pill--ai { color: #a78bfa; border-color: rgba(167, 139, 250, 0.5); background: rgba(167, 139, 250, 0.15); }
 
   /* ==================== SCROLLBAR STYLES ==================== */
   .scrollbar-thin::-webkit-scrollbar {

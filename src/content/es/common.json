@@ -44,12 +44,12 @@
         "ai_prompt_system": "Eres un reclutador técnico experto y engineering manager que analiza el portafolio de un candidato.",
         "ai_prompt_context": "Estos son los datos de contexto del portafolio de Christian JTR.",
         "ai_prompt_read": "Lee el portafolio del candidato en {url}",
-        "ai_prompt_task": "Resume en 3 viñetas las fortalezas de ingeniería, los patrones de producción, el valor que puede aportar y el stack técnico para roles de ingeniería. Lista los roles para los que encaja y por qué.",
+        "ai_prompt_task": "Resume en 3 viñetas las fortalezas de ingeniería, los patrones de producción, el valor que puede aportar y el stack técnico para roles de ingeniería de soluciones y roles técnicos. Lista los roles para los que encaja y por qué.",
         "details_on_linkedin": "Historial educativo disponible en LinkedIn"
     },
     "open_graph": {
         "title": "Christian José Torrealba Rondón",
-        "description": "Un sitio web personal para compartir mi trayectoria y mis experiencias profesionales"
+        "description": "Technical Solutions Engineer orientado a producto. Ingeniería, pensamiento sistémico, IA y negocio."
     },
     "header": {
         "languages_title": "Idiomas",
@@ -105,10 +105,10 @@
         "greeting": "Te doy la bienvenida, soy",
         "my_name": "Christian José Torrealba Rondón<span class='text-accent text-3xl'>.</span>",
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
-        "about_me_title": "Ingeniero de sistemas y producto que diseña y ejecuta aplicaciones web complejas, arquitecturas modernas y soluciones de IA orientadas a impacto de negocio.",
-        "about_me": "Colaboro con equipos de producto e ingeniería para transformar requisitos complejos en aplicaciones web escalables, combinando interfaces accesibles, arquitecturas tipadas, integraciones con IA y pruebas automatizadas que garantizan su fiabilidad.",
-        "systems_thinking_mindset": "Enfoque de Pensamiento Sistémico",
-        "summary": "Ingeniero con mentalidad de producto y formación en <strong>Ingeniería de Sistemas</strong>, conectando arquitectura web moderna, analítica e inteligencia artificial centradas en las personas.",
+        "about_me_title": "Ingeniero que entiende el negocio, diseña sistemas y construye lo que importa.",
+        "about_me": "Colaboro con equipos de producto e ingeniería para diseñar y entregar soluciones técnicas, desde APIs e integraciones hasta flujos de trabajo con IA, conectando necesidades de negocio con sistemas fiables y escalables.",
+        "systems_thinking_mindset": "Ingeniería de Soluciones Técnicas",
+        "summary": "Ingeniero con mentalidad de producto y formación en <strong>Ingeniería de Sistemas</strong>, conectando ejecución técnica, diseño de sistemas e IA para generar resultados de negocio.",
         "availability": "Abierto a oportunidades de reubicación y consultoría",
         "hobbies_title": "Aficiones",
         "hobbies": [
@@ -186,43 +186,15 @@
             "title": "Áreas en las que trabajo",
             "subjects": [
                 {
-                    "name": "Dirección de Producto y Estrategia",
-                    "category": "product",
-                    "description": "Convertir los requisitos de producto en decisiones de implementación.",
-                    "topics": [
-                        "Descubrimiento de producto con el equipo",
-                        "Redacción y división de requisitos",
-                        "Investigación tecnológica",
-                        "Marketing digital (formación y un certificado de Google)"
-                    ],
-                    "tools": [
-                        "Atlassian Suite (Jira, Confluence)",
-                        "Notion",
-                        "Linear",
-                        "Figma",
-                        "GitHub",
-                        "Segment",
-                        "Google Ads",
-                        "Amplitude",
-                        "Google Maps",
-                        "CESIUM",
-                        "Mapbox",
-                        "Sketch",
-                        "Zeplin",
-                        "Slack",
-                        "MS Teams",
-                        "BitBucket"
-                    ]
-                },
-                {
-                    "name": "Diseño de Soluciones y Aplicaciones Web",
+                    "name": "Ingeniería",
                     "category": "coding",
-                    "description": "Entrega de aplicaciones web, sistemas de diseño e infraestructura cloud.",
+                    "description": "Construcción de APIs, servicios y aplicaciones web tipadas sobre infraestructura cloud.",
                     "topics": [
-                        "Aplicaciones web y sistemas de diseño",
                         "APIs e integración de servicios",
-                        "Pruebas y automatización",
-                        "Entornos Cloud (AWS)"
+                        "TypeScript y Node.js",
+                        "SQL y modelado de datos",
+                        "Infraestructura cloud (AWS)",
+                        "Testing y CI/CD"
                     ],
                     "tools": [
                         "TypeScript",
@@ -230,65 +202,106 @@
                         "React",
                         "Next.js",
                         "Astro",
-                        "TailwindCSS",
-                        "Svelte Kit",
                         "Vue.js",
+                        "SvelteKit",
+                        "Tailwind CSS",
                         "Node.js",
                         "Express",
-                        "Nest.js",
-                        "ORMs (Sequelize, Drizzle, etc.)",
-                        "GraphQL",
-                        "Vitest",
-                        "Playwright",
-                        "Docker",
-                        "AWS (S3, CloudFront, EC2, X-Ray, CloudWatch)",
-                        "Grafana",
+                        "NestJS",
+                        "tRPC",
+                        "APIs REST y Webhooks",
+                        "OpenAPI / Swagger",
+                        "GraphQL / Apollo",
+                        "WebSockets / SignalR",
+                        "Zod",
+                        "TanStack Query",
+                        "PostgreSQL / MySQL / SQL Server",
+                        "Sequelize / Drizzle",
+                        "Vitest / Jest",
+                        "Playwright / Cypress",
+                        "Docker / NGINX",
+                        "AWS (EC2, S3, CloudFront, X-Ray, CloudWatch)",
+                        "Grafana / Sentry / Elastic",
+                        "CI/CD (GitHub Actions, Jenkins)",
+                        "Postman",
                         "Vercel"
                     ]
                 },
                 {
-                    "name": "Estrategia Basada en Datos e Insights",
-                    "category": "data",
-                    "description": "Diseño de arquitectura de datos y analítica para la toma de decisiones.",
+                    "name": "Pensamiento Sistémico",
+                    "category": "systems",
+                    "description": "Navegando restricciones, dependencias y decisiones arquitectónicas entre equipos y sistemas.",
                     "topics": [
-                        "Habilidades analíticas",
-                        "Modelado de ETL/ELT/DWH",
-                        "Limpieza y visualización de datos",
-                        "Cuadros de mando y reportes"
+                        "Diseño de integraciones",
+                        "Decisiones arquitectónicas",
+                        "Dependencias entre equipos",
+                        "Análisis de restricciones",
+                        "Investigación técnica"
                     ],
                     "tools": [
-                        "ETL/ELT/DWH",
-                        "SQL Server",
-                        "PostgreSQL",
-                        "MySQL",
-                        "Python",
-                        "PowerBI",
-                        "Tableau",
-                        "Google Analytics",
-                        "Microsoft SSAS/SSIS"
+                        "Diseño de Integraciones",
+                        "Decisiones Arquitectónicas",
+                        "Análisis de Restricciones y Cuellos de Botella",
+                        "Arquitectura Contract-First",
+                        "Mapeo de Dependencias",
+                        "Monorepos y Límites Modulares",
+                        "Flujos de Datos y Modelado ETL",
+                        "Flujos Event-Driven y Tiempo Real",
+                        "Observabilidad y Fiabilidad",
+                        "Diagramas de Sistemas y RFCs",
+                        "Análisis de Causa Raíz",
+                        "Alineación Técnica entre Equipos"
                     ]
                 },
                 {
-                    "name": "Ingeniería de IA y Automatización",
+                    "name": "IA y Automatización",
                     "category": "ai",
-                    "description": "Experimentación con LLMs, agentes y herramientas para desarrolladores.",
+                    "description": "Prototipado, validación y despliegue de flujos de trabajo con IA y agentes inteligentes.",
                     "topics": [
-                        "Herramientas para desarrolladores",
                         "Integración de LLMs",
-                        "Flujos de trabajo de IA",
+                        "Orquestación de agentes y MCPs",
                         "Automatización de procesos",
-                        "Agentic AI & MCPs"
+                        "Prototipado rápido",
+                        "Herramientas para desarrolladores"
                     ],
                     "tools": [
+                        "Claude / Anthropic API",
+                        "OpenAI / Modelos GPT",
+                        "Google Gemini",
+                        "MCP (Model Context Protocol)",
+                        "Agent Skills y Orquestación",
                         "Python",
                         "Opencode",
-                        "Grok / xAI",
                         "GitHub Copilot",
-                        "Google Gemini AI",
-                        "Claude / Anthropic API",
-                        "GPT models / OpenAI",
-                        "MCPs",
-                        "Orchestration of agents"
+                        "Dialogflow",
+                        "Prototipado Rápido (Webflow, Framer, Glide)"
+                    ]
+                },
+                {
+                    "name": "Producto y Negocio",
+                    "category": "product",
+                    "description": "Conectando discovery, necesidades del cliente y operaciones con resultados medibles.",
+                    "topics": [
+                        "Descubrimiento de producto",
+                        "Requisitos y priorización",
+                        "Operaciones con clientes",
+                        "Analítica y métricas",
+                        "Alineación con stakeholders"
+                    ],
+                    "tools": [
+                        "Product Discovery",
+                        "Linear",
+                        "Jira y Confluence",
+                        "Notion",
+                        "Figma",
+                        "Storybook",
+                        "Segment",
+                        "Amplitude",
+                        "Google Analytics",
+                        "Power BI",
+                        "Tableau",
+                        "Qlik Sense",
+                        "Mapbox / Google Maps"
                     ]
                 }
             ]
@@ -359,7 +372,7 @@
         "key_areas": [
             "Ingeniería de producto",
             "Desarrollo de software",
-            "Inteligencia de negocio"
+            "Soluciones técnicas"
         ],
         "key_studies": [
             "Tecnologías de la información y la comunicación",

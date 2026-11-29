@@ -56,7 +56,7 @@ const { common, experiences, studies } = Astro.props;
             <BadgeList
                 items={experiences.full_countries}
                 badgeClass="badge-soft badge-xs text-[11px]"
-                wrapperClass="my-3"
+                wrapperClass="my-2"
             />
         </div>
     </div>
@@ -66,7 +66,7 @@ const { common, experiences, studies } = Astro.props;
     @reference "@styles/global.css";
 
     .about-background {
-        @apply bg-base-100/70 border-neutral-200/80 relative grid grid-cols-1 sm:grid-cols-2 gap-6 p-5 sm:p-6 rounded-2xl border transition-all duration-300 text-neutral-900;
+        @apply bg-base-100/70 border-neutral-200/80 relative grid grid-cols-1 sm:grid-cols-2 gap-5 p-4 sm:p-5 rounded-2xl border transition-all duration-300 text-neutral-900;
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
         margin-top: 0;
     }

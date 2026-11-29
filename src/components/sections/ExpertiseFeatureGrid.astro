@@ -33,7 +33,7 @@ const { subjects } = Astro.props;
                         <div class="expertise-feature-card__icon">
                             {subject.category === 'product' && <RocketIcon width={28} height={28} />}
                             {subject.category === 'coding' && <CodeFileIcon width={28} height={28} />}
-                            {subject.category === 'data' && <MagicStickIcon width={28} height={28} />}
+                            {subject.category === 'systems' && <MagicStickIcon width={28} height={28} />}
                             {subject.category === 'ai' && <AiIcon width={28} height={28} />}
                         </div>
                         <div class="expertise-feature-card__chevron">
@@ -56,11 +56,11 @@ const { subjects } = Astro.props;
     @reference "@styles/global.css";
 
     .expertise-feature-grid {
-        @apply grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5;
+        @apply grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4;
     }
 
     .expertise-feature-card {
-        @apply bg-base-100/70 border-neutral-200/80 relative flex flex-col p-5 sm:p-6 rounded-2xl border transition-all duration-300 cursor-pointer text-neutral-900 h-full;
+        @apply bg-base-100/70 border-neutral-200/80 relative flex flex-col p-5 rounded-2xl border transition-all duration-300 cursor-pointer text-neutral-900 h-full;
         box-shadow: 0 1px 3px rgba(0,0,0,0.03);
     }
     html[data-theme="dark"] .expertise-feature-card {
@@ -79,7 +79,7 @@ const { subjects } = Astro.props;
     }
 
     .expertise-feature-card__header {
-        @apply flex items-center justify-between mb-4;
+        @apply flex items-center justify-between mb-3;
     }
 
     .expertise-feature-card__icon {
@@ -112,11 +112,11 @@ const { subjects } = Astro.props;
 
     @media (min-width: 640px) {
         .expertise-feature-card {
-            min-height: 12.5rem;
+            min-height: 10.25rem;
         }
 
         .expertise-feature-card__title {
-            min-height: 3rem;
+            min-height: 1.75rem;
             display: flex;
             align-items: flex-start;
         }
