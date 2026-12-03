@@ -13,7 +13,11 @@ const { headingTitle, headingClass, subtitle, headingLevel = 2, ...attributes } 
 
 <section {...attributes}>
     <div class="title-wrapper">
-        <slot name="beforeHeading"/>
+        {Astro.slots.has('beforeHeading') && (
+            <div class="section-illustration">
+                <slot name="beforeHeading" />
+            </div>
+        )}
         <div>
             {headingLevel === 1 ? (
                 <h1 class:list={[headingClass, 'section-heading']}>{headingTitle}</h1>
@@ -30,7 +34,18 @@ const { headingTitle, headingClass, subtitle, headingLevel = 2, ...attributes } 
     @reference "@styles/global.css";
 
     .title-wrapper {
-        @apply my-6 flex flex-col items-start gap-3 px-5 lg:flex-row lg:items-center lg:px-0;
+        @apply my-4 flex flex-col items-start gap-2 px-3 sm:my-6 sm:gap-3 sm:px-5 lg:flex-row lg:items-center lg:px-0;
+    }
+
+    .section-illustration {
+        @apply shrink-0;
+    }
+
+    @media (max-width: 639px) {
+        .section-illustration :global(svg) {
+            width: 3.5rem;
+            height: 3.5rem;
+        }
     }
 
     .section-heading {

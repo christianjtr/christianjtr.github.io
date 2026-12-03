@@ -25,7 +25,7 @@ const { data: projects } = projectData as { data: Project[] };
 const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
 ---
 
-<div class="bg-primary/5 py-10" id={header.main_sections[0].anchorId}>
+<div class="bg-primary/5 py-8 sm:py-10" id={header.main_sections[0].anchorId}>
     <Section headingTitle={section_projects.title} subtitle={section_projects.subtitle} headingLevel={1} class="container mx-auto px-1 lg:px-10">
         <Logo slot="beforeHeading" width={96} height={96} />
         <VerticalSpacer />
@@ -160,7 +160,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     :global(html[data-theme="dark"]) .primary-text { @apply text-accent; }
 
     .projects-layout {
-        @apply grid grid-cols-1 gap-6 px-2 md:px-10 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,0.32fr)] lg:items-start;
+        @apply grid grid-cols-1 gap-6 px-3 sm:px-5 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,0.32fr)] lg:items-start lg:px-10;
     }
     .projects-list { @apply order-2 min-w-0 lg:order-1; }
     .workcase-sidebar { @apply order-1 min-w-0 lg:sticky lg:top-24 lg:order-2; }
@@ -272,8 +272,8 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
         @apply h-full;
     }
 
-    .card-header { @apply flex flex-row items-start gap-5 p-6 md:p-8 select-none; }
-    .header-text-container { @apply flex min-w-0 grow flex-col gap-2.5 pr-6; }
+    .card-header { @apply flex flex-row items-start gap-3 p-4 sm:gap-5 sm:p-6 md:p-8 select-none; }
+    .header-text-container { @apply flex min-w-0 grow flex-col gap-2 pr-6 sm:gap-2.5; }
     .project-header-meta { @apply flex items-center justify-between gap-4; }
     .project-index {
         @apply shrink-0 font-mono text-sm font-semibold tracking-widest text-neutral-600 transition-colors duration-300;
@@ -293,7 +293,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     :global(html[data-theme="dark"]) .project-card:has(input:checked) .title { @apply text-accent; }
 
     .card-body {
-        @apply overflow-hidden pb-4 pl-5 pt-0 md:pl-20;
+        @apply overflow-hidden pb-4 pl-4 pr-3 pt-0 sm:pl-5 sm:pr-4 md:pl-20;
         min-height: 0;
         content-visibility: visible;
         visibility: visible;
