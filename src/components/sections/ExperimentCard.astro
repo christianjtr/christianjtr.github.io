@@ -1,0 +1,207 @@
+---
+import type { AboutMeData } from '@schemas/AboutMeSchema';
+import type { Experiment, ExperimentRole } from '@schemas/ExperimentSchema';
+import { BadgeList, LinkButton, Badge, AsyncImage } from '@components';
+import ExperimentAbstractModal from '@components/modals/ExperimentAbstractModal.astro';
+
+interface Props {
+    experiment: Experiment;
+    common: AboutMeData['common'];
+}
+
+const { experiment, common } = Astro.props;
+
+const roleIcons: Record<ExperimentRole, string> = {
+    Author: '🧑🏻‍💻',
+    Contributor: '🤝🏼'
+};
+
+const modalId = `experiment_modal_${experiment.id}`;
+---
+
+<div
+    class="card experiment-card"
+    data-topic={experiment.topic}
+    data-wip={experiment.isWIP ? 'true' : 'false'}
+>
+    <div class="experiment-image-wrap">
+        <figure class="experiment-image-stage">
+            <div class="experiment-image-frame">
+                <AsyncImage imagePath={experiment.image} title={experiment.title} loading="lazy" />
+            </div>
+        </figure>
+    </div>
+    <div class="experiment-card-content">
+        <div class="experiment-card-meta">
+            <Badge class="badge-sm badge-primary uppercase">{experiment.category}</Badge>
+            {experiment.year && <Badge class="badge-warning badge-sm font-semibold experiment-card-year">{experiment.year}</Badge>}
+        </div>
+        <div class="experiment-card-role">
+            <span class="text-xl">{roleIcons[experiment.role]}</span>
+            <span class="experiment-card-role-label">
+                {experiment.role === 'Author' ? common.author : common.contributor}
+            </span>
+            {experiment.isWIP && (
+                <span class="experiment-status">
+                    <span class="experiment-status-indicator" aria-hidden="true"></span>
+                    {common.in_progress}
+                </span>
+            )}
+        </div>
+        <h2 class="experiment-card-title">{experiment.title}</h2>
+        <div class="experiment-card-type">{experiment.type}</div>
+        <p class="experiment-card-description">{experiment.description}</p>
+        <div class="experiment-card-footer">
+            <BadgeList items={experiment.tags} badgeClass="font-semibold badge-soft text-[11px]" wrapperClass="experiment-card-tags" />
+            {(experiment.abstract || experiment.url) && (
+                <div class="experiment-card-actions" style={!experiment.abstract && 'justify-content: end'}>
+                    {experiment.abstract && (
+                        <button
+                            class="btn btn-ghost btn-xs experiment-abstract-action"
+                            onclick={`document.getElementById('${modalId}')?.showModal()`}
+                            aria-haspopup="dialog"
+                            aria-label={common.abstract}
+                        >
+                            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" class="h-3.5 w-3.5">
+                                <circle cx="10" cy="10" r="7.25" stroke="currentColor" stroke-width="1.5" />
+                                <path d="M10 9v4m0-6h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                            {common.abstract}
+                        </button>
+                    )}
+                    {experiment.url && (
+                        <LinkButton
+                            href={experiment.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn-circle btn-sm"
+                            displayDefaultIcon
+                            aria-label={`Open experiment: ${experiment.title}`}
+                            title={`Open experiment: ${experiment.title}`}
+                        >
+                            <span class="sr-only">Open experiment: {experiment.title}</span>
+                        </LinkButton>
+                    )}
+                </div>
+            )}
+        </div>
+    </div>
+    {experiment.abstract && <ExperimentAbstractModal text={experiment.abstract} title={experiment.title} modalId={modalId} />}
+</div>
+
+<style>
+    @reference "@styles/global.css";
+
+    .card {
+        @apply flex w-full flex-col overflow-hidden rounded-xl border border-neutral-200/70 bg-base-100 text-neutral-900 transition-colors duration-300;
+    }
+
+    .experiment-card[hidden] {
+        display: none;
+    }
+
+    .experiment-image-wrap {
+        @apply min-w-0 overflow-hidden border-b border-base-300/70 transition-colors duration-300;
+    }
+
+    .experiment-image-stage {
+        @apply relative m-0 w-full overflow-hidden px-3 py-5 md:px-4 md:py-6;
+        background-color: #fafafa;
+        background-image: radial-gradient(ellipse at 50% 50%, rgba(72,79,217,0.06), transparent 68%), linear-gradient(rgba(0,0,0,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.025) 1px, transparent 1px);
+        background-size: auto, 24px 24px, 24px 24px;
+    }
+
+    :global(html[data-theme="dark"]) .experiment-image-stage {
+        background-color: #0c101b;
+        background-image: radial-gradient(ellipse at 50% 50%, rgba(41,242,185,0.06), transparent 68%), linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+        background-size: auto, 24px 24px, 24px 24px;
+    }
+
+    .experiment-image-frame {
+        @apply relative z-0 block w-full overflow-hidden rounded-xl transition-transform duration-500;
+    }
+
+    :global(.experiment-image-frame img) {
+        @apply relative z-0 block h-auto w-full rounded-xl object-contain transition-transform duration-500;
+    }
+
+    .card:hover {
+        @apply border-primary;
+    }
+
+    html[data-theme="dark"] .card {
+        @apply border-neutral-800/80 bg-neutral-900 text-white;
+    }
+
+    html[data-theme="dark"] .card:hover {
+        @apply border-accent/75;
+    }
+
+    .experiment-card-content {
+        @apply flex min-w-0 flex-1 flex-col gap-3 p-4 sm:p-5;
+    }
+
+    .experiment-card-meta {
+        @apply flex items-center justify-between gap-2;
+    }
+
+    .experiment-card-year {
+        @apply font-mono tracking-wide;
+    }
+
+    .experiment-card-role {
+        @apply flex items-center gap-2 text-xs;
+    }
+
+    .experiment-status {
+        @apply ml-auto inline-flex items-center gap-1.5 text-[11px] font-semibold text-warning;
+    }
+
+    .experiment-status-indicator {
+        @apply h-1.5 w-1.5 rounded-full bg-warning;
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-warning) 16%, transparent);
+    }
+
+    .experiment-card-role-label {
+        @apply text-xs font-medium text-neutral-500 uppercase;
+    }
+
+    .experiment-card-title {
+        @apply m-0 text-lg font-semibold leading-snug transition-colors;
+    }
+
+    .experiment-card-type {
+        @apply text-sm font-semibold text-primary;
+    }
+
+    html[data-theme="dark"] .experiment-card-type {
+        @apply text-accent;
+    }
+
+    .experiment-card-description {
+        @apply m-0 text-sm leading-6 text-base-content;
+    }
+
+    .experiment-card-footer {
+        @apply mt-auto border-t border-base-300 pt-2.5;
+    }
+
+    :global(.experiment-card-tags) {
+        @apply w-full gap-2;
+    }
+
+    .experiment-card-actions {
+        @apply mt-3 flex items-center justify-between gap-2 border-t border-base-300/70 pt-2.5;
+    }
+
+    .experiment-abstract-action {
+        @apply gap-1.5;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .experiment-image-frame,
+        :global(.experiment-image-frame img) {
+            transition-duration: 0.01ms;
+        }
+    }
+</style>

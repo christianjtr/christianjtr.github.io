@@ -27,9 +27,9 @@
         "languages": "Idiomas",
         "countries": "Países",
         "degrees": "Títulos",
-        "filter_experience": "Filtrar proyectos",
+        "filter_experience": "Filtrar trabajos seleccionados",
         "filter_topics": "Temas",
-        "filter_wip": "Solo proyectos en curso (WIP)",
+        "filter_wip": "Solo en curso",
         "in_progress": "Trabajo en progreso",
         "reset_filters": "Limpiar filtros",
         "laboratory": "Laboratorio",
@@ -311,7 +311,7 @@
     },
     "section_experiments": {
         "title": "Selección de Trabajos",
-        "subtitle": "Trabajos de curso, prototipos y proyectos en curso"
+        "subtitle": "Una selección de productos, exploraciones técnicas y trabajos académicos"
     },
     "section_experiences": {
         "title": "Trayectoria",

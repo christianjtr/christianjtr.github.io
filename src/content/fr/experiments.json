@@ -41,7 +41,7 @@
         "url": "https://christianjtr.github.io/agent-orchestrator/",
         "isSandbox": false,
         "display": true,
-        "topic": "Logiciel et IA",
+        "topic": "IA et agents",
         "year": 2026
     },
     {
@@ -66,7 +66,7 @@
         "abstract": "Vitalscope est une page d’état et un tableau de bord auto-hébergés qui surveillent un site web et son backend depuis un seul écran. Il combine les contrôles de disponibilité, Google PageSpeed et les Web Vitals des utilisateurs, ainsi que les métriques de la passerelle : latence, trafic, erreurs, processeur, mémoire et disponibilité. Des agents navigateur et Node.js peuvent envoyer des métriques personnalisées via un point d’ingestion protégé par jeton, qui peut créer automatiquement des panneaux. Le projet est en développement et en phase de test.",
         "year": 2026,
         "isWIP": true,
-        "topic": "Données et analytique"
+        "topic": "Logiciels et API"
     },
     {
         "id": "experiment-manage-employees-dashboard",
@@ -90,7 +90,7 @@
         "abstract": "Ce tableau de bord de gestion des employés propose une interface centralisée pour administrer les dossiers du personnel et la structure des équipes. Il permet d'ajouter, de modifier, de rechercher et de filtrer les profils par département ou par rôle, avec une ergonomie pensée pour l'efficacité opérationnelle.",
         "year": 2026,
         "isWIP": false,
-        "topic": "Logiciel et IA"
+        "topic": "Logiciels et API"
     },
     {
         "id": "experiment-team-memory-health",
@@ -107,7 +107,7 @@
         "display": true,
         "year": 2026,
         "isWIP": true,
-        "topic": "Logiciel et IA"
+        "topic": "IA et agents"
     },
     {
         "id": "experiment-engram-semantic-cli",
@@ -130,7 +130,7 @@
         "display": true,
         "year": 2026,
         "isWIP": true,
-        "topic": "Données et analytique"
+        "topic": "IA et agents"
     },
     {
         "id": "experiment-type-safe-graphql-api",
@@ -153,7 +153,7 @@
         "display": true,
         "year": 2026,
         "isWIP": true,
-        "topic": "Logiciel et IA"
+        "topic": "Logiciels et API"
     },
     {
         "id": "experiment-cognitive-usability-tool",
@@ -214,7 +214,7 @@
         "url": "https://github.com/christianjtr/dynamic-pricing-calendar",
         "isSandbox": false,
         "display": true,
-        "topic": "Logiciel et IA"
+        "topic": "Logiciels et API"
     },
     {
         "id": "experiment-tv-movie-streaming-like-webapp",
@@ -234,7 +234,7 @@
         "url": "https://christianjtr.github.io/tv-app/",
         "isSandbox": false,
         "display": true,
-        "topic": "Logiciel et IA"
+        "topic": "Logiciels et API"
     },
     {
         "id": "experiment-healthy-culture-engineering-teams",
@@ -339,7 +339,7 @@
         "url": "https://christianjtr.github.io/svelte-pokedex-pwa/",
         "isSandbox": true,
         "display": true,
-        "topic": "Logiciel et IA"
+        "topic": "Logiciels et API"
     },
     {
         "id": "experiment-restaurant-browser-app",
@@ -380,6 +380,6 @@
         "url": "https://github.com/christianjtr/express-api-mongodb-docker-jest-supertest",
         "isSandbox": true,
         "display": true,
-        "topic": "Logiciel et IA"
+        "topic": "Logiciels et API"
     }
 ]

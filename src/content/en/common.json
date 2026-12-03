@@ -27,9 +27,9 @@
         "languages": "Languages",
         "countries": "Countries",
         "degrees": "Degrees",
-        "filter_experience": "Filter projects",
+        "filter_experience": "Filter selected works",
         "filter_topics": "Topics",
-        "filter_wip": "Work in progress only",
+        "filter_wip": "In progress only",
         "in_progress": "Work in progress",
         "reset_filters": "Reset filters",
         "laboratory": "Laboratory",
@@ -311,7 +311,7 @@
     },
     "section_experiments": {
         "title": "Selected Works",
-        "subtitle": "Course work, prototypes, and projects in progress"
+        "subtitle": "A selection of products, technical explorations, and academic work"
     },
     "section_experiences": {
         "title": "Background",
