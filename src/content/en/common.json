@@ -10,7 +10,7 @@
         "countries_worked_in": "Countries worked in",
         "companies_worked_for": "Companies worked for",
         "key_areas": "Key areas",
-        "interact_with": "Interact with the nodes to map the tech stack",
+        "interact_with": "Select an area to explore its tools and technologies",
         "key_contributions": "Key contributions",
         "close_dialog": "Close dialog",
         "ongoing": "Ongoing",
@@ -33,7 +33,7 @@
         "reset_filters": "Reset filters",
         "laboratory": "Laboratory",
         "project_result_title": "Key Outcomes",
-        "stack": "Tech Stack",
+        "stack": "Areas & tools",
         "abstract": "Project Abstract",
         "ai_button_text": "Feed to AI",
         "ai_copied_text": "Ready to paste",
@@ -335,7 +335,7 @@
     },
     "section_skills": {
         "title": "Work Ecosystem",
-        "subtitle": "Technologies and tools applied in professional and experimental projects"
+        "subtitle": "Areas of expertise, technologies, and tools applied in professional and experimental projects"
     },
     "section_credentials": {
         "title": "Certifications",

@@ -10,7 +10,7 @@
         "countries_worked_in": "Pays où j'ai travaillé",
         "companies_worked_for": "Entreprises pour lesquelles j'ai travaillé",
         "key_areas": "Domaines clés",
-        "interact_with": "Interagissez avec les nœuds pour voir le stack technologique",
+        "interact_with": "Sélectionnez un domaine pour découvrir ses outils et technologies",
         "key_contributions": "Contributions majeures",
         "close_dialog": "Fermer modal",
         "ongoing": "En cours",
@@ -33,7 +33,7 @@
         "reset_filters": "Réinitialiser les filtres",
         "laboratory": "Laboratoire",
         "project_result_title": "Résultats Clés",
-        "stack": "Stack technique",
+        "stack": "Domaines et outils",
         "abstract": "Résumé du Projet",
         "ai_button_text": "Envoyer à l'IA",
         "ai_copied_text": "Prêt à coller",
@@ -335,7 +335,7 @@
     },
     "section_skills": {
         "title": "Écosystème de Travail",
-        "subtitle": "Technologies et outils appliqués dans des projets professionnels et expérimentaux"
+        "subtitle": "Domaines d’expertise, technologies et outils appliqués à des projets professionnels et expérimentaux"
     },
     "section_credentials": {
         "title": "Certifications",
