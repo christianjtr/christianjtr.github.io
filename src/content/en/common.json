@@ -7,6 +7,7 @@
         "subjects": "Subjects",
         "showcased_at": "Showcased at",
         "view_more": "View more",
+        "view_live_site": "View live site",
         "countries_worked_in": "Countries worked in",
         "companies_worked_for": "Companies worked for",
         "key_areas": "Key areas",
@@ -49,7 +50,7 @@
     },
     "open_graph": {
         "title": "Christian José Torrealba Rondón",
-        "description": "Product-minded Technical Solutions Engineer. Engineering, systems thinking, AI, and business."
+        "description": "Product-minded engineer. Technical solutions, systems, and agentic AI."
     },
     "header": {
         "languages_title": "Languages",
@@ -105,10 +106,10 @@
         "greeting": "Welcome, I am",
         "my_name": "Christian José Torrealba Rondón<span class='text-accent text-3xl'>.</span>",
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
-        "about_me_title": "Engineer who understands the business, designs systems, and builds what matters.",
-        "about_me": "I partner with product and engineering teams to design and deliver technical solutions, from APIs and integrations to AI-driven workflows, connecting business needs with reliable, scalable systems.",
-        "systems_thinking_mindset": "Technical Solutions Engineering",
-        "summary": "Product-minded engineer with a <strong>Systems Engineering background</strong>, connecting engineering execution, systems design, and AI to deliver business outcomes.",
+        "about_me_title": "Connecting business, systems, and agentic AI to build useful solutions.",
+        "about_me": "I work with product and engineering teams to turn business needs into digital products, integrations, and agentic workflows, from solution definition through reliable delivery.",
+        "systems_thinking_mindset": "Product-Minded Engineer",
+        "summary": "Product-minded engineer with a <strong>Systems Engineering background</strong>. I turn business challenges into digital products, integrations, and agentic AI solutions.",
         "availability": "Open to relocation / consulting opportunities",
         "hobbies_title": "Hobbies",
         "hobbies": [
@@ -183,125 +184,88 @@
             }
         ],
         "expertise": {
-            "title": "Areas I work in",
+            "title": "Four pillars of my work",
             "subjects": [
                 {
-                    "name": "Engineering",
+                    "name": "Product Engineering",
                     "category": "coding",
-                    "description": "Building APIs, services, and type-safe web applications on cloud infrastructure.",
+                    "description": "Build apps and integrations around real user needs.",
                     "topics": [
-                        "APIs & service integration",
-                        "TypeScript, Node.js & Python",
-                        "SQL & data modeling",
-                        "Cloud infrastructure (AWS)",
-                        "Testing & CI/CD"
+                        "Web applications",
+                        "APIs and integrations",
+                        "Typed frontend and backend",
+                        "Data modeling",
+                        "Testing and delivery"
                     ],
                     "tools": [
                         "TypeScript",
-                        "JavaScript (ES6+)",
                         "React",
-                        "Next.js",
-                        "Astro",
-                        "Vue.js",
-                        "SvelteKit",
-                        "Tailwind CSS",
                         "Node.js",
-                        "Express",
-                        "NestJS",
-                        "tRPC",
-                        "RESTful APIs & Webhooks",
-                        "OpenAPI / Swagger",
-                        "GraphQL / Apollo",
-                        "WebSockets / SignalR",
-                        "Zod",
-                        "TanStack Query",
-                        "PostgreSQL / MySQL / SQL Server",
-                        "Sequelize / Drizzle",
-                        "Vitest / Jest",
-                        "Playwright / Cypress",
-                        "Docker / NGINX",
-                        "AWS (EC2, S3, CloudFront, X-Ray, CloudWatch)",
-                        "Grafana / Sentry / Elastic",
-                        "CI/CD (GitHub Actions, Jenkins)",
-                        "Postman",
-                        "Vercel"
+                        "REST APIs & Webhooks",
+                        "GraphQL",
+                        "PostgreSQL / MySQL",
+                        "Jest / Cypress / Playwright",
+                        "CI/CD"
                     ]
                 },
                 {
-                    "name": "Systems Thinking",
+                    "name": "Systems Architecture",
                     "category": "systems",
-                    "description": "Navigating constraints, dependencies, and architectural trade-offs across teams and systems.",
+                    "description": "Connect services and data through reliable, modular systems.",
                     "topics": [
-                        "Integration design",
-                        "Architectural decisions",
-                        "Cross-team dependencies",
-                        "Constraint analysis",
-                        "Technical research"
+                        "Modular architecture",
+                        "Monorepos",
+                        "Cloud infrastructure",
+                        "Real-time systems",
+                        "Observability"
                     ],
                     "tools": [
-                        "System Integration Design",
-                        "Architectural Trade-offs",
-                        "Constraint & Bottleneck Analysis",
-                        "Contract-First Architecture",
-                        "Dependency Mapping",
-                        "Monorepo & Modular Boundaries",
-                        "Data Flow & ETL Modeling",
-                        "Event-Driven & Real-Time Flows",
-                        "Observability & Reliability",
-                        "System Diagrams & RFCs",
-                        "Root Cause Analysis",
-                        "Cross-Team Technical Alignment"
+                        "Modular architecture and monorepos",
+                        "API and service integration",
+                        "AWS (EC2, S3, CloudWatch, X-Ray)",
+                        "GraphQL / WebSockets",
+                        "Grafana / Sentry",
+                        "Root-cause analysis"
                     ]
                 },
                 {
-                    "name": "AI & Automation",
+                    "name": "Agentic AI",
                     "category": "ai",
-                    "description": "Prototyping, validating, and deploying AI-driven workflows and intelligent agents.",
+                    "description": "Orchestrate agents and automations for complex workflows.",
                     "topics": [
                         "LLM integration",
-                        "Agent orchestration & MCPs",
-                        "Process automation",
-                        "Rapid prototyping",
-                        "Developer tools"
+                        "Agent orchestration",
+                        "MCP",
+                        "Workflow automation",
+                        "Rapid prototyping"
                     ],
                     "tools": [
                         "Claude / Anthropic API",
-                        "OpenAI / GPT Models",
-                        "Google Gemini",
+                        "OpenAI / GPT models",
                         "MCP (Model Context Protocol)",
-                        "Agent Skills & Orchestration",
                         "Python",
-                        "Opencode",
-                        "GitHub Copilot",
-                        "Dialogflow",
-                        "Rapid Prototyping (Webflow, Framer, Glide)"
+                        "Agent Skills & Orchestration",
+                        "GitHub Copilot"
                     ]
                 },
                 {
-                    "name": "Product & Business",
+                    "name": "Business Strategy",
                     "category": "product",
-                    "description": "Connecting discovery, customer needs, and operations to measurable outcomes.",
+                    "description": "Align priorities, customers, and metrics with business goals.",
                     "topics": [
-                        "Product discovery",
-                        "Requirements & prioritization",
-                        "Customer-facing operations",
-                        "Analytics & metrics",
-                        "Stakeholder alignment"
+                        "Customer discovery",
+                        "Prioritization",
+                        "Stakeholder alignment",
+                        "Analytics",
+                        "Business outcomes"
                     ],
                     "tools": [
-                        "Product Discovery",
-                        "Linear",
-                        "Jira & Confluence",
-                        "Notion",
+                        "Discovery & prioritization",
                         "Figma",
-                        "Storybook",
-                        "Segment",
-                        "Amplitude",
-                        "Google Analytics",
-                        "Power BI",
-                        "Tableau",
-                        "Qlik Sense",
-                        "Mapbox / Google Maps"
+                        "Jira / Linear",
+                        "Notion",
+                        "Amplitude / Google Analytics",
+                        "Power BI / Tableau"
                     ]
                 }
             ]
@@ -334,8 +298,8 @@
         ]
     },
     "section_skills": {
-        "title": "Work Ecosystem",
-        "subtitle": "Areas of expertise, technologies, and tools applied in professional and experimental projects"
+        "title": "Tools in Practice",
+        "subtitle": "A focused stack and methods applied across selected work"
     },
     "section_credentials": {
         "title": "Certifications",

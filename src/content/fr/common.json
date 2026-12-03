@@ -7,6 +7,7 @@
         "subjects": "Matières",
         "showcased_at": "Présenté à",
         "view_more": "En savoir plus",
+        "view_live_site": "Voir le site en ligne",
         "countries_worked_in": "Pays où j'ai travaillé",
         "companies_worked_for": "Entreprises pour lesquelles j'ai travaillé",
         "key_areas": "Domaines clés",
@@ -49,7 +50,7 @@
     },
     "open_graph": {
         "title": "Christian José Torrealba Rondón",
-        "description": "Technical Solutions Engineer orienté produit. Ingénierie, pensée systémique, IA et business."
+        "description": "Ingénieur orienté produit. Solutions techniques, systèmes et IA agentique."
     },
     "header": {
         "languages_title": "Langues",
@@ -105,10 +106,10 @@
         "greeting": "Bienvenue, je suis",
         "my_name": "Christian José Torrealba Rondón<span class='text-accent text-3xl'>.</span>",
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
-        "about_me_title": "Ingénieur qui comprend le business, conçoit des systèmes et construit ce qui compte.",
-        "about_me": "Je collabore avec les équipes produit et ingénierie pour concevoir et livrer des solutions techniques, des APIs et intégrations aux workflows pilotés par l'IA, en reliant les besoins métier à des systèmes fiables et évolutifs.",
-        "systems_thinking_mindset": "Ingénierie de Solutions Techniques",
-        "summary": "Ingénieur orienté produit avec une formation en <strong>génie des systèmes</strong>, reliant exécution technique, conception de systèmes et IA pour générer des résultats métier.",
+        "about_me_title": "Je relie métier, systèmes et IA agentique pour construire des solutions utiles.",
+        "about_me": "Je travaille avec les équipes produit et ingénierie pour transformer les besoins métier en produits numériques, intégrations et workflows agentiques, de la définition à une livraison technique fiable.",
+        "systems_thinking_mindset": "Ingénieur orienté produit",
+        "summary": "Ingénieur orienté produit, de formation en <strong>génie des systèmes</strong>. Je transforme les défis métier en produits numériques, intégrations et solutions d'IA agentique.",
         "availability": "Ouvert aux opportunités de mobilité géographique et de conseil",
         "hobbies_title": "Loisirs",
         "hobbies": [
@@ -183,125 +184,88 @@
             }
         ],
         "expertise": {
-            "title": "Domaines dans lesquels je travaille",
+            "title": "Quatre piliers de mon travail",
             "subjects": [
                 {
-                    "name": "Ingénierie",
+                    "name": "Ingénierie Produit",
                     "category": "coding",
-                    "description": "Conception d'APIs, de services et d'applications web typées sur infrastructure cloud.",
+                    "description": "Je construis des applications et des intégrations pour des besoins réels.",
                     "topics": [
-                        "APIs et intégration de services",
-                        "TypeScript, Node.js et Python",
-                        "SQL et modélisation de données",
-                        "Infrastructure cloud (AWS)",
-                        "Tests et CI/CD"
+                        "Applications web",
+                        "APIs et intégrations",
+                        "Frontend et backend typés",
+                        "Modélisation de données",
+                        "Tests et livraison"
                     ],
                     "tools": [
                         "TypeScript",
-                        "JavaScript (ES6+)",
                         "React",
-                        "Next.js",
-                        "Astro",
-                        "Vue.js",
-                        "SvelteKit",
-                        "Tailwind CSS",
                         "Node.js",
-                        "Express",
-                        "NestJS",
-                        "tRPC",
                         "APIs REST et Webhooks",
-                        "OpenAPI / Swagger",
-                        "GraphQL / Apollo",
-                        "WebSockets / SignalR",
-                        "Zod",
-                        "TanStack Query",
-                        "PostgreSQL / MySQL / SQL Server",
-                        "Sequelize / Drizzle",
-                        "Vitest / Jest",
-                        "Playwright / Cypress",
-                        "Docker / NGINX",
-                        "AWS (EC2, S3, CloudFront, X-Ray, CloudWatch)",
-                        "Grafana / Sentry / Elastic",
-                        "CI/CD (GitHub Actions, Jenkins)",
-                        "Postman",
-                        "Vercel"
+                        "GraphQL",
+                        "PostgreSQL / MySQL",
+                        "Jest / Cypress / Playwright",
+                        "CI/CD"
                     ]
                 },
                 {
-                    "name": "Pensée Systémique",
+                    "name": "Architecture Système",
                     "category": "systems",
-                    "description": "Naviguer les contraintes, dépendances et arbitrages architecturaux entre équipes et systèmes.",
+                    "description": "Je relie services et données dans des systèmes fiables et modulaires.",
                     "topics": [
-                        "Conception d'intégrations",
-                        "Décisions architecturales",
-                        "Dépendances inter-équipes",
-                        "Analyse des contraintes",
-                        "Recherche technique"
+                        "Architecture modulaire",
+                        "Monorepos",
+                        "Infrastructure cloud",
+                        "Systèmes temps réel",
+                        "Observabilité"
                     ],
                     "tools": [
-                        "Conception d'Intégrations",
-                        "Arbitrages Architecturaux",
-                        "Analyse des Contraintes et Goulots",
-                        "Architecture Contract-First",
-                        "Cartographie des Dépendances",
-                        "Monorepos et Limites Modulaires",
-                        "Flux de Données et Modélisation ETL",
-                        "Flux Event-Driven et Temps Réel",
-                        "Observabilité et Fiabilité",
-                        "Diagrammes Systèmes et RFCs",
-                        "Analyse des Causes Racines",
-                        "Alignement Technique Inter-Équipes"
+                        "Architecture modulaire et monorepos",
+                        "Intégration d'APIs et de services",
+                        "AWS (EC2, S3, CloudWatch, X-Ray)",
+                        "GraphQL / WebSockets",
+                        "Grafana / Sentry",
+                        "Analyse des causes racines"
                     ]
                 },
                 {
-                    "name": "IA et Automatisation",
+                    "name": "IA Agentique",
                     "category": "ai",
-                    "description": "Prototypage, validation et déploiement de workflows IA et d'agents intelligents.",
+                    "description": "J'orchestre des agents et des automatisations pour les workflows complexes.",
                     "topics": [
                         "Intégration de LLMs",
-                        "Orchestration d'agents et MCPs",
-                        "Automatisation des processus",
-                        "Prototypage rapide",
-                        "Outils pour développeurs"
+                        "Orchestration d'agents",
+                        "MCP",
+                        "Automatisation des workflows",
+                        "Prototypage rapide"
                     ],
                     "tools": [
-                        "Claude / Anthropic API",
+                        "Claude / API Anthropic",
                         "OpenAI / Modèles GPT",
-                        "Google Gemini",
                         "MCP (Model Context Protocol)",
-                        "Agent Skills et Orchestration",
                         "Python",
-                        "Opencode",
-                        "GitHub Copilot",
-                        "Dialogflow",
-                        "Prototypage Rapide (Webflow, Framer, Glide)"
+                        "Agent Skills et orchestration",
+                        "GitHub Copilot"
                     ]
                 },
                 {
-                    "name": "Produit et Business",
+                    "name": "Stratégie Métier",
                     "category": "product",
-                    "description": "Relier discovery, besoins clients et opérations à des résultats mesurables.",
+                    "description": "J'aligne priorités, clients et indicateurs sur les objectifs métier.",
                     "topics": [
-                        "Découverte produit",
-                        "Exigences et priorisation",
-                        "Opérations orientées client",
-                        "Analytique et métriques",
-                        "Alignement des parties prenantes"
+                        "Découverte client",
+                        "Priorisation",
+                        "Alignement des parties prenantes",
+                        "Analyses",
+                        "Résultats métier"
                     ],
                     "tools": [
-                        "Product Discovery",
-                        "Linear",
-                        "Jira et Confluence",
-                        "Notion",
+                        "Discovery et priorisation",
                         "Figma",
-                        "Storybook",
-                        "Segment",
-                        "Amplitude",
-                        "Google Analytics",
-                        "Power BI",
-                        "Tableau",
-                        "Qlik Sense",
-                        "Mapbox / Google Maps"
+                        "Jira / Linear",
+                        "Notion",
+                        "Amplitude / Google Analytics",
+                        "Power BI / Tableau"
                     ]
                 }
             ]
@@ -334,8 +298,8 @@
         ]
     },
     "section_skills": {
-        "title": "Écosystème de Travail",
-        "subtitle": "Domaines d’expertise, technologies et outils appliqués à des projets professionnels et expérimentaux"
+        "title": "Technologies en pratique",
+        "subtitle": "Une stack ciblée et des méthodes appliquées aux projets sélectionnés"
     },
     "section_credentials": {
         "title": "Certifications",

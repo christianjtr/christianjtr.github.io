@@ -2,22 +2,24 @@
     {
         "id": "optimus-product-discovery-rapid-prototyping",
         "company": "Optimus Shanghai",
-        "title": "Product Discovery & Rapid Prototyping for a Supply Chain Platform",
+        "title": "Digital Product Delivery for a Manufacturing & Sourcing Platform",
         "role": "Product & Technology Consultant",
         "period": "Sep 2025 – Present",
         "category": "consulting",
         "category_description": "Consulting",
-        "summary": "Advise the founding team on product direction, technical stack selection, and delivery for an early-stage supply chain and digital manufacturing web platform. By leveraging AI-assisted tools (Webflow, Framer, WordPress, Glide), he delivers high-fidelity PoCs to validate UX across landing pages and back-office management systems.",
+        "url": "https://optimustc.com/",
+        "summary": "Advise the founding team on product direction, technical decisions, and digital delivery for OptimusTC. Contributed to bringing the public manufacturing and sourcing website live and delivering the back-office experience, connecting the customer journey with the platform's core workflows.",
         "tags": [
-            "AI-assisted tools (low-code)",
-            "Prototyping and Wireframing",
-            "Webflow, Framer, WordPress, Glide"
+            "Digital product delivery",
+            "WordPress",
+            "Manufacturing & sourcing",
+            "Back-office workflows"
         ],
         "resource": "/src/assets/images/optimus_case_study.jpeg",
         "contributions": [
             "Advised the founding team on product direction, architecture, and technology choices",
-            "Built high-fidelity PoCs using AI-assisted and low-code tools to validate UX and product workflows",
-            "Enabled faster experimentation with digital workflows, supporting product validation and shorter launch cycles"
+            "Contributed to delivering Optimus's public WordPress website and improving its web performance",
+            "Supported back-office delivery by reviewing core workflows, investigating technical issues, and advising on changes"
         ],
         "display": true
     },

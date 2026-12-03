@@ -1,5 +1,31 @@
 [
     {
+        "id": "project-augmented-intelligence",
+        "section": "projects",
+        "title": "Análisis Inteligente y Visualización de Datos con Realidad Aumentada",
+        "showcased_at": "Conferencia Global Qlik Qonnections",
+        "location": "Dallas TX, USA",
+        "flag": "🇺🇲",
+        "flag_asset": "/src/assets/svg/flag_usa.svg",
+        "project_asset": "/src/assets/images/ar_project.png",
+        "owner": "© SDG Group",
+        "url": "https://cdn2.hubspot.net/hubfs/4041825/SDG_Group_Augmented_Intelligence.pdf",
+        "period": "Mayo 2019",
+        "contribute_as": "Ingeniero de Software Frontend",
+        "technologies": [
+            "VueJS / NodeJS",
+            "Qlik Sense Hub",
+            "SignalR Client",
+            "Dialogflow",
+            "AR.js"
+        ],
+        "contributions": "Colaboré con el equipo de ingeniería en el diseño y desarrollo de una aplicación de realidad aumentada y mixta (AR/MR) para la visualización de tendencias de ventas, y de una interfaz de chatbot para consultar y explorar datos, integrada con Qlik Sense.",
+        "overview": "El proyecto combinaba realidad aumentada y mixta con un asistente virtual, para que personas sin perfil técnico pudieran explorar grandes volúmenes de datos y tendencias de ventas de una forma más intuitiva, dentro del ecosistema de Qlik Sense.",
+        "summary": "Datos complejos más fáciles de explorar con realidad aumentada y conversación",
+        "outcome": "Contribuí al front-end de una demo de realidad aumentada y de un chatbot para explorar datos de ventas en Qlik Sense.",
+        "era_label": "Ingeniería e investigación anteriores"
+    },
+    {
         "id": "project-opportunity-portfolios-sipo",
         "section": "projects",
         "title": "Sistema Integrado de Portafolios de Oportunidades (SIPO)",
@@ -25,7 +51,8 @@
         "contributions": "Colaboré con un equipo multidisciplinar de ingenieros, economistas, geólogos y geógrafos para diseñar, desarrollar y lanzar la plataforma. Me centré en traducir requisitos técnicos y de negocio complejos en una aplicación usable para análisis de nivel ejecutivo.",
         "overview": "SIPO es una plataforma web para la toma de decisiones estratégicas en la industria petrolera. Centraliza datos técnicos, económicos y de geociencias en un solo lugar, y combina visualizaciones interactivas con Google Earth para analizar escenarios económicos en tiempo real.",
         "summary": "Sistema de apoyo a la decisión en tiempo real para la industria del petróleo y el gas",
-        "outcome": "Aplicación web que reunía datos técnicos, económicos y de geociencias para el análisis de escenarios económicos, con gráficos interactivos y Google Earth. Trabajé en el software y en los datos con ingenieros, economistas, geólogos y geógrafos."
+        "outcome": "Aplicación web que reunía datos técnicos, económicos y de geociencias para el análisis de escenarios económicos, con gráficos interactivos y Google Earth. Trabajé en el software y en los datos con ingenieros, economistas, geólogos y geógrafos.",
+        "era_label": "Ingeniería e investigación anteriores"
     },
     {
         "id": "project-kml-visualization",
@@ -49,31 +76,7 @@
         "contributions": "Trabajé con geólogos y geógrafos para diseñar e implementar un proceso automatizado de creación y edición de archivos KML/KMZ, de modo que la visualización cotidiana no dependiera de abrir herramientas GIS especializadas.",
         "overview": "El proyecto simplificaba el acceso a grandes volúmenes de datos geográficos y de hidrocarburos, como campos petroleros, formaciones geológicas e infraestructura, que solían quedar encerrados en software especializado como ArcGIS. Automatizó la creación y gestión de archivos KML y KMZ para que equipos más amplios pudieran usar esa información.",
         "summary": "Acceso más amplio a datos geoespaciales y de hidrocarburos complejos",
-        "outcome": "Automatización de la creación y edición de KML/KMZ para consultar datos geológicos y de infraestructura en Google Earth sin abrir ArcGIS en cada visualización."
-    },
-    {
-        "id": "project-augmented-intelligence",
-        "section": "projects",
-        "title": "Análisis Inteligente y Visualización de Datos con Realidad Aumentada",
-        "showcased_at": "Conferencia Global Qlik Qonnections",
-        "location": "Dallas TX, USA",
-        "flag": "🇺🇲",
-        "flag_asset": "/src/assets/svg/flag_usa.svg",
-        "project_asset": "/src/assets/images/ar_project.png",
-        "owner": "© SDG Group",
-        "url": "https://cdn2.hubspot.net/hubfs/4041825/SDG_Group_Augmented_Intelligence.pdf",
-        "period": "Mayo 2019",
-        "contribute_as": "Ingeniero de Software Frontend",
-        "technologies": [
-            "VueJS / NodeJS",
-            "Qlik Sense Hub",
-            "SignalR Client",
-            "Dialogflow",
-            "AR.js"
-        ],
-        "contributions": "Colaboré con el equipo de ingeniería en el diseño y desarrollo de una aplicación de realidad aumentada y mixta (AR/MR) para la visualización de tendencias de ventas, y de una interfaz de chatbot para consultar y explorar datos, integrada con Qlik Sense.",
-        "overview": "El proyecto combinaba realidad aumentada y mixta con un asistente virtual, para que personas sin perfil técnico pudieran explorar grandes volúmenes de datos y tendencias de ventas de una forma más intuitiva, dentro del ecosistema de Qlik Sense.",
-        "summary": "Datos complejos más fáciles de explorar con realidad aumentada y conversación",
-        "outcome": "Contribuí al front-end de una demo de realidad aumentada y de un chatbot para explorar datos de ventas en Qlik Sense."
+        "outcome": "Automatización de la creación y edición de KML/KMZ para consultar datos geológicos y de infraestructura en Google Earth sin abrir ArcGIS en cada visualización.",
+        "era_label": "Ingeniería e investigación anteriores"
     }
 ]

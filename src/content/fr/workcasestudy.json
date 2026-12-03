@@ -2,22 +2,24 @@
     {
         "id": "optimus-product-discovery-rapid-prototyping",
         "company": "Optimus Shanghai",
-        "title": "Découverte Produit et Prototypage pour une Plateforme de Chaîne d'Approvisionnement",
+        "title": "Livraison d'un Produit Numérique pour une Plateforme de Fabrication et d'Approvisionnement",
         "role": "Consultant Produit & Tech",
         "period": "Sept. 2025 – Aujourd'hui",
         "category": "consulting",
         "category_description": "Consultant",
-        "summary": "Conseille l'équipe fondatrice sur la vision produit, les choix technologiques et le déploiement d'une plateforme web pour la chaîne d'approvisionnement et la fabrication numérique. En s'appuyant sur des outils assistés par IA (Webflow, Framer, WordPress, Glide), il conçoit des PoCs à haute fidélité pour valider l'expérience utilisateur (UX) de la vitrine web et des outils back-office.",
+        "url": "https://optimustc.com/",
+        "summary": "J'accompagne l'équipe fondatrice sur la direction produit, les décisions techniques et la livraison numérique d'OptimusTC. J'ai contribué à la mise en ligne du site public de fabrication et d'approvisionnement ainsi qu'à la livraison du back-office, en reliant le parcours client aux principaux workflows de la plateforme.",
         "tags": [
-            "AI-assisted tools (low-code)",
-            "Prototyping and Wireframing",
-            "Webflow, Framer, WordPress, Glide"
+            "Livraison de produit numérique",
+            "WordPress",
+            "Fabrication et approvisionnement",
+            "Back-office et workflows"
         ],
         "resource": "/src/assets/images/optimus_case_study.jpeg",
         "contributions": [
-            "J'ai conseillé l'équipe fondatrice sur l'orientation produit, les choix d'architecture et les technologies à adopter",
-            "J'ai développé des PoC haute fidélité à l'aide d'outils assistés par l'IA et low-code pour valider l'expérience utilisateur et les parcours produit",
-            "J'ai facilité l'expérimentation rapide de flux numériques, contribuant à la validation du produit et à la réduction des cycles de lancement"
+            "J'ai conseillé l'équipe fondatrice sur l'orientation produit, l'architecture et les choix technologiques",
+            "J'ai contribué à la livraison du site public Optimus sous WordPress et à l'amélioration de ses performances web",
+            "J'ai soutenu la livraison du back-office en examinant les workflows principaux, les incidents techniques et les améliorations à apporter"
         ],
         "display": true
     },
