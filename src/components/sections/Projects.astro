@@ -50,6 +50,9 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
                                     <span class="primary-text owner-text">{project.owner}</span>
                                     <span class="project-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
                                 </div>
+                                {project.era_label && (
+                                    <p class="project-era-label">{project.era_label}</p>
+                                )}
                                 <h2 class="title">{project.title}</h2>
                                 <p class="summary">{project.summary}</p>
                             </div>
@@ -274,7 +277,20 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
 
     .card-header { @apply flex flex-row items-start gap-3 p-4 sm:gap-5 sm:p-6 md:p-8 select-none; }
     .header-text-container { @apply flex min-w-0 grow flex-col gap-2 pr-6 sm:gap-2.5; }
-    .project-header-meta { @apply flex items-center justify-between gap-4; }
+    .project-header-meta { @apply flex flex-wrap items-center justify-between gap-x-4 gap-y-2; }
+    .project-era-label {
+        @apply relative m-0 inline-flex w-fit self-start items-center gap-2 pl-6 font-mono text-[9px] font-semibold tracking-[0.12em] text-neutral-500;
+    }
+    .project-era-label::before {
+        @apply absolute left-0 h-px w-4 bg-primary/70;
+        content: "";
+    }
+    :global(html[data-theme="dark"]) .project-era-label {
+        @apply text-neutral-400;
+    }
+    :global(html[data-theme="dark"]) .project-era-label::before {
+        @apply bg-accent/70;
+    }
     .project-index {
         @apply shrink-0 font-mono text-sm font-semibold tracking-widest text-neutral-600 transition-colors duration-300;
     }
