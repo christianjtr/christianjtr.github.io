@@ -1,29 +1,24 @@
 # Christian José Torrealba Rondón
-> Product-minded Engineer (full-stack, frontend-leaning) | Systems Engineering background | Data-driven digital products, integrations, and agentic AI
+> Product-minded Engineer | End-to-End Digital Solutions | Workflows & Integrations
 
 ## Overview
-Machine-readable profile of Christian José Torrealba Rondón. Full site: [Portfolio](https://christianjtr.github.io/), [English](https://christianjtr.github.io/en/), [Español](https://christianjtr.github.io/es/), [Français](https://christianjtr.github.io/fr/). Also [LinkedIn](https://www.linkedin.com/in/christianjtr/) and [GitHub](https://github.com/christianjtr). Based in Barcelona, Catalonia, Spain; open to relocation.
-
-## Positioning
-Product-minded engineer who turns business goals into scalable web products. Frontend-leaning full-stack: owns UI architecture, TypeScript/Node/Python/React/Vue, and the integration layer (REST, GraphQL, third-party APIs, payments, comms, maps). Strong at owning features end-to-end — from scoping and technical specifications to delivery — while bridging product, design, and engineering. Comfortable operating what ships (testing, observability, tech debt). Currently deepening agentic AI, data engineering, and modern product development practices while consulting on digital solutions.
-
-**Strong fit for:** Roles that combine product sense, web delivery, integrations, and agentic AI.
+Machine-readable profile of Christian José Torrealba Rondón. Full site: [Portfolio](https://christianjtr.github.io/), [English](https://christianjtr.github.io/en/), [Español](https://christianjtr.github.io/es/), [Français](https://christianjtr.github.io/fr/). Also [LinkedIn](https://www.linkedin.com/in/christianjtr/) and [GitHub](https://github.com/christianjtr). Based in Barcelona, Catalonia, Spain; open to relocation and remote roles.
 
 ## Executive Summary
 Bridges business and technology to deliver data-driven, user-centric products across logistics, mobility, fintech, data analytics, energy, and supply chain. Experienced collaborating with international teams in agile environments. Uses web technologies, API integrations, and product strategy to transform complex requirements into high-impact digital solutions.
 
 ## Core capabilities
 - **Product engineering:** RFCs, specs, prototyping, agile delivery (Scrum/Kanban), stakeholder alignment, product ownership (PSPO-I, PSM-I, PAL-I), mentoring
-- **Frontend-leaning full-stack:** React, Vue, Angular, TypeScript, Node.js; UI architecture; design-system and testing culture (Jest, Cypress, Storybook, Vitest, Playwright)
+- **Frontend-leaning full-stack:** React, Vue, TypeScript, Node.js; UI architecture; design-system and testing culture (Jest, Cypress, Storybook, Vitest, Playwright). Prior experience with Angular
 - **Integrations:** REST, GraphQL, payment gateways, SMS/email, Twilio, Intercom, route planning (Routific), Google Maps, partner APIs; contract validation with backend/QA
-- **agentic AI:** AI-assisted PoCs and product tooling; DialogFlow KPI chatbot; GenAI for Product Managers (PMI); actively building agentic AI and data-engineering practice
+- **agentic AI:** AI-assisted PoCs and product tooling; DialogFlow KPI chatbot; GenAI for Product Managers (PMI); currently building agentic systems, MCP servers, and related tooling
 - **Data & analytics:** BI/ETL literacy, dashboards, product analytics (Amplitude, GA), GIS/maps
 
 ## Technical ecosystem
 - **Web / frontend:** React, Vue, Angular, Astro, Svelte, TypeScript, Tailwind, SASS, Vite, Webpack, Storybook, Zod, React Query, Redux
 - **Full-stack & data:** Node.js, Python, PHP, GraphQL, REST, Sequelize, Drizzle, MySQL, PostgreSQL, SQL Server, MongoDB, Redis
 - **Integrations & cloud:** Partner APIs, payment/SMS/email, Twilio, Intercom, Google Maps, AWS (S3, CloudWatch, X-Ray), Jenkins, Grafana, Sentry, Elastic
-- **AI & automation:** AI-assisted product/PoC tooling (Webflow, Framer, Glide, WordPress), DialogFlow, agentic-AI learning path
+- **AI & automation:** AI-assisted product/PoC tooling (Webflow, Framer, Glide, WordPress), DialogFlow, agentic-AI and MCP development
 - **Data viz & BI:** D3, Highcharts, Chart.js, Power BI, Tableau, Pentaho, Qlik Sense
 - **Product & design:** Figma, Amplitude, Google Analytics, Jira, Notion, Zeplin, Linear, Segment
 
@@ -31,10 +26,11 @@ Bridges business and technology to deliver data-driven, user-centric products ac
 
 ## Professional experience
 
-### Technical Product Consultant
-**Optimus Shanghai** | China (Remote from Spain) | Supply Chain & Manufacturing | *Sep 2025 – Present (part-time advisor)*
-- Advise the founding team on product direction, tech choices, and delivery of an early-stage web platform, on an on-demand basis (landing page + back-office).
-- Deliver high-fidelity PoCs using AI-assisted tools (Webflow, Framer, WordPress, Glide) to validate UX, support digital growth, and accelerate time-to-market.
+### Product & Technology Consultant (Part-time)
+**Optimus Shanghai** | Spain (Remote - China based company) | Supply Chain & Manufacturing | *Sep 2025 – Present*
+- Collaborated with the founding team to define product direction and translate business needs into technical requirements and priorities.
+- Contributed to proof-of-concept initiatives and early platform flows (landing page and back-office concepts) using modern web and AI-assisted tools to accelerate validation.
+- Explored technical solutions and validated product ideas and user experience on an on-demand basis.
 
 ### Senior Product Software Engineer (Frontend-leaning)
 **Zeelo** | Spain | Intelligent Mobility Solutions | *May 2024 – Jul 2025*
@@ -113,6 +109,3 @@ Time focused on upskilling through the Expert Diploma in Technology Management (
 - Spanish: native
 - English: professional proficiency
 - French: pre-intermediate
-
-## Publication
-Representation of geographical data related to the Venezuelan petroleum industry using Keyhole Markup Language (KML).
