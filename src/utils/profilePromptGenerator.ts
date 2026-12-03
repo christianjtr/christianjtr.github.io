@@ -7,10 +7,10 @@ export type ProfilePromptStrings = {
 };
 
 const DEFAULTS: ProfilePromptStrings = {
-    system: 'System: You are an expert technical recruiter and engineer manager analyzing a candidate portfolio.',
+    system: 'System: You are an expert technical recruiter and engineering manager analyzing a candidate portfolio.',
     context: "Context Data from Christian JTR's Portfolio:",
     read: 'Read the candidate portfolio at {url}',
-    task: "Task: Provide a 3-bullet-point executive summary of this candidate's engineering strengths, production patterns, value the candidate can bring, and technical stack for engineering roles. List roles this candidate is suitable for and why.",
+    task: "Task: Provide a 3-bullet-point executive summary of this candidate's engineering strengths, production patterns, the value the candidate can bring, and technical stack for engineering roles. List roles this candidate is suitable for and why.",
     instruction: 'Please process and answer in English.',
 };
 
