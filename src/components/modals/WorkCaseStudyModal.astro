@@ -55,16 +55,6 @@ const { common } = (commonData?.data as AboutMeData) || {};
                 </ol>
             </div>
             <BadgeList items={workcase.tags || []} badgeClass='badge-sm' wrapperClass="workcase-modal-tags" />
-            {workcase.url && (
-                <a
-                    class="btn btn-primary btn-sm workcase-live-link"
-                    href={workcase.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    {common.view_live_site}
-                </a>
-            )}
         </section>
     </div>
 </dialog>

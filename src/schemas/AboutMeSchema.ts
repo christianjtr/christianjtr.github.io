@@ -20,7 +20,6 @@ const CommonTextSchema = z.object({
     subjects: z.string(),
     showcased_at: z.string(),
     view_more: z.string(),
-    view_live_site: z.string(),
     countries_worked_in: z.string(),
     companies_worked_for: z.string(),
     key_areas: z.string(),
