@@ -118,13 +118,8 @@ const uniqueTopics = Array.from(
     }
 
     .experiment-filters-column {
-        @apply z-30 w-full lg:sticky lg:top-20 lg:pb-4 lg:pt-4;
-    }
-
-    @media (min-width: 1024px) {
-        .experiment-filters-column {
-            background-color: color-mix(in srgb, var(--color-primary) 5%, var(--color-base-100));
-        }
+        @apply sticky top-18 z-30 w-full py-2 sm:top-20 lg:py-4;
+        background-color: color-mix(in srgb, var(--color-primary) 5%, var(--color-base-100));
     }
 
     .experiment-cards {
