@@ -92,6 +92,37 @@ const uniqueTopics = Array.from(
                                 <span>{common.filter_wip}</span>
                                 <input class="toggle toggle-primary toggle-xs wip-filter" type="checkbox" name="experiments_wip" />
                             </label>
+                            <fieldset class="layout-view-selector" aria-label={common.filter_experience}>
+                                <legend class="sr-only">{common.filter_experience}</legend>
+                                <button
+                                    type="button"
+                                    class="layout-view-button"
+                                    data-layout-view="grid"
+                                    aria-label={common.grid_view}
+                                    title={common.grid_view}
+                                    aria-pressed="true"
+                                >
+                                    <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" class="h-4 w-4">
+                                        <rect x="2.5" y="2.5" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.5" />
+                                        <rect x="11.5" y="2.5" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.5" />
+                                        <rect x="2.5" y="11.5" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.5" />
+                                        <rect x="11.5" y="11.5" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.5" />
+                                    </svg>
+                                </button>
+                                <button
+                                    type="button"
+                                    class="layout-view-button"
+                                    data-layout-view="compact"
+                                    aria-label={common.compact_view}
+                                    title={common.compact_view}
+                                    aria-pressed="false"
+                                >
+                                    <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" class="h-4 w-4">
+                                        <rect x="2.5" y="3" width="15" height="4" rx="1" stroke="currentColor" stroke-width="1.5" />
+                                        <rect x="2.5" y="13" width="15" height="4" rx="1" stroke="currentColor" stroke-width="1.5" />
+                                    </svg>
+                                </button>
+                            </fieldset>
                             <button type="reset" class="filter-reset" aria-label={common.reset_filters}>
                                 <TrashIcon class="w-3.5 h-3.5" />
                                 <span>{common.reset_filters}</span>
@@ -100,7 +131,7 @@ const uniqueTopics = Array.from(
                     </form>
                 </div>
             </aside>
-            <div class="experiment-cards">
+            <div class="experiment-cards" data-layout="grid">
                 {experimentsToDisplay.map((experiment) => (
                     <ExperimentCard experiment={experiment} common={common} />
                 ))}
@@ -124,6 +155,34 @@ const uniqueTopics = Array.from(
 
     .experiment-cards {
         @apply grid grid-cols-1 gap-5 lg:grid-cols-2;
+    }
+
+    .experiment-cards[data-layout="compact"] {
+        @apply grid-cols-1;
+    }
+
+    :global(.experiment-cards[data-layout="compact"] .experiment-card) {
+        @apply flex-row;
+    }
+
+    :global(.experiment-cards[data-layout="compact"] .experiment-image-wrap) {
+        @apply w-[32%] shrink-0 border-b-0 border-r border-base-300/70;
+    }
+
+    :global(.experiment-cards[data-layout="compact"] .experiment-image-stage) {
+        @apply h-full;
+    }
+
+    :global(.experiment-cards[data-layout="compact"] .experiment-card-content) {
+        @apply gap-2 p-4;
+    }
+
+    :global(.experiment-cards[data-layout="compact"] .experiment-card-description) {
+        @apply line-clamp-2;
+    }
+
+    :global(.experiment-cards[data-layout="compact"] .experiment-card-footer) {
+        @apply mt-1;
     }
 
     .filter-panel {
@@ -174,6 +233,26 @@ const uniqueTopics = Array.from(
         @apply flex shrink-0 items-center gap-2 lg:border-l lg:border-base-300 lg:pl-3;
     }
 
+    .layout-view-selector {
+        @apply m-0 flex items-center rounded-lg border border-base-300/80 bg-base-200/50 p-0.5;
+    }
+
+    .layout-view-button {
+        @apply inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent text-base-content/55 transition-colors duration-150;
+    }
+
+    .layout-view-button:hover {
+        @apply text-primary;
+    }
+
+    .layout-view-button[aria-pressed="true"] {
+        @apply bg-primary text-white shadow-sm;
+    }
+
+    .layout-view-button:focus-visible {
+        @apply outline-2 outline-primary outline-offset-2;
+    }
+
     .wip-filter-label {
         @apply inline-flex min-h-8 cursor-pointer items-center gap-2 text-[13px] leading-snug font-semibold text-base-content transition-colors;
     }
@@ -201,6 +280,16 @@ const uniqueTopics = Array.from(
 
     .filter-reset:focus-visible {
         @apply outline-2 outline-error/65 outline-offset-2;
+    }
+
+    @media (max-width: 639px) {
+        :global(.experiment-cards[data-layout="compact"] .experiment-card) {
+            @apply flex-col;
+        }
+
+        :global(.experiment-cards[data-layout="compact"] .experiment-image-wrap) {
+            @apply w-full border-b border-r-0;
+        }
     }
 
     :global(html[data-theme="dark"]) .wip-filter {
@@ -255,6 +344,26 @@ const uniqueTopics = Array.from(
         @apply text-error;
     }
 
+    html[data-theme="dark"] .layout-view-selector {
+        @apply border-neutral-700 bg-neutral-950/40;
+    }
+
+    html[data-theme="dark"] .layout-view-button {
+        @apply text-neutral-400;
+    }
+
+    html[data-theme="dark"] .layout-view-button:hover {
+        @apply text-accent;
+    }
+
+    html[data-theme="dark"] .layout-view-button[aria-pressed="true"] {
+        @apply bg-accent text-neutral-950;
+    }
+
+    html[data-theme="dark"] .layout-view-button:focus-visible {
+        @apply outline-accent;
+    }
+
 </style>
 
 <script>
@@ -264,6 +373,27 @@ const uniqueTopics = Array.from(
         const topicOptions = document.querySelectorAll<HTMLElement>('.topic-option');
         const cards = document.querySelectorAll<HTMLElement>('.experiment-card');
         const resetButton = document.querySelector<HTMLButtonElement>('#experiments-filter-form button[type="reset"]');
+        const cardsContainer = document.querySelector<HTMLElement>('.experiment-cards');
+        const layoutButtons = document.querySelectorAll<HTMLButtonElement>('.layout-view-button');
+
+        const applyLayout = (layout: 'grid' | 'compact') => {
+            if (!cardsContainer) return;
+            cardsContainer.dataset.layout = layout;
+            layoutButtons.forEach(button => {
+                button.setAttribute('aria-pressed', String(button.dataset.layoutView === layout));
+            });
+            window.localStorage.setItem('experiments-layout', layout);
+        };
+
+        const savedLayout = window.localStorage.getItem('experiments-layout');
+        applyLayout(savedLayout === 'compact' ? 'compact' : 'grid');
+
+        layoutButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const layout = button.dataset.layoutView === 'compact' ? 'compact' : 'grid';
+                applyLayout(layout);
+            });
+        });
 
         const clearUrlParams = () => {
             if (window.location.search) {

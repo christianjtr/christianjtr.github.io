@@ -31,6 +31,8 @@
         "filter_wip": "Solo en curso",
         "in_progress": "Trabajo en progreso",
         "reset_filters": "Limpiar filtros",
+        "grid_view": "Vista en cuadrícula",
+        "compact_view": "Vista compacta",
         "laboratory": "Laboratorio",
         "project_result_title": "Resultados Clave",
         "stack": "Áreas y herramientas",

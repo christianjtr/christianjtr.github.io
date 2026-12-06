@@ -31,6 +31,8 @@
         "filter_wip": "In progress only",
         "in_progress": "Work in progress",
         "reset_filters": "Reset filters",
+        "grid_view": "Grid view",
+        "compact_view": "Compact view",
         "laboratory": "Laboratory",
         "project_result_title": "Key Outcomes",
         "stack": "Areas & tools",

@@ -44,6 +44,8 @@ const CommonTextSchema = z.object({
     filter_wip: z.string(),
     in_progress: z.string(),
     reset_filters: z.string(),
+    grid_view: z.string(),
+    compact_view: z.string(),
     laboratory: z.string(),
     project_result_title: z.string(),
     stack: z.string(),
