@@ -7,6 +7,7 @@ import { ModalHeader } from '@components';
 
 interface ExpertiseSubject {
     name: string;
+    description: string;
     topics: string[];
 }
 
@@ -30,6 +31,7 @@ const { common } = (commonData?.data as AboutMeData) || {};
             titleId={`${modalId}_title`}
             closeLabel={common.close_dialog}
         />
+        <p class="expertise-modal-description">{subject.description}</p>
         <div class="expertise-modal-chip-list">
             {subject.topics.map((topic) => (
                 <span class="expertise-modal-chip">
@@ -48,6 +50,10 @@ const { common } = (commonData?.data as AboutMeData) || {};
 
     .expertise-modal-box {
         @apply w-full max-w-md rounded-2xl border border-base-300 bg-base-100 p-6 text-base-content shadow-2xl transition-all duration-300;
+    }
+
+    .expertise-modal-description {
+        @apply mb-5 text-sm leading-relaxed text-base-content/75;
     }
 
     .expertise-modal-chip-list {
