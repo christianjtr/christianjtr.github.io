@@ -1,5 +1,6 @@
 ---
 import '@fontsource/lato/index.css';
+import latoRegularWoff2 from '@fontsource/lato/files/lato-latin-400-normal.woff2?url';
 import { getEntry } from 'astro:content';
 
 import { contentDataEntries, CONTENT } from '@app-types/Content';
@@ -32,6 +33,7 @@ const { header } = (entry?.data as AboutMeData) || {};
         <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width" />
         <meta name="generator" content={Astro.generator} />
+        <link rel="preload" href={latoRegularWoff2} as="font" type="font/woff2" crossorigin />
         <OpenGraph />
         <title>{pageTitle}</title>
     </head>
