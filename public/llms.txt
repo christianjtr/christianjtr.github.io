@@ -1,5 +1,5 @@
 # Christian José Torrealba Rondón
-> Product-minded Engineer | End-to-End Digital Solutions | Workflows & Integrations
+> Product-minded Engineer | Delivering End-to-End Digital Solutions
 
 ## Overview
 Machine-readable profile of Christian José Torrealba Rondón. Full site: [Portfolio](https://christianjtr.github.io/), [English](https://christianjtr.github.io/en/), [Español](https://christianjtr.github.io/es/), [Français](https://christianjtr.github.io/fr/). Also [LinkedIn](https://www.linkedin.com/in/christianjtr/) and [GitHub](https://github.com/christianjtr). Based in Barcelona, Catalonia, Spain; open to relocation and remote roles.
@@ -12,13 +12,13 @@ Bridges business and technology to deliver data-driven, user-centric products ac
 - **Frontend-leaning full-stack:** React, Vue, TypeScript, Node.js; UI architecture; design-system and testing culture (Jest, Cypress, Storybook, Vitest, Playwright). Prior experience with Angular
 - **Integrations:** REST, GraphQL, payment gateways, SMS/email, Twilio, Intercom, route planning (Routific), Google Maps, partner APIs; contract validation with backend/QA
 - **agentic AI:** AI-assisted PoCs and product tooling; DialogFlow KPI chatbot; GenAI for Product Managers (PMI); currently building agentic systems, MCP servers, and related tooling
-- **Data & analytics:** BI/ETL literacy, dashboards, product analytics (Amplitude, GA), GIS/maps
+- **Data & analytics:** BI/ETL/ELT literacy, dashboards, product analytics (Amplitude, Segment, GA), GIS/maps
 
 ## Technical ecosystem
 - **Web / frontend:** React, Vue, Angular, Astro, Svelte, TypeScript, Tailwind, SASS, Vite, Webpack, Storybook, Zod, React Query, Redux
 - **Full-stack & data:** Node.js, Python, PHP, GraphQL, REST, Sequelize, Drizzle, MySQL, PostgreSQL, SQL Server, MongoDB, Redis
 - **Integrations & cloud:** Partner APIs, payment/SMS/email, Twilio, Intercom, Google Maps, AWS (S3, CloudWatch, X-Ray), Jenkins, Grafana, Sentry, Elastic
-- **AI & automation:** AI-assisted product/PoC tooling (Webflow, Framer, Glide, WordPress), DialogFlow, agentic-AI and MCP development
+- **AI & automation:** AI-assisted product/PoC tooling (Webflow, Framer, Glide, WordPress), DialogFlow, agentic-AI, RAGs, and MCPs development
 - **Data viz & BI:** D3, Highcharts, Chart.js, Power BI, Tableau, Pentaho, Qlik Sense
 - **Product & design:** Figma, Amplitude, Google Analytics, Jira, Notion, Zeplin, Linear, Segment
 
@@ -44,7 +44,7 @@ Bridges business and technology to deliver data-driven, user-centric products ac
 **Jun 2023 – May 2024**
 Time focused on upskilling through the Expert Diploma in Technology Management (UPV), Scrum.org certifications (PSM-I, PSPO-I, PAL-I), and independent study in modern product and engineering practices.
 
-### Solutions Engineer (Full Stack Software Engineer leaning)
+### Solutions Engineer (Full Stack Software Engineering)
 **Stuart Delivery** | Spain | Last-mile Logistics | *Oct 2020 – Jun 2023*
 - Collaborated with international engineering and business teams to design and deliver software solutions that improved operational efficiency and customer experience across last-mile logistics platforms.
 - Co-owned the full lifecycle of key operational tools (live monitoring dashboards and fleet tracking systems), from requirements gathering and technical specs to implementation, testing and production monitoring.
@@ -92,7 +92,7 @@ Time focused on upskilling through the Expert Diploma in Technology Management (
 - **Diploma in UX Design & Research** | Digital House (Argentina) | 2017
 - **Diploma in Business Management** | UNIMET (Venezuela) | 2014–2015
 - **Diploma in Business Intelligence** | Central University of Venezuela | 2013–2014
-- **Degree in Systems Engineering** | UNEFA (Venezuela) | 2004–2009
+- **Degree in Systems Engineering** | UNEFA (Venezuela) | 2004–2009 (European Higher Education Area (EHEA): Knowledge related to engineering and architecture in the specific field of Information and Communication Technologies (ICT))
 
 ## Certifications
 - Professional Scrum Product Owner (PSPO-I) — Scrum.org (2025)
