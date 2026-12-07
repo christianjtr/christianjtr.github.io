@@ -1,5 +1,26 @@
 [
     {
+        "id": "experiment-rag-three-ways",
+        "section": "experiments",
+        "title": "RAG: Three Ways — A Controlled Retrieval Experiment",
+        "description": "An experimental RAG retrieval pipeline comparing PostgreSQL + pgvector, MongoDB Atlas Local, and Qdrant under controlled conditions. Uses the same corpus, chunking strategy, local ONNX embeddings, and HTTP contract across all three stores. Includes a 30-query evaluation and an interactive educational showcase explaining the architecture, retrieval process, and technical trade-offs.",
+        "image": "/src/assets/images/experiments/rag-3-ways.webp",
+        "tags": [
+            "RAG / Vector Search",
+            "PostgreSQL / MongoDB / Qdrant",
+            "TypeScript / ONNX Embeddings"
+        ],
+        "role": "Author",
+        "category": "Technical Experiment",
+        "type": "RAG Retrieval Pipeline & Interactive Showcase",
+        "url": "https://christianjtr.github.io/rag-three-ways",
+        "isSandbox": false,
+        "display": true,
+        "year": 2026,
+        "isWIP": false,
+        "topic": "AI & Agents"
+    },
+    {
         "id": "experiment-tasklane-local-first-kanban",
         "section": "experiments",
         "title": "Tasklane — Local-First Kanban Board",
