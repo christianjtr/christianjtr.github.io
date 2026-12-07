@@ -1,5 +1,26 @@
 [
     {
+        "id": "tool-development-workflow",
+        "section": "experiments",
+        "title": "Development Workflow — Una metodología de desarrollo supervisada para agentes de código",
+        "description": "Una Agent Skill de código abierto que proporciona a los agentes de programación un flujo de trabajo coherente y supervisado por personas, reutilizable en distintos repositorios. Combina el análisis inicial del proyecto, Trunk-Based Development y GitHub Flow, ramas organizadas por ámbito, Conventional Commits, documentación persistente mediante MEMORY.md, HANDOFF.md, ADRs y registros de decisiones, y trabajo paralelo sin solapamientos. Establece puntos de aprobación explícita para los planes, las decisiones irreversibles y cada commit, manteniendo el control humano sobre los push, merges y despliegues. Compatible con Claude Code, Codex, OpenCode y Antigravity.",
+        "image": "/src/assets/images/experiments/development-workflow.jpeg",
+        "tags": [
+            "Agent Skills / Agentes de código",
+            "Flujo de trabajo Git / Conventional Commits",
+            "Desarrollo con supervisión humana"
+        ],
+        "role": "Author",
+        "category": "Herramienta para desarrolladores",
+        "type": "Skill reutilizable para agentes y flujo de desarrollo de repositorios",
+        "url": "https://github.com/christianjtr/development-workflow",
+        "isSandbox": false,
+        "display": true,
+        "year": 2026,
+        "isWIP": false,
+        "topic": "IA y agentes"
+    },
+    {
         "id": "experiment-rag-three-ways",
         "section": "experiments",
         "title": "RAG: Three Ways — Un experimento controlado de retrieval",

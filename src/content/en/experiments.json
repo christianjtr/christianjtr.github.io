@@ -1,5 +1,26 @@
 [
     {
+        "id": "tool-development-workflow",
+        "section": "experiments",
+        "title": "Development Workflow — A Human-Reviewed Workflow for Coding Agents",
+        "description": "An open-source Agent Skill providing coding agents with a consistent, human-reviewed repository development workflow. It combines repository discovery, lightweight Trunk-Based Development and GitHub Flow, scoped branches, Conventional Commits, persistent project context through MEMORY.md, HANDOFF.md, ADRs and decision records, and non-overlapping parallel work. Explicit approval gates keep developers in control of plans, irreversible decisions, commits, pushes, merges and deployments. Compatible with Claude Code, Codex, OpenCode and Antigravity.",
+        "image": "/src/assets/images/experiments/development-workflow.jpeg",
+        "tags": [
+            "Agent Skills / Coding Agents",
+            "Git Workflow / Conventional Commits",
+            "Human-in-the-Loop Development"
+        ],
+        "role": "Author",
+        "category": "Developer Tool",
+        "type": "Reusable Agent Skill & Repository Development Workflow",
+        "url": "https://github.com/christianjtr/development-workflow",
+        "isSandbox": false,
+        "display": true,
+        "year": 2026,
+        "isWIP": false,
+        "topic": "AI & Agents"
+    },
+    {
         "id": "experiment-rag-three-ways",
         "section": "experiments",
         "title": "RAG: Three Ways — A Controlled Retrieval Experiment",
