@@ -20,31 +20,8 @@ const [commonData, [ experimentsData ]] = await Promise.all([
 const { section_experiments, common, header } = (commonData?.data as AboutMeData) || {};
 const { data: experiments } = experimentsData as { data: Experiment[]};
 
-// Relevance-first: shipped product work, then technical PoCs, then older demos, academic last.
-const experimentOrder = [
-    'experiment-tasklane-local-first-kanban',
-    'experiment-data-visualization-error-reporting-chart',
-    'experiment-cognitive-usability-tool',
-    'experiment-manage-employees-dashboard',
-    'experiment-dynamic-pricing-calendar-webapp',
-    'project-agent-orchestrator',
-    'experiment-team-memory-health',
-    'experiment-engram-semantic-cli',
-    'experiment-type-safe-graphql-api',
-    'experiment-basic-sticky-notes-webapp',
-    'experiment-tv-movie-streaming-like-webapp',
-    'experiment-healthy-culture-engineering-teams',
-    'experiment-bi-adventure-works',
-    'experiment-idea-cultural-activities-app',
-    'experiment-circuitos'
-];
-const experimentOrderIndex = new Map(experimentOrder.map((id, index) => [id, index]));
 const experimentsToDisplay = experiments
-    .filter(exp => exp.display && !exp.isSandbox)
-    .sort((a, b) =>
-        (experimentOrderIndex.get(a.id) ?? Number.MAX_SAFE_INTEGER)
-        - (experimentOrderIndex.get(b.id) ?? Number.MAX_SAFE_INTEGER)
-    );
+    .filter(exp => exp.display && !exp.isSandbox);
 const topicOrderByLocale = {
     en: ['Product & UX', 'Software & APIs', 'AI & Agents', 'Academic & Research'],
     es: ['Producto y UX', 'Software y APIs', 'IA y agentes', 'Académico e investigación'],
@@ -368,12 +345,20 @@ const uniqueTopics = Array.from(
 
 <script>
     const setupFilters = () => {
+        const cardsContainer = document.querySelector<HTMLElement>('.experiment-cards');
+        if (!cardsContainer) return;
+
+        const cards = Array.from(cardsContainer.querySelectorAll<HTMLElement>(':scope > .experiment-card'));
+        for (let index = cards.length - 1; index > 0; index--) {
+            const randomIndex = Math.floor(Math.random() * (index + 1));
+            [cards[index], cards[randomIndex]] = [cards[randomIndex], cards[index]];
+        }
+        cardsContainer.append(...cards);
+
         const topicFilters = document.querySelectorAll<HTMLInputElement>('.topic-filter');
         const wipFilter = document.querySelector<HTMLInputElement>('.wip-filter');
         const topicOptions = document.querySelectorAll<HTMLElement>('.topic-option');
-        const cards = document.querySelectorAll<HTMLElement>('.experiment-card');
         const resetButton = document.querySelector<HTMLButtonElement>('#experiments-filter-form button[type="reset"]');
-        const cardsContainer = document.querySelector<HTMLElement>('.experiment-cards');
         const layoutButtons = document.querySelectorAll<HTMLButtonElement>('.layout-view-button');
 
         const applyLayout = (layout: 'grid' | 'compact') => {
