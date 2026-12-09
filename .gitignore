@@ -34,3 +34,7 @@ lighthouse-report.json
 
 .engram
 .opencode
+
+# test output
+/test-results/
+/playwright-report/
