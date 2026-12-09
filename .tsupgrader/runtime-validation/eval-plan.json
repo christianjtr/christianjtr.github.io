@@ -39,7 +39,7 @@
       "name": "spanish-home-route-serves",
       "kind": "http-probe",
       "startCommand": "pnpm",
-      "startArgs": ["run", "dev", "--", "--host", "127.0.0.1", "--port", "4321"],
+      "startArgs": ["run", "dev", "--host", "127.0.0.1", "--port", "4321"],
       "url": "http://127.0.0.1:4321/es/",
       "verificationMethod": "http-status",
       "expected": "200",

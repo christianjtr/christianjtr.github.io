@@ -422,11 +422,21 @@ const { labels } = Astro.props;
 </style>
 
 <script>
+    import { getPreferredSpeechVoice } from '@utils/speechVoice';
+
     const preferenceKeys = {
         fontSize: 'accessibility-font-size',
         contrast: 'accessibility-high-contrast',
     };
     const supportedFontSizes = [100, 110, 120];
+    let availableVoices: SpeechSynthesisVoice[] = [];
+
+    if ('speechSynthesis' in window) {
+        availableVoices = window.speechSynthesis.getVoices();
+        window.speechSynthesis.addEventListener('voiceschanged', () => {
+            availableVoices = window.speechSynthesis.getVoices();
+        });
+    }
 
     function initializeAccessibilityControls() {
         const trigger = document.getElementById('accessibility-trigger');
@@ -482,24 +492,6 @@ const { labels } = Astro.props;
 
         const applyContrast = () => {
             document.documentElement.dataset.accessibilityContrast = contrastInput.checked ? 'high' : 'normal';
-        };
-
-        const getBestVoice = (voices: SpeechSynthesisVoice[]) => {
-            const pageLanguage = document.documentElement.lang.toLowerCase();
-            const baseLanguage = pageLanguage.split('-')[0];
-            const naturalVoicePattern = /natural|enhanced|premium|neural|online/i;
-
-            return [...voices].sort((a, b) => {
-                const score = (voice: SpeechSynthesisVoice) => {
-                    const voiceLanguage = voice.lang.toLowerCase();
-                    return (voiceLanguage === pageLanguage ? 8 : 0)
-                        + (voiceLanguage.split('-')[0] === baseLanguage ? 4 : 0)
-                        + (naturalVoicePattern.test(voice.name) ? 2 : 0)
-                        + (voice.localService ? 1 : 0)
-                        + (voice.default ? 0.5 : 0);
-                };
-                return score(b) - score(a);
-            })[0];
         };
 
         const savePreferences = () => {
@@ -572,7 +564,13 @@ const { labels } = Astro.props;
             return chunks;
         };
 
-        const speakChunk = (chunks: string[], run: number, index = 0) => {
+        const speakChunk = (
+            chunks: string[],
+            run: number,
+            language: string,
+            voice: SpeechSynthesisVoice | undefined,
+            index = 0
+        ) => {
             if (run !== speechRun || !isReading) {
                 return;
             }
@@ -585,12 +583,10 @@ const { labels } = Astro.props;
             }
 
             const utterance = new SpeechSynthesisUtterance(chunks[index]);
-            const voices = window.speechSynthesis.getVoices();
-            const voice = getBestVoice(voices);
             utterance.voice = voice ?? null;
-            utterance.lang = voice?.lang ?? document.documentElement.lang;
+            utterance.lang = language;
             utterance.rate = 0.95;
-            utterance.onend = () => speakChunk(chunks, run, index + 1);
+            utterance.onend = () => speakChunk(chunks, run, language, voice, index + 1);
             utterance.onerror = (event) => {
                 if (run !== speechRun) {
                     return;
@@ -649,11 +645,17 @@ const { labels } = Astro.props;
             }
 
             const chunks = chunkText(pageText);
+            const language = document.documentElement.lang || navigator.language || 'en';
+            const currentVoices = window.speechSynthesis.getVoices();
+            if (currentVoices.length > 0) {
+                availableVoices = currentVoices;
+            }
+            const voice = getPreferredSpeechVoice(availableVoices, language);
             isReading = true;
             speechRun += 1;
             updateReadAloudButton();
             announce('');
-            speakChunk(chunks, speechRun);
+            speakChunk(chunks, speechRun, language, voice);
         });
 
         resetButton.addEventListener('click', () => {
