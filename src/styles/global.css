@@ -31,6 +31,45 @@ html {
     font-family: "Lato", sans-serif;
 }
 
+html[data-accessibility-contrast="high"] {
+    --surface-base: #fff;
+    --surface-elevated: #fff;
+    --text-primary: #000;
+    --text-secondary: #1a1a1a;
+    --color-cobalt-blue: #000;
+    --color-navy: #000;
+    --color-electric-teal: #000;
+    --color-primary: #000;
+    --color-secondary: #000;
+    --color-accent: #000;
+    --color-neutral-dark: #000;
+    --color-neutral-light: #fff;
+    --glass-bg: #fff;
+    --glass-border: #000;
+}
+
+html[data-theme="dark"][data-accessibility-contrast="high"] {
+    --surface-base: #000;
+    --surface-elevated: #000;
+    --text-primary: #fff;
+    --text-secondary: #fff;
+    --color-cobalt-blue: #fff;
+    --color-navy: #fff;
+    --color-electric-teal: #ffeb3b;
+    --color-primary: #fff;
+    --color-secondary: #fff;
+    --color-accent: #ffeb3b;
+    --color-neutral-dark: #fff;
+    --color-neutral-light: #000;
+    --glass-bg: #000;
+    --glass-border: #fff;
+}
+
+html[data-accessibility-contrast="high"] a:not(.btn) {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
 .app-modal-header {
     display: flex;
     align-items: flex-start;

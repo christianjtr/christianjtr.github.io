@@ -56,6 +56,22 @@
     "header": {
         "languages_title": "Languages",
         "theme_toggle": "Toggle color theme",
+        "accessibility": {
+            "title": "Accessibility options",
+            "description": "Adjust how you view and listen to this page.",
+            "open": "Open accessibility options",
+            "close": "Close accessibility options",
+            "text_size": "Text size",
+            "high_contrast": "High contrast",
+            "read_aloud": "Listen",
+            "stop_reading": "Stop",
+            "reading": "Reading the page",
+            "reading_unsupported": "Read aloud is not available in this browser.",
+            "reading_error": "Could not complete read aloud.",
+            "no_content": "No page content was found to read.",
+            "reset": "Reset preferences",
+            "preferences_error": "Preferences could not be saved in this browser."
+        },
         "languages": [
             {
                 "locale": "en",

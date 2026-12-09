@@ -76,6 +76,22 @@ const LocaleBannerSchema = z.object({
 const HeaderSchema = z.object({
     languages_title: z.string(),
     theme_toggle: z.string(),
+    accessibility: z.object({
+        title: z.string(),
+        description: z.string(),
+        open: z.string(),
+        close: z.string(),
+        text_size: z.string(),
+        high_contrast: z.string(),
+        read_aloud: z.string(),
+        stop_reading: z.string(),
+        reading: z.string(),
+        reading_unsupported: z.string(),
+        reading_error: z.string(),
+        no_content: z.string(),
+        reset: z.string(),
+        preferences_error: z.string(),
+    }),
     languages: z.array(z.object({
         locale: z.string(),
         name: z.string()

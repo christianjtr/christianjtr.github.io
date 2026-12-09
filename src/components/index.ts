@@ -4,6 +4,7 @@ export { default as LinkButton } from './ui/LinkButton.astro';
 export { default as ExternalLinkIcon } from './ui/ExternalLinkIcon.astro';
 export { default as AsyncImage } from './ui/AsyncImage.astro';
 export { default as AIContextButton } from './ui/AIContextButton.astro';
+export { default as AccessibilityButton } from './ui/AccessibilityButton.astro';
 export { default as VerticalSpacer } from './layout/VerticalSpacer.astro';
 export { default as Section } from './layout/Section.astro';
 export { default as ModalHeader } from './layout/ModalHeader.astro';

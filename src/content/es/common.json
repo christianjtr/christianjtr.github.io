@@ -56,6 +56,22 @@
     "header": {
         "languages_title": "Idiomas",
         "theme_toggle": "Cambiar tema de color",
+        "accessibility": {
+            "title": "Opciones de accesibilidad",
+            "description": "Personaliza cómo ves y escuchas el contenido de esta página.",
+            "open": "Abrir opciones de accesibilidad",
+            "close": "Cerrar opciones de accesibilidad",
+            "text_size": "Tamaño del texto",
+            "high_contrast": "Alto contraste",
+            "read_aloud": "Escuchar",
+            "stop_reading": "Detener",
+            "reading": "Leyendo la página",
+            "reading_unsupported": "La lectura en voz alta no está disponible en este navegador.",
+            "reading_error": "No se pudo completar la lectura en voz alta.",
+            "no_content": "No se encontró contenido para leer.",
+            "reset": "Restablecer ajustes",
+            "preferences_error": "No se pudieron guardar los ajustes en este navegador."
+        },
         "languages": [
             {
                 "locale": "en",
