@@ -88,7 +88,7 @@ const grokHref = `https://grok.com/?q=${encodedUrlPrompt}`;
   </details>
 </div>
 
-<script is:inline define:vars={{ promptInstruction }}>
+<script is:inline define:vars={{ promptInstruction, copyOption }}>
   const button = document.getElementById('ai-context-button');
   const labelSpan = document.getElementById('ai-button-text');
   const menu = document.querySelector('.ai-context-menu');
@@ -137,10 +137,8 @@ const grokHref = `https://grok.com/?q=${encodedUrlPrompt}`;
     });
 
     menu.querySelectorAll('a[href]').forEach((link) => {
-      link.addEventListener('click', async (e) => {
-        e.preventDefault();
-        await copyAndConfirm();
-        window.open(link.href, '_blank', 'noopener,noreferrer');
+      link.addEventListener('click', () => {
+        void copyAndConfirm();
         closeMenu();
       });
     });

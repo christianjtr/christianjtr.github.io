@@ -17,7 +17,7 @@ const entry = await getEntry(lang as ContentDataEntryType, `${lang}/${CONTENT.CO
 const { header } = (entry?.data as AboutMeData) || {};
 ---
 
-<header class="site-header" transition:name="header" transition:persist>
+<header class="site-header">
     <div class="navbar-container">
         <div class="navbar">
             <div class="navbar-start">
@@ -50,7 +50,7 @@ const { header } = (entry?.data as AboutMeData) || {};
                     </ul>
                 </details>
                 <label class="btn btn-circle btn-ghost swap swap-rotate header-control">
-                    <input id="theme-controller" type="checkbox" class="theme-controller" value="synthwave" />
+                    <input id="theme-controller" type="checkbox" class="theme-controller" />
                     <span class="sr-only">{header.theme_toggle}</span>
                     <SunIcon aria-hidden="true" />
                     <MoonIcon aria-hidden="true" />
@@ -133,15 +133,32 @@ const { header } = (entry?.data as AboutMeData) || {};
             (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
         
         const root = document.documentElement;
-        const storedTheme = localStorage.getItem(STORAGE_KEY);
+        let storedTheme = null;
+        try {
+            storedTheme = localStorage.getItem(STORAGE_KEY);
+        } catch {
+            storedTheme = null;
+        }
         
         const initialTheme = (storedTheme === 'dark' || storedTheme === 'light') 
             ? storedTheme
             : getSystemPreference();
 
         root.setAttribute('data-theme', initialTheme);
-        root.setAttribute('theme', initialTheme);
-        themeControllerSwitch.checked = (initialTheme === "dark");
+        if (themeControllerSwitch) {
+            themeControllerSwitch.checked = (initialTheme === "dark");
+        }
+
+        try {
+            const storedFontSize = Number(localStorage.getItem('accessibility-font-size'));
+            if ([110, 120].includes(storedFontSize)) {
+                root.style.fontSize = `${storedFontSize}%`;
+            }
+            root.dataset.accessibilityContrast =
+                localStorage.getItem('accessibility-high-contrast') === 'true' ? 'high' : 'normal';
+        } catch {
+            // Storage can be unavailable in privacy-focused browsers.
+        }
     })();
     
     document.addEventListener("DOMContentLoaded", () => {
@@ -151,8 +168,11 @@ const { header } = (entry?.data as AboutMeData) || {};
             themeControllerSwitch.addEventListener("change", () => {
                 const selectedTheme = themeControllerSwitch.checked ? "dark" : "light";
                 rootElement.setAttribute('data-theme', selectedTheme);
-                rootElement.setAttribute('theme', selectedTheme);
-                localStorage.setItem(STORAGE_KEY, selectedTheme);
+                try {
+                    localStorage.setItem(STORAGE_KEY, selectedTheme);
+                } catch {
+                    // Storage can be unavailable in privacy-focused browsers.
+                }
             });
         }
 
@@ -176,9 +196,12 @@ const { header } = (entry?.data as AboutMeData) || {};
                 const href = link.getAttribute('href') || '';
                 const match = href.match(/^\/([a-z]{2})\//);
                 if (match && match[1]) {
-                    localStorage.setItem(LOCALE_STORAGE_KEY, match[1]);
-                    // Reset banner dismissed state when user explicitly changes language
-                    localStorage.removeItem(BANNER_DISMISSED_KEY);
+                    try {
+                        localStorage.setItem(LOCALE_STORAGE_KEY, match[1]);
+                        localStorage.removeItem(BANNER_DISMISSED_KEY);
+                    } catch {
+                        // Storage can be unavailable in privacy-focused browsers.
+                    }
                 }
             });
         });

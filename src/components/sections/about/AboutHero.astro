@@ -48,7 +48,7 @@ const { sectionAbout, activeAvatar } = Astro.props;
                 ))}
             </div>
         </details>
-        <figure class="avatar-image about-avatar" transition:name="avatar">
+        <figure class="avatar-image about-avatar">
             <Image src={activeAvatar} alt={sectionAbout.my_name} />
         </figure>
         <div class="avatar-message">

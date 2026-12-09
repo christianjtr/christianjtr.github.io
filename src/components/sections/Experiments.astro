@@ -34,7 +34,12 @@ const uniqueTopics = Array.from(
         topics.set(topic, (topics.get(topic) ?? 0) + 1);
         return topics;
     }, new Map<string, number>())
-).sort((a, b) => topicOrder.indexOf(a[0]) - topicOrder.indexOf(b[0]));
+).sort((a, b) => {
+    const aIndex = topicOrder.indexOf(a[0]);
+    const bIndex = topicOrder.indexOf(b[0]);
+    return (aIndex < 0 ? Number.POSITIVE_INFINITY : aIndex)
+        - (bIndex < 0 ? Number.POSITIVE_INFINITY : bIndex);
+});
 ---
 
 <div class="bg-primary/5 py-8 sm:py-10" id={header.main_sections[2].anchorId}>
@@ -371,10 +376,19 @@ const uniqueTopics = Array.from(
             layoutButtons.forEach(button => {
                 button.setAttribute('aria-pressed', String(button.dataset.layoutView === layout));
             });
-            window.localStorage.setItem('experiments-layout', layout);
+            try {
+                window.localStorage.setItem('experiments-layout', layout);
+            } catch {
+                // Storage can be unavailable in privacy-focused browsers.
+            }
         };
 
-        const savedLayout = window.localStorage.getItem('experiments-layout');
+        let savedLayout: string | null = null;
+        try {
+            savedLayout = window.localStorage.getItem('experiments-layout');
+        } catch {
+            savedLayout = null;
+        }
         applyLayout(savedLayout === 'compact' ? 'compact' : 'grid');
 
         layoutButtons.forEach(button => {
@@ -432,8 +446,8 @@ const uniqueTopics = Array.from(
             appliedUrlFilter = true;
         }
 
+        applyFilters();
         if (appliedUrlFilter) {
-            applyFilters();
             clearUrlParams();
         }
 
@@ -464,5 +478,4 @@ const uniqueTopics = Array.from(
     };
 
     setupFilters();
-    document.addEventListener('astro:after-swap', setupFilters);
 </script>

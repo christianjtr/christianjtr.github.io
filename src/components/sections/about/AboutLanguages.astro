@@ -81,9 +81,7 @@ const { languages, languageTip } = Astro.props;
         observer.observe(container);
     }
 
-    // Run on initial load and after Astro page transitions
     initLanguageMeterObserver();
-    document.addEventListener('astro:page-load', initLanguageMeterObserver);
 </script>
 
 <style is:global>
