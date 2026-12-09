@@ -1,0 +1,198 @@
+{
+  "planHash": "bf0ad9b068fe7e6bf321966aaa43075656ad05a4765c4027bbe22d20a0262cc7",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-09T01:15:17.4173600Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 546,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "build-passes",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\n\u003E christianjtr.github.io@1.28.2 build /Users/christiantorrealba/christianjtr.github/christianjtr.github.io\n\u003E astro check \u0026\u0026 astro build\n\n02:15:08 [vite] Re-optimizing dependencies because lockfile has changed\n02:15:09 [content] Syncing content\n02:15:09 [content] Synced content\n02:15:09 [types] Generated 370ms\n02:15:09 [check] Getting diagnostics for Astro files in /Users/christiantorrealba/christianjtr.github/christianjtr.github.io...\nResult (62 files): \n- 0 errors\n- 0 warnings\n- 0 hints\n\n02:15:12 [content] Syncing content\n02:15:12 [content] Synced content\n02:15:12 [types] Generated 381ms\n02:15:12 [build] output: \u0022static\u0022\n02:15:12 [build] mode: \u0022static\u0022\n02:15:12 [build] directory: /Users/christiantorrealba/christianjtr.github/christianjtr.github.io/dist/\n02:15:12 [build] Collecting build info...\n02:15:12 [build] \u2713 Completed in 391ms.\n02:15:12 [build] Building static entrypoints...\n/*! \uD83C\uDF3C daisyUI 5.5.4 */\n02:15:13 [vite] \u2713 built in 1.00s\n02:15:13 [vite] \u2713 built in 18ms\n02:15:13 [build] Rearranging server assets...\n\n generating static routes \n02:15:13   \u251C\u2500 /sitemap-index.xml (\u002B8ms) \n02:15:13   \u251C\u2500 /es/index.html (\u002B110ms) \n02:15:13   \u251C\u2500 /en/index.html (\u002B8ms) \n02:15:13   \u251C\u2500 /fr/index.html (\u002B7ms) \n02:15:13   \u251C\u2500 /index.html (\u002B4ms) \n02:15:13 \u2713 Completed in 375ms.\n\n generating optimized images \n02:15:13   \u25B6 /_astro/brand_logo.DRN_yRuZ_Z2v8V6f.webp (reused cache entry) (\u002B2ms) (1/30)\n02:15:13   \u25B6 /_astro/me-es.C91TqOBq_Z1kas1C.webp (reused cache entry) (\u002B2ms) (2/30)\n02:15:13   \u25B6 /_astro/wave.Bnha3VPm_ZVB81K.webp (reused cache entry) (\u002B2ms) (3/30)\n02:15:13   \u25B6 /_astro/development-workflow.BD8c1mRL_ZaAYiw.webp (reused cache entry) (\u002B2ms) (4/30)\n02:15:13   \u25B6 /_astro/agent-orchestrator.Bh9oY5Ss_Zr6Ww0.webp (reused cache entry) (\u002B2ms) (5/30)\n02:15:13   \u25B6 /_astro/crystal_ball.CHTQkXpV_2vju1V.webp (reused cache entry) (\u002B2ms) (6/30)\n02:15:13   \u25B6 /_astro/manage-employees.ClyzGKDE_Z1HlxzW.webp (reused cache entry) (\u002B2ms) (7/30)\n02:15:13   \u25B6 /_astro/vitalscope.CEEo4hDZ_ttUtQ.webp (reused cache entry) (\u002B2ms) (8/30)\n02:15:13   \u25B6 /_astro/tasklane.xC4-lCCT_Z16a2cL.webp (reused cache entry) (\u002B2ms) (9/30)\n02:15:13   \u25B6 /_astro/rag-3-ways.CbJ51z7u_5i5pM.webp (reused cache entry) (\u002B3ms) (10/30)\n02:15:13   \u25B6 /_astro/team_memory_health.DqU7lkPA_1qsr1F.webp (reused cache entry) (\u002B3ms) (11/30)\n02:15:13   \u25B6 /_astro/semantic_graph_cli.CEA1hXJd_Zfr3FL.webp (reused cache entry) (\u002B4ms) (12/30)\n02:15:13   \u25B6 /_astro/sticky_notes.CmeHAENO_Z1HWGPF.webp (reused cache entry) (\u002B2ms) (13/30)\n02:15:13   \u25B6 /_astro/graphql_api_architecture.CXixwHI1_Z2obm9o.webp (reused cache entry) (\u002B2ms) (14/30)\n02:15:13   \u25B6 /_astro/dynamic_pricing_calendar.CqecehiM_Zitj6z.webp (reused cache entry) (\u002B2ms) (15/30)\n02:15:13   \u25B6 /_astro/cognitive_usability_tool.ch3v0FAq_ZYKrLR.webp (reused cache entry) (\u002B2ms) (16/30)\n02:15:13   \u25B6 /_astro/bi_project.ZMeyMv3t_1Tde6.webp (reused cache entry) (\u002B2ms) (17/30)\n02:15:13   \u25B6 /_astro/engineer_management.BYQVy0Ol_Z2kzRPr.webp (reused cache entry) (\u002B2ms) (18/30)\n02:15:13   \u25B6 /_astro/tv_app.DypYGl3c_1H0g3z.webp (reused cache entry) (\u002B2ms) (19/30)\n02:15:13   \u25B6 /_astro/design_process.BC9yJkSj_4tDGq.webp (reused cache entry) (\u002B3ms) (20/30)\n02:15:13   \u25B6 /_astro/circuitos.BMBjOSZN_Z2tlxNR.webp (reused cache entry) (\u002B3ms) (21/30)\n02:15:13   \u25B6 /_astro/ar_project.Dw5aQ7-U_4LmBR.webp (reused cache entry) (\u002B5ms) (22/30)\n02:15:13   \u25B6 /_astro/kml_project.DMpeFZfA_Lgasl.webp (reused cache entry) (\u002B4ms) (23/30)\n02:15:13   \u25B6 /_astro/stuart_case_study.CCsfDwhV_XXlXS.webp (reused cache entry) (\u002B3ms) (24/30)\n02:15:13   \u25B6 /_astro/optimus_case_study.CHYWC58K_ZYV06H.webp (reused cache entry) (\u002B4ms) (25/30)\n02:15:13   \u25B6 /_astro/sipo_project.CTdxJ1lU_1lswrC.webp (reused cache entry) (\u002B5ms) (26/30)\n02:15:13   \u25B6 /_astro/zeelo_case_study.Bp9k94kc_ZtHdcG.webp (reused cache entry) (\u002B4ms) (27/30)\n02:15:13   \u25B6 /_astro/me.DxISVjDz_2wJJYv.webp (reused cache entry) (\u002B4ms) (28/30)\n02:15:13   \u25B6 /_astro/me-fr.C0MOaNmR_ZqiC8t.webp (reused cache entry) (\u002B3ms) (29/30)\n02:15:13   \u25B6 /_astro/capem_case_study.C1_ZGaS0_Z14vHDX.webp (reused cache entry) (\u002B4ms) (30/30)\n02:15:13 \u2713 Completed in 10m\n\u2026[truncated]",
+        "durationMs": 6254
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\n\u003E christianjtr.github.io@1.28.2 test /Users/christiantorrealba/christianjtr.github/christianjtr.github.io\n\u003E vitest run\n\n\n RUN  v5.1.1 /Users/christiantorrealba/christianjtr.github/christianjtr.github.io\n\n\n Test Files  1 passed (1)\n      Tests  2 passed (2)\n   Start at  02:15:14\n   Duration  127ms (transform 54%, import 28%, tests 10%, worker 8%)\n\n",
+        "durationMs": 892,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 2,
+          "testsPassed": 2,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "browser-tests-pass",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\n\u003E christianjtr.github.io@1.28.2 test:e2e /Users/christiantorrealba/christianjtr.github/christianjtr.github.io\n\u003E playwright test\n\n\nRunning 2 tests using 2 workers\n\n  \u2713  2 tests/e2e/experiments.spec.ts:25:1 \u203A keeps the same five experiments pinned first in every locale (815ms)\n  \u2713  1 tests/e2e/experiments.spec.ts:35:1 \u203A shuffles only unpinned experiments and preserves WIP filtering (1.5s)\n\n  2 passed (2.0s)\n",
+        "durationMs": 2818
+      },
+      {
+        "name": "spanish-home-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022es\u0022 data-theme=\u0022light\u0022 theme=\u0022light\u0022 data-astro-cid-m3zpgalb\u003E\u003Chead\u003E\u003Cmeta charset=\u0022utf-8\u0022\u003E\u003Clink rel=\u0022icon\u0022 type=\u0022image/svg\u002Bxml\u0022 href=\u0022/favicon.ico\u0022\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width\u0022\u003E\u003Cmeta name=\u0022generator\u0022 content=\u0022Astro v7.4.13\u0022\u003E\u003Clink rel=\u0022preload\u0022 href=\u0022/node_modules/.pnpm/@fontsource\u002Blato@5.2.7/node_modules/@fontsource/lato/files/lato-latin-400-normal.woff2\u0022 as=\u0022font\u0022 type=\u0022font/woff2\u0022 crossorigin\u003E\u003Cmeta name=\u0022author\u0022 content=\u0022Christian Jos\u00E9 Torrealba Rond\u00F3n\u0022\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://christianjtr.github.io/es/\u0022\u003E\u003Clink rel=\u0022alternate\u0022 hreflang=\u0022es\u0022 href=\u0022https://christianjtr.github.io/es/\u0022\u003E\u003Clink rel=\u0022alternate\u0022 hreflang=\u0022en\u0022 href=\u0022https://christianjtr.github.io/en/\u0022\u003E\u003Clink rel=\u0022alternate\u0022 hreflang=\u0022fr\u0022 href=\u0022https://christianjtr.github.io/fr/\u0022\u003E\u003Clink rel=\u0022alternate\u0022 hreflang=\u0022x-default\u0022 href=\u0022https://christianjtr.github.io/en/\u0022\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://christianjtr.github.io/es/\u0022\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022Christian Jos\u00E9 Torrealba Rond\u00F3n\u0022\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Ingeniero orientado a producto. Soluciones t\u00E9cnicas, sistemas e IA ag\u00E9ntica.\u0022\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Ingeniero orientado a producto. Soluciones t\u00E9cnicas, sistemas e IA ag\u00E9ntica.\u0022\u003E\u003Cmeta property=\u0022og:image\u0022 content=\u0022https://raw.githubusercontent.com/christianjtr/christianjtr.github.io/refs/heads/main/public/web_cover.png\u0022\u003E\u003Cmeta property=\u0022og:image:alt\u0022 content=\u0022Christian Jos\u00E9 Torrealba Rond\u00F3n\u0022\u003E\u003Cmeta property=\u0022og:image:width\u0022 content=\u00221200\u0022\u003E\u003Cmeta property=\u0022og:image:height\u0022 content=\u0022630\u0022\u003E\u003Cmeta property=\u0022og:locale\u0022 content=\u0022es\u0022\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022Christian Jos\u00E9 Torrealba Rond\u00F3n\u0022\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary_large_image\u0022\u003E\u003Cmeta name=\u0022twitter:domain\u0022 content=\u0022christianjtr.github.io\u0022\u003E\u003Cmeta name=\u0022twitter:url\u0022 content=\u0022https://christianjtr.github.io/es/\u0022\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022Christian Jos\u00E9 Torrealba Rond\u00F3n\u0022\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Ingeniero orientado a producto. Soluciones t\u00E9cnicas, sistemas e IA ag\u00E9ntica.\u0022\u003E\u003Cmeta name=\u0022twitter:image\u0022 content=\u0022https://raw.githubusercontent.com/christianjtr/christianjtr.github.io/refs/heads/main/public/web_cover.png\u0022\u003E\u003Cmeta name=\u0022twitter:image:alt\u0022 content=\u0022Christian Jos\u00E9 Torrealba Rond\u00F3n\u0022\u003E\u003Cscript type=\u0022application/ld\u002Bjson\u0022\u003E{\u0022@context\u0022:\u0022https://schema.org\u0022,\u0022@type\u0022:\u0022Person\u0022,\u0022name\u0022:\u0022Christian Jos\u00E9 Torrealba Rond\u00F3n\u0022,\u0022url\u0022:\u0022https://christianjtr.github.io/es/\u0022,\u0022image\u0022:\u0022https://raw.githubusercontent.com/christianjtr/christianjtr.github.io/refs/heads/main/public/web_cover.png\u0022,\u0022sameAs\u0022:[\u0022https://github.com/christianjtr\u0022,\u0022https://linkedin.com/in/christianjtr\u0022],\u0022jobTitle\u0022:\u0022Senior Product Software Engineer\u0022,\u0022worksFor\u0022:{\u0022@type\u0022:\u0022Organization\u0022,\u0022name\u0022:\u0022Freelance / Independent\u0022}}\u003C/script\u003E\u003Ctitle\u003EChristian Jos\u00E9 Torrealba Rond\u00F3n\u003C/title\u003E\u003Cstyle data-vite-dev-id=\u0022/Users/christiantorrealba/christianjtr.github/christianjtr.github.io/node_modules/.pnpm/astro@7.4.13_@types\u002Bnode@22.19.1_esbuild@0.28.1_jiti@2.6.1_yaml@2.9.1/node_modules/astro/components/viewtransitions.css\u0022\u003E@keyframes astroFadeInOut {\n\tfrom {\n\t\topacity: 1;\n\t}\n\tto {\n\t\topacity: 0;\n\t}\n}\n\n@keyframes astroFadeIn {\n\tfrom {\n\t\topacity: 0;\n\t\tmix-blend-mode: plus-lighter;\n\t}\n\tto {\n\t\topacity: 1;\n\t\tmix-blend-mode: plus-lighter;\n\t}\n}\n\n@keyframes astroFadeOut {\n\tfrom {\n\t\topacity: 1;\n\t\tmix-blend-mode: plus-lighter;\n\t}\n\tto {\n\t\topacity: 0;\n\t\tmix-blend-mode: plus-lighter;\n\t}\n}\n\n@keyframes astroSlideFromRight {\n\tfrom {\n\t\ttransform: translateX(100%);\n\t}\n}\n\n@keyframes astroSlideFromLeft {\n\tfrom {\n\t\ttransform: translateX(-100%);\n\t}\n}\n\n@keyframes astroSlideToRight {\n\tto {\n\t\ttransform: translateX(100%);\n\t}\n}\n\n@keyframes astroSlideToLeft {\n\tto {\n\t\ttransform: translateX(-100%);\n\t}\n}\n\n@media (prefers-reduced-motion) {\n\t::view-transition-group(*),\n\t::view-transition-old(*),\n\t::view-transition-new(*) {\n\t\tanimation: none !important;\n\t}\n\n\t[data-astro-transition-scope] {\n\t\tanimation: none !important;\n\t}\n}\n\u003C/style\u003E\u003Cstyle data-vite-dev-id=\u0022/Users/christiantorrealba/christianjtr.github/christianjtr.github.io/node_module\n\u2026[truncated]",
+        "durationMs": 117
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "args": [
+          "install",
+          "--frozen-lockfile"
+        ],
+        "cwd": "/Users/christiantorrealba/christianjtr.github/christianjtr.github.io",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/node",
+        "nodeVersion": "v25.8.2",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "packageManagerVersion": "10.20.0",
+        "cleanup": {
+          "RootProcessId": 82058,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "build-passes",
+        "resolvedExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "/Users/christiantorrealba/christianjtr.github/christianjtr.github.io",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/node",
+        "nodeVersion": "v25.8.2",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "packageManagerVersion": "10.20.0",
+        "cleanup": {
+          "RootProcessId": 82098,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "args": [
+          "test"
+        ],
+        "cwd": "/Users/christiantorrealba/christianjtr.github/christianjtr.github.io",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/node",
+        "nodeVersion": "v25.8.2",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "packageManagerVersion": "10.20.0",
+        "cleanup": {
+          "RootProcessId": 82191,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "browser-tests-pass",
+        "resolvedExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "args": [
+          "run",
+          "test:e2e"
+        ],
+        "cwd": "/Users/christiantorrealba/christianjtr.github/christianjtr.github.io",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/node",
+        "nodeVersion": "v25.8.2",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "packageManagerVersion": "10.20.0",
+        "cleanup": {
+          "RootProcessId": 82245,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "spanish-home-route-serves",
+        "resolvedExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "4321"
+        ],
+        "cwd": "/Users/christiantorrealba/christianjtr.github/christianjtr.github.io",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/node",
+        "nodeVersion": "v25.8.2",
+        "packageManager": "pnpm",
+        "packageManagerExecutable": "/Users/christiantorrealba/.nvm/versions/node/v25.8.2/bin/pnpm",
+        "packageManagerVersion": "10.20.0",
+        "cleanup": {
+          "RootProcessId": 82305,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
