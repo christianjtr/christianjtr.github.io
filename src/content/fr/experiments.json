@@ -3,7 +3,7 @@
         "id": "tool-development-workflow",
         "section": "experiments",
         "title": "Development Workflow — Un workflow de développement avec validation humaine pour les agents de code",
-        "description": "Une Agent Skill open source qui fournit aux agents de programmation un workflow cohérent, soumis à une validation humaine et réutilisable d'un dépôt à l'autre. Elle combine l'analyse initiale du dépôt, une approche légère de Trunk-Based Development et GitHub Flow, des branches organisées par domaine, Conventional Commits, la continuité du projet grâce à MEMORY.md, HANDOFF.md, aux ADR et aux registres de décisions, ainsi que le travail parallèle sans chevauchement. Des points de validation explicites encadrent les plans, les décisions irréversibles et chaque commit, tandis que les push, merges et déploiements nécessitent une autorisation distincte. Compatible avec Claude Code, Codex, OpenCode et Antigravity.",
+        "description": "Une Agent Skill open source qui fournit aux agents un workflow de dépôt cohérent et supervisé, réunissant pratiques Git, contexte persistant et travail parallèle. Des validations explicites laissent aux personnes le contrôle des plans, des modifications et des déploiements. Compatible avec Claude Code, Codex, OpenCode et Antigravity.",
         "image": "/src/assets/images/experiments/development-workflow.jpeg",
         "tags": [
             "Agent Skills / Agents de programmation",

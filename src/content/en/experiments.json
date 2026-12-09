@@ -3,7 +3,7 @@
         "id": "tool-development-workflow",
         "section": "experiments",
         "title": "Development Workflow — A Human-Reviewed Workflow for Coding Agents",
-        "description": "An open-source Agent Skill providing coding agents with a consistent, human-reviewed repository development workflow. It combines repository discovery, lightweight Trunk-Based Development and GitHub Flow, scoped branches, Conventional Commits, persistent project context through MEMORY.md, HANDOFF.md, ADRs and decision records, and non-overlapping parallel work. Explicit approval gates keep developers in control of plans, irreversible decisions, commits, pushes, merges and deployments. Compatible with Claude Code, Codex, OpenCode and Antigravity.",
+        "description": "An open-source Agent Skill that gives coding agents a consistent, human-reviewed repository workflow, combining Git practices, persistent project context, and parallel work. Approval gates keep people in control of plans, changes, and deployments. Compatible with Claude Code, Codex, OpenCode, and Antigravity.",
         "image": "/src/assets/images/experiments/development-workflow.jpeg",
         "tags": [
             "Agent Skills / Coding Agents",
