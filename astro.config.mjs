@@ -11,14 +11,7 @@ export default defineConfig({
   vite: {
     resolve: {
       alias: {
-        '@assets': path.resolve(srcDir, 'assets'),
-        '@content': path.resolve(srcDir, 'content'),
-        '@components': path.resolve(srcDir, 'components'),
-        '@layouts': path.resolve(srcDir, 'layouts'),
         '@styles': path.resolve(srcDir, 'styles'),
-        '@schemas': path.resolve(srcDir, 'schemas'),
-        '@app-types': path.resolve(srcDir, 'types'),
-        '@utils': path.resolve(srcDir, 'utils'),
       },
     },
     plugins: [tailwindcss()],
