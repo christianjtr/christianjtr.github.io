@@ -19,7 +19,8 @@ test.beforeEach(async ({ page }) => {
             { name: 'Jorge', lang: 'es-ES' },
             { name: 'Amélie', lang: 'fr-FR' }
         ];
-        let availableVoices = new URLSearchParams(location.search).has('delayed-voices') ? [] : voices;
+        const searchParams = new URLSearchParams(location.search);
+        let availableVoices = searchParams.has('delayed-voices') || searchParams.has('no-voices') ? [] : voices;
         const voiceListeners = new Set<(event: Event) => void>();
         let delayedVoiceEventScheduled = false;
         const testWindow = window as Window & { __spokenUtterances?: SpokenUtterance[] };
@@ -46,7 +47,12 @@ test.beforeEach(async ({ page }) => {
                 addEventListener: (type: string, listener: (event: Event) => void) => {
                     if (type !== 'voiceschanged') return;
                     voiceListeners.add(listener);
-                    if (availableVoices.length === 0 && voiceListeners.size >= 2 && !delayedVoiceEventScheduled) {
+                    if (
+                        searchParams.has('delayed-voices')
+                        && availableVoices.length === 0
+                        && voiceListeners.size >= 2
+                        && !delayedVoiceEventScheduled
+                    ) {
                         delayedVoiceEventScheduled = true;
                         window.setTimeout(() => {
                             availableVoices = voices;
@@ -81,6 +87,17 @@ test('waits for Chrome voices to load before selecting the page language', async
         language: 'es-ES',
         voice: 'Mónica'
     });
+});
+
+test('does not fall back to an English voice when the page language is unavailable', async ({ page }) => {
+    await page.goto('/es/?no-voices=1');
+    await page.locator('#accessibility-trigger').click();
+    await page.locator('#accessibility-read-aloud').click();
+
+    await expect(page.locator('#accessibility-status')).toHaveText(
+        'No hay una voz instalada que coincida con el idioma de esta página.'
+    );
+    expect(await spokenUtterances(page)).toEqual([]);
 });
 
 test('speaks each localized page with a matching feminine voice when available', async ({ page }) => {

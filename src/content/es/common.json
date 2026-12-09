@@ -68,6 +68,7 @@
             "reading": "Leyendo la página",
             "reading_unsupported": "La lectura en voz alta no está disponible en este navegador.",
             "reading_error": "No se pudo completar la lectura en voz alta.",
+            "reading_voice_unavailable": "No hay una voz instalada que coincida con el idioma de esta página.",
             "no_content": "No se encontró contenido para leer.",
             "reset": "Restablecer ajustes",
             "preferences_error": "No se pudieron guardar los ajustes en este navegador."

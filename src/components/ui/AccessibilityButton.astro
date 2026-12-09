@@ -104,6 +104,7 @@ const { labels } = Astro.props;
                 data-unsupported-label={labels.reading_unsupported}
                 data-error-label={labels.reading_error}
                 data-empty-label={labels.no_content}
+                data-voice-unavailable-label={labels.reading_voice_unavailable}
                 data-preferences-error-label={labels.preferences_error}
             ></p>
             <button id="accessibility-reset" class="accessibility-reset" type="button">
@@ -470,7 +471,7 @@ const { labels } = Astro.props;
                     availableVoices = latestVoices;
                 }
                 finish(availableVoices);
-            }, 1000);
+            }, 2000);
             synthesis.addEventListener('voiceschanged', handleVoicesChanged);
         });
     };
@@ -510,6 +511,7 @@ const { labels } = Astro.props;
             unsupported: status.dataset.unsupportedLabel ?? '',
             error: status.dataset.errorLabel ?? '',
             empty: status.dataset.emptyLabel ?? '',
+            voiceUnavailable: status.dataset.voiceUnavailableLabel ?? '',
             preferencesError: status.dataset.preferencesErrorLabel ?? '',
         };
         let fontSize = 100;
@@ -693,6 +695,12 @@ const { labels } = Astro.props;
             }
 
             const voice = getPreferredSpeechVoice(voices, language);
+            if (!voice) {
+                isReading = false;
+                updateReadAloudButton();
+                announce(labels.voiceUnavailable);
+                return;
+            }
             speakChunk(chunks, run, voice?.lang || language, voice);
         });
 

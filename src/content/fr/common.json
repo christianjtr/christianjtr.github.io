@@ -68,6 +68,7 @@
             "reading": "Lecture de la page en cours",
             "reading_unsupported": "La lecture à voix haute n’est pas disponible dans ce navigateur.",
             "reading_error": "La lecture à voix haute n’a pas pu aboutir.",
+            "reading_voice_unavailable": "Aucune voix correspondant à la langue de cette page n’est installée.",
             "no_content": "Aucun contenu de page à lire.",
             "reset": "Réinitialiser les préférences",
             "preferences_error": "Impossible d’enregistrer les préférences dans ce navigateur."

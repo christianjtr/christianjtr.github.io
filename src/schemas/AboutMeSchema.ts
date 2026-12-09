@@ -88,6 +88,7 @@ const HeaderSchema = z.object({
         reading: z.string(),
         reading_unsupported: z.string(),
         reading_error: z.string(),
+        reading_voice_unavailable: z.string(),
         no_content: z.string(),
         reset: z.string(),
         preferences_error: z.string(),

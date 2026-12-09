@@ -68,6 +68,7 @@
             "reading": "Reading the page",
             "reading_unsupported": "Read aloud is not available in this browser.",
             "reading_error": "Could not complete read aloud.",
+            "reading_voice_unavailable": "No matching voice is installed for this page language.",
             "no_content": "No page content was found to read.",
             "reset": "Reset preferences",
             "preferences_error": "Preferences could not be saved in this browser."
