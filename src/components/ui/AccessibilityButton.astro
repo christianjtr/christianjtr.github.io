@@ -438,6 +438,43 @@ const { labels } = Astro.props;
         });
     }
 
+    const loadSpeechVoices = () => {
+        const synthesis = window.speechSynthesis;
+        const voices = synthesis.getVoices();
+        if (voices.length > 0) {
+            availableVoices = voices;
+            return Promise.resolve(voices);
+        }
+        if (availableVoices.length > 0) {
+            return Promise.resolve(availableVoices);
+        }
+
+        return new Promise<SpeechSynthesisVoice[]>((resolve) => {
+            let timeoutId = 0;
+            const finish = (loadedVoices: SpeechSynthesisVoice[]) => {
+                synthesis.removeEventListener('voiceschanged', handleVoicesChanged);
+                window.clearTimeout(timeoutId);
+                resolve(loadedVoices);
+            };
+            const handleVoicesChanged = () => {
+                const loadedVoices = synthesis.getVoices();
+                if (loadedVoices.length > 0) {
+                    availableVoices = loadedVoices;
+                    finish(loadedVoices);
+                }
+            };
+
+            timeoutId = window.setTimeout(() => {
+                const latestVoices = synthesis.getVoices();
+                if (latestVoices.length > 0) {
+                    availableVoices = latestVoices;
+                }
+                finish(availableVoices);
+            }, 1000);
+            synthesis.addEventListener('voiceschanged', handleVoicesChanged);
+        });
+    };
+
     function initializeAccessibilityControls() {
         const trigger = document.getElementById('accessibility-trigger');
         const dialog = document.getElementById('accessibility-dialog');
@@ -625,7 +662,7 @@ const { labels } = Astro.props;
             savePreferences();
         });
 
-        readAloudButton.addEventListener('click', () => {
+        readAloudButton.addEventListener('click', async () => {
             if (isReading) {
                 stopReading();
                 return;
@@ -646,16 +683,17 @@ const { labels } = Astro.props;
 
             const chunks = chunkText(pageText);
             const language = document.documentElement.lang || navigator.language || 'en';
-            const currentVoices = window.speechSynthesis.getVoices();
-            if (currentVoices.length > 0) {
-                availableVoices = currentVoices;
-            }
-            const voice = getPreferredSpeechVoice(availableVoices, language);
+            const run = ++speechRun;
             isReading = true;
-            speechRun += 1;
             updateReadAloudButton();
             announce('');
-            speakChunk(chunks, speechRun, language, voice);
+            const voices = await loadSpeechVoices();
+            if (run !== speechRun || !isReading) {
+                return;
+            }
+
+            const voice = getPreferredSpeechVoice(voices, language);
+            speakChunk(chunks, run, voice?.lang || language, voice);
         });
 
         resetButton.addEventListener('click', () => {
