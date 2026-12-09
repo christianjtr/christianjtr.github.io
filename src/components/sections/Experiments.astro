@@ -21,7 +21,8 @@ const { section_experiments, common, header } = (commonData?.data as AboutMeData
 const { data: experiments } = experimentsData as { data: Experiment[]};
 
 const experimentsToDisplay = experiments
-    .filter(exp => exp.display && !exp.isSandbox);
+    .filter(exp => exp.display && !exp.isSandbox)
+    .sort((a, b) => (a.pinnedOrder ?? Number.POSITIVE_INFINITY) - (b.pinnedOrder ?? Number.POSITIVE_INFINITY));
 const topicOrderByLocale = {
     en: ['Product & UX', 'Software & APIs', 'AI & Agents', 'Academic & Research'],
     es: ['Producto y UX', 'Software y APIs', 'IA y agentes', 'Académico e investigación'],
@@ -344,15 +345,18 @@ const uniqueTopics = Array.from(
 </style>
 
 <script>
+    import { orderExperiments } from '@utils/experimentOrder';
+
     const setupFilters = () => {
         const cardsContainer = document.querySelector<HTMLElement>('.experiment-cards');
         if (!cardsContainer) return;
 
-        const cards = Array.from(cardsContainer.querySelectorAll<HTMLElement>(':scope > .experiment-card'));
-        for (let index = cards.length - 1; index > 0; index--) {
-            const randomIndex = Math.floor(Math.random() * (index + 1));
-            [cards[index], cards[randomIndex]] = [cards[randomIndex], cards[index]];
-        }
+        const cardEntries = Array.from(cardsContainer.querySelectorAll<HTMLElement>(':scope > .experiment-card'))
+            .map((card) => ({
+                card,
+                pinnedOrder: card.dataset.pinnedOrder ? Number(card.dataset.pinnedOrder) : undefined
+            }));
+        const cards = orderExperiments(cardEntries).map(({ card }) => card);
         cardsContainer.append(...cards);
 
         const topicFilters = document.querySelectorAll<HTMLInputElement>('.topic-filter');

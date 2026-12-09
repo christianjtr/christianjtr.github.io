@@ -1,6 +1,7 @@
 [
     {
         "id": "tool-development-workflow",
+        "pinnedOrder": 1,
         "section": "experiments",
         "title": "Development Workflow — Una metodología de desarrollo supervisada para agentes de código",
         "description": "Una Agent Skill de código abierto que ofrece a los agentes un flujo de trabajo coherente y supervisado, con prácticas Git, contexto persistente y trabajo paralelo. Los puntos de aprobación mantienen a las personas al mando de los planes, cambios y despliegues. Compatible con Claude Code, Codex, OpenCode y Antigravity.",
@@ -22,6 +23,7 @@
     },
     {
         "id": "experiment-rag-three-ways",
+        "pinnedOrder": 2,
         "section": "experiments",
         "title": "RAG: Three Ways — Un experimento controlado de retrieval",
         "description": "Un experimento de retrieval para RAG que compara PostgreSQL + pgvector, MongoDB Atlas Local y Qdrant bajo las mismas condiciones. Utiliza el mismo corpus, estrategia de fragmentación, embeddings ONNX locales y contrato HTTP en los tres motores. Incluye una evaluación de 30 consultas y un showcase didáctico e interactivo que explica la arquitectura, el proceso de recuperación y sus trade-offs técnicos.",
@@ -43,6 +45,7 @@
     },
     {
         "id": "experiment-tasklane-local-first-kanban",
+        "pinnedOrder": 4,
         "section": "experiments",
         "title": "Tasklane — tablero Kanban local-first",
         "description": "Tablero Kanban local-first para organizar proyectos y tareas directamente en el navegador sin cuentas, servidores ni sincronización en la nube. Los datos persisten en IndexedDB con Dexie, con navegación por teclado, cambio de tema y portabilidad mediante respaldos JSON versionados.",
@@ -67,6 +70,7 @@
     },
     {
         "id": "project-agent-orchestrator",
+        "pinnedOrder": 3,
         "section": "experiments",
         "title": "Agent Orchestrator, panel de telemetría de IA en tiempo real",
         "description": "Panel en tiempo real para consultar el estado y la telemetría de agentes de IA simulados. Desarrollado con Vue 3, TypeScript y Docker.",
@@ -88,6 +92,7 @@
     },
     {
         "id": "experiment-data-visualization-error-reporting-chart",
+        "pinnedOrder": 5,
         "section": "experiments",
         "title": "Vitalscope — panel de Web Vitals y salud del gateway",
         "description": "Dashboard autoalojado que reúne en una sola vista la disponibilidad del sitio, Google PageSpeed y Web Vitals de usuarios reales, y la salud del gateway backend. Incluye agentes para navegador y Node.js, recepción segura de métricas y paneles que se generan automáticamente; está en desarrollo activo.",

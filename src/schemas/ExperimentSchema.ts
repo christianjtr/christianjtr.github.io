@@ -21,6 +21,7 @@ export const ExperimentSchema = z.object({
     section: z.literal('experiments'),
     display: z.boolean(),
     isSandbox: z.boolean(),
+    pinnedOrder: z.number().int().positive().optional(),
     abstract: z.string().optional(),
     year: z.number().optional(),
     isWIP: z.boolean().optional()

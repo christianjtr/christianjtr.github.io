@@ -16,6 +16,8 @@ const modalId = `experiment_modal_${experiment.id}`;
 
 <div
     class="card experiment-card"
+    data-experiment-id={experiment.id}
+    data-pinned-order={experiment.pinnedOrder}
     data-topic={experiment.topic}
     data-wip={experiment.isWIP ? 'true' : 'false'}
 >
