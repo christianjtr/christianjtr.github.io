@@ -2,20 +2,18 @@
 import { About, Projects, Experiments, Credentials, SkillSet } from "@components/sections";
 ---
 
-<main>
+<div>
     <About />
     <SkillSet />
     <Projects />
     <Credentials />
     <Experiments />
-    <!-- HINT: Hidden because it is redundant -->
-    <!-- <ProfessionalExperiences />  -->
-</main>
+</div>
 
 <style>
     @reference "tailwindcss";
     
-    main {
+    div {
         @apply flex w-full flex-col;
     }
 </style>

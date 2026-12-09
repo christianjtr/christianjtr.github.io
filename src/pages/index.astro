@@ -1,5 +1,4 @@
 ---
-import { ClientRouter } from 'astro:transitions';
 import { getEntry } from 'astro:content';
 import { i18nLocalesConfig } from '../../i18n.config.mjs'
 import MyOpenGraphComponent from '@components/sections/OpenGraph.astro';
@@ -18,7 +17,6 @@ const { open_graph } = (commonData?.data as AboutMeData) || {};
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <ClientRouter />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <MyOpenGraphComponent lang={defaultLocale} /> 
@@ -87,9 +85,9 @@ const { open_graph } = (commonData?.data as AboutMeData) || {};
       <p>JavaScript is required to detect your preferred language. Please choose:</p>
       <nav aria-label="Language selection">
         <ul>
-          <li><a href="/en/">English</a></li>
-          <li><a href="/es/">Español</a></li>
-          <li><a href="/fr/">Français</a></li>
+          {locales.map((locale) => (
+            <li><a href={`/${locale}/`}>{locale}</a></li>
+          ))}
         </ul>
       </nav>
     </noscript>

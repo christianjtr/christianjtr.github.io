@@ -1,13 +1,13 @@
+import { i18nLocalesConfig } from '../../i18n.config.mjs';
+
 export enum CONTENT {
     COMMON = "common",
     CREDENTIALS = "credentials",
-    EXPERIENCES = "experiences",
     EXPERIMENTS = "experiments",
     PROJECTS = "projects",
-    STUDIES = "studies",
     WORKCASESTUDY = "workcasestudy"
 }
 export type ContentType = `${CONTENT}`;
 
-export const contentDataEntries = ["es", "en", "fr"] as const;
-export type ContentDataEntryType = typeof contentDataEntries[number];
+export const contentDataEntries = i18nLocalesConfig.locales;
+export type ContentDataEntryType = (typeof i18nLocalesConfig.locales)[number];

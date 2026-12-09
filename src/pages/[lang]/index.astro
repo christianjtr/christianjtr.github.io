@@ -3,7 +3,8 @@ import '@fontsource/lato/index.css';
 import latoRegularWoff2 from '@fontsource/lato/files/lato-latin-400-normal.woff2?url';
 import { getEntry } from 'astro:content';
 
-import { contentDataEntries, CONTENT } from '@app-types/Content';
+import { i18nLocalesConfig } from '../../../i18n.config.mjs';
+import { CONTENT } from '@app-types/Content';
 import type { ContentDataEntryType } from '@app-types/Content';
 import type { AboutMeData } from '@schemas/AboutMeSchema';
 import { Header, Footer, MainWrapper } from '@layouts';
@@ -12,7 +13,7 @@ import { OpenGraph } from '@components/sections';
 import '@styles/global.css';
 
 export function getStaticPaths() {
-    const pages = contentDataEntries.map((locale) => ({
+    const pages = i18nLocalesConfig.locales.map((locale) => ({
         params: { lang: locale }
     }));
 
@@ -21,16 +22,14 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const pageTitle = "Christian José Torrealba Rondón";
-const rootTheme = { theme: 'light' };
-
 const entry = await getEntry(lang as ContentDataEntryType, `${lang}/${CONTENT.COMMON}`);
 const { header } = (entry?.data as AboutMeData) || {};
 ---
 
-<html lang={lang} data-theme="light" {...rootTheme}>
+<html lang={lang} data-theme="light">
     <head>
         <meta charset="utf-8" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+        <link rel="icon" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width" />
         <meta name="generator" content={Astro.generator} />
         <link rel="preload" href={latoRegularWoff2} as="font" type="font/woff2" crossorigin />
@@ -39,16 +38,16 @@ const { header } = (entry?.data as AboutMeData) || {};
     </head>
     <body>
         <a href="#main-content" class="skip-link">Skip to main content</a>
-        <Header transition:persist />
+        <Header />
         <LocaleBanner
             currentLocale={lang!}
             languages={header.languages}
             bannerText={header.locale_banner}
         />
         <main id="main-content">
-            <MainWrapper transition:animate="fade" />
+            <MainWrapper />
         </main>
-        <div class="vertical-icon-menu-wrapper hidden lg:flex" transition:persist>
+        <div class="vertical-icon-menu-wrapper hidden lg:flex">
             <VerticalIconMenu />
         </div>
         <button 
@@ -57,13 +56,12 @@ const { header } = (entry?.data as AboutMeData) || {};
             type="button"
             aria-label="Scroll to top"
             aria-hidden="true"
-            transition:name="scroll-top"
         >
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
                 <path d="M12 19V5m0 0L6 11m6-6 6 6" />
             </svg>
         </button>
-        <Footer transition:persist />
+        <Footer />
 
     </body>
 </html>

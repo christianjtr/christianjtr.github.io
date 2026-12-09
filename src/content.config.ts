@@ -8,8 +8,6 @@ import { i18nLocalesConfig } from '../i18n.config.mjs';
 import { AboutMeSchema } from './schemas/AboutMeSchema';
 import { CredentialSchema } from './schemas/CredentialSchema';
 import { ProjectSchema, WorkCaseStudySchema } from './schemas/ProjectSchema';
-import { ExperienceSchema } from './schemas/ExperienceSchema';
-import { StudySchema } from './schemas/StudySchema';
 import { ExperimentSchema } from './schemas/ExperimentSchema';
 
 import type { ContentDataEntryType } from './types/Content';
@@ -20,8 +18,6 @@ const schema = z.union([
     AboutMeSchema,
     CredentialSchema,
     z.array(ProjectSchema),
-    z.array(ExperienceSchema),
-    z.array(StudySchema),
     z.array(ExperimentSchema),
     z.array(WorkCaseStudySchema),
 ]);
