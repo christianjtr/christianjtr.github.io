@@ -1,24 +1,24 @@
 # Christian José Torrealba Rondón
-> Product-minded Engineer | Delivering End-to-End Digital Solutions
+> Product-minded Engineer & Technologist | Systems Thinking, Product Development, and AI-enabled Solutions
 
 ## Overview
-Machine-readable profile of Christian José Torrealba Rondón. Full site: [Portfolio](https://christianjtr.github.io/), [English](https://christianjtr.github.io/en/), [Español](https://christianjtr.github.io/es/), [Français](https://christianjtr.github.io/fr/). Also [LinkedIn](https://www.linkedin.com/in/christianjtr/) and [GitHub](https://github.com/christianjtr). Based in Barcelona, Catalonia, Spain; open to relocation and remote roles.
+Machine-readable professional profile of Christian José Torrealba Rondón. Full site: [Portfolio](https://christianjtr.github.io/), [English](https://christianjtr.github.io/en/), [Español](https://christianjtr.github.io/es/), [Français](https://christianjtr.github.io/fr/). Also [LinkedIn](https://www.linkedin.com/in/christianjtr/) and [GitHub](https://github.com/christianjtr).
 
 ## Executive Summary
-Bridges business and technology to deliver data-driven, user-centric products across logistics, mobility, fintech, data analytics, energy, and supply chain. Experienced collaborating with international teams in agile environments. Uses web technologies, API integrations, and product strategy to transform complex requirements into high-impact digital solutions.
+Product-minded engineer and technologist with a Systems Engineering background, bridging business, product, and technology to shape and deliver end-to-end digital solutions. Experienced in product discovery, requirements definition, solution design, technical decision-making, and cross-functional delivery with international teams. Brings a systems-thinking and data-informed approach to user-centric products across mobility, logistics, fintech, analytics, energy, and supply chain. Currently consulting on digital products while building practical expertise in agentic AI, LLM integrations, and AI-enabled development.
 
 ## Core capabilities
-- **Product engineering:** RFCs, specs, prototyping, agile delivery (Scrum/Kanban), stakeholder alignment, product ownership (PSPO-I, PSM-I, PAL-I), mentoring
-- **Frontend-leaning full-stack:** React, Vue, TypeScript, Node.js; UI architecture; design-system and testing culture (Jest, Cypress, Storybook, Vitest, Playwright). Prior experience with Angular
-- **Integrations:** REST, GraphQL, payment gateways, SMS/email, Twilio, Intercom, route planning (Routific), Google Maps, partner APIs; contract validation with backend/QA
-- **agentic AI:** AI-assisted PoCs and product tooling; DialogFlow KPI chatbot; GenAI for Product Managers (PMI); currently building agentic systems, MCP servers, and related tooling
-- **Data & analytics:** BI/ETL/ELT literacy, dashboards, product analytics (Amplitude, Segment, GA), GIS/maps
+- **Product development:** Discovery, requirements definition, product strategy, prototyping, proof-of-concept delivery, stakeholder alignment, product ownership, and end-to-end feature delivery
+- **Systems thinking and delivery:** Systems analysis, technical specifications (RFCs), architecture decisions, agile practices (Scrum/Kanban), cross-functional collaboration, coaching, and technical leadership
+- **Software engineering:** Frontend-leaning full-stack development, web application architecture, API design and integration, testing, reliability, and observability
+- **AI-enabled solutions:** Hands-on exploration of agentic AI, LLM integrations, MCP, RAG, agent orchestration, workflow automation, and AI-assisted development; developing expertise through independent projects and technical experiments
+- **Data and analytics:** Business intelligence, ETL/ELT, data visualization, product analytics, GIS, and data-informed product decisions
 
 ## Technical ecosystem
 - **Web / frontend:** React, Vue, Angular, Astro, Svelte, TypeScript, Tailwind, SASS, Vite, Webpack, Storybook, Zod, React Query, Redux
 - **Full-stack & data:** Node.js, Python, PHP, GraphQL, REST, Sequelize, Drizzle, MySQL, PostgreSQL, SQL Server, MongoDB, Redis
 - **Integrations & cloud:** Partner APIs, payment/SMS/email, Twilio, Intercom, Google Maps, AWS (S3, CloudWatch, X-Ray), Jenkins, Grafana, Sentry, Elastic
-- **AI & automation:** AI-assisted product/PoC tooling (Webflow, Framer, Glide, WordPress), DialogFlow, agentic-AI, RAGs, and MCPs development
+- **AI & automation:** LLM integrations, agentic AI, RAG, MCP, agent orchestration, workflow automation, and AI-assisted development; practical prototyping with tools such as Webflow, Framer, Glide, and Lovable; earlier chatbot work with DialogFlow
 - **Data viz & BI:** D3, Highcharts, Chart.js, Power BI, Tableau, Pentaho, Qlik Sense
 - **Product & design:** Figma, Amplitude, Google Analytics, Jira, Notion, Zeplin, Linear, Segment
 
@@ -26,11 +26,17 @@ Bridges business and technology to deliver data-driven, user-centric products ac
 
 ## Professional experience
 
-### Product & Technology Consultant (Part-time)
-**Optimus Shanghai** | Spain (Remote - China based company) | Supply Chain & Manufacturing | *Sep 2025 – Present*
-- Collaborated with the founding team to define product direction and translate business needs into technical requirements and priorities.
-- Contributed to proof-of-concept initiatives and early platform flows (landing page and back-office concepts) using modern web and AI-assisted tools to accelerate validation.
-- Explored technical solutions and validated product ideas and user experience on an on-demand basis.
+### Independent Product & Technology Consultant
+**Optimus Shanghai** | Supply Chain & Manufacturing | *Sep 2025 – Present*
+- Partners with the founding team to translate business needs into product requirements and technical priorities for an early-stage supply-chain platform.
+- Contributes to product strategy, proof-of-concept design, and delivery of a modern web presence and internal back-office, using AI-assisted development and rapid prototyping to support validation and delivery.
+- Uses tools including Lovable, Webflow, Glide, and Framer for product prototyping and development.
+
+### Independent AI Engineering Practice
+*Self-directed technical exploration and development | Sep 2025 – Present*
+- Builds practical projects exploring agentic AI, LLM integrations, MCP, RAG, and AI-assisted development workflows.
+- Experiments with agent orchestration, workflow automation, and local-first approaches through prototypes and technical investigations.
+- Documents architectural decisions, implementation approaches, and learnings from the work.
 
 ### Senior Product Software Engineer (Frontend-leaning)
 **Zeelo** | Spain | Intelligent Mobility Solutions | *May 2024 – Jul 2025*
@@ -39,10 +45,6 @@ Bridges business and technology to deliver data-driven, user-centric products ac
 - Mentored the team on product best practices, technical debt reduction and agile processes while ensuring quality through testing and performance monitoring.
 - Partnered with backend teams on APIs built in Python and PHP (Symfony), integrating them into frontend flows and validating contracts end-to-end with QA through full regression testing before release.
 - **Stack:** React, TypeScript, React Query, Redux, Zod, Node.js, Python, Vite, Webpack, Jest, Cypress, Storybook, MySQL, Google Maps, Figma, Notion, Jira
-
-### Career Break – Professional Development
-**Jun 2023 – May 2024**
-Time focused on upskilling through the Expert Diploma in Technology Management (UPV), Scrum.org certifications (PSM-I, PSPO-I, PAL-I), and independent study in modern product and engineering practices.
 
 ### Solutions Engineer (Full Stack Software Engineering)
 **Stuart Delivery** | Spain | Last-mile Logistics | *Oct 2020 – Jun 2023*
@@ -109,3 +111,6 @@ Time focused on upskilling through the Expert Diploma in Technology Management (
 - Spanish: native
 - English: professional proficiency
 - French: pre-intermediate
+
+## AI project explorations
+- **Local-first LLM integrations:** Exploring LLM, MCP, and RAG patterns through practical prototypes, with an interest in local-first approaches.
