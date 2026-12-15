@@ -30,8 +30,8 @@ const promptStrings = {
   task: common.ai_prompt_task,
   instruction: common.ai_instruction,
 };
-const promptInstruction = getProfilePrompt(llmsTextRaw, promptStrings);
 const llmsUrl = new URL('llms.txt', Astro.site ?? 'https://christianjtr.github.io').href;
+const promptInstruction = getProfilePrompt(llmsTextRaw, promptStrings, llmsUrl);
 const encodedUrlPrompt = encodeURIComponent(getProfileUrlPrompt(llmsUrl, promptStrings));
 const chatgptHref = `https://chatgpt.com/?q=${encodedUrlPrompt}`;
 const perplexityHref = `https://www.perplexity.ai/search?q=${encodedUrlPrompt}`;
