@@ -1,6 +1,7 @@
 ---
 import { rrssLinks } from '@utils/rrss';
 import type { AboutMeData } from '@schemas/AboutMeSchema';
+import { AINavLink } from '@components';
 import DropdownIcon from '@assets/svg/dropdown.svg';
 import LinkedInIcon from '@assets/svg/linkedin.svg';
 import GitHubIcon from '@assets/svg/github.svg';
@@ -20,17 +21,25 @@ const { sections } = Astro.props;
     
     <div class="card card-sm dropdown-content z-50 mt-2 mobile-menu-panel">
         <div class="card-body rounded-box border border-base-content/5 bg-base-300 p-3 shadow-xl">
-                <nav aria-label="Mobile navigation">
-                <ul class="menu menu-md p-0 gap-1">
+            <nav aria-label="Mobile navigation">
+                <ul class="menu p-0 gap-1">
                     {sections.filter((section) => section.active).map((section) => (
                         <li>
-                            <a 
-                                class="hover:text-primary active:bg-primary/10 py-3 px-4 rounded-lg" 
-                                href={`#${section.anchorId}`}
-                                aria-label={`Go to ${section.label}`}
-                            >
-                                {section.label}
-                            </a>
+                            {section.emphasized ? (
+                                <AINavLink
+                                    href={section.href ?? `#${section.anchorId}`}
+                                    label={section.label}
+                                    variant="mobile-menu"
+                                />
+                            ) : (
+                                <a
+                                    class="mobile-menu-link hover:text-primary active:bg-primary/10 py-3 px-4 rounded-lg"
+                                    href={section.href ?? `#${section.anchorId}`}
+                                    aria-label={`Go to ${section.label}`}
+                                >
+                                    {section.label}
+                                </a>
+                            )}
                         </li>
                     ))}
                 </ul>
@@ -76,6 +85,8 @@ const { sections } = Astro.props;
 </script>
 
 <style>
+    @reference "@styles/global.css";
+
     summary::-webkit-details-marker {
         display: none;
     }
@@ -87,11 +98,15 @@ const { sections } = Astro.props;
     }
 
     .mobile-menu-panel {
-        width: min(15rem, calc(100vw - 1rem));
+        width: min(16rem, calc(100vw - 1rem));
         min-width: 12rem;
     }
 
     .mobile-menu-panel .menu a {
         min-height: 2.75rem;
+    }
+
+    :global(html[data-theme="dark"]) .mobile-menu-link:hover {
+        color: var(--color-accent);
     }
 </style>

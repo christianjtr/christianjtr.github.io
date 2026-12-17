@@ -19,7 +19,8 @@
         "display": true,
         "year": 2026,
         "isWIP": false,
-        "topic": "IA et agents"
+        "topic": "IA et agents",
+        "status": "active"
     },
     {
         "id": "experiment-rag-three-ways",
@@ -41,7 +42,8 @@
         "display": true,
         "year": 2026,
         "isWIP": false,
-        "topic": "IA et agents"
+        "topic": "IA et agents",
+        "status": "active"
     },
     {
         "id": "experiment-tasklane-local-first-kanban",
@@ -112,8 +114,9 @@
         "display": true,
         "abstract": "Vitalscope est une page d’état et un tableau de bord auto-hébergés qui surveillent un site web et son backend depuis un seul écran. Il combine les contrôles de disponibilité, Google PageSpeed et les Web Vitals des utilisateurs, ainsi que les métriques de la passerelle : latence, trafic, erreurs, processeur, mémoire et disponibilité. Des agents navigateur et Node.js peuvent envoyer des métriques personnalisées via un point d’ingestion protégé par jeton, qui peut créer automatiquement des panneaux. Le projet est en développement et en phase de test.",
         "year": 2026,
-        "isWIP": true,
-        "topic": "Logiciels et API"
+        "isWIP": false,
+        "topic": "Logiciels et API",
+        "status": "on_hold"
     },
     {
         "id": "experiment-manage-employees-dashboard",
@@ -153,8 +156,9 @@
         "isSandbox": false,
         "display": true,
         "year": 2026,
-        "isWIP": true,
-        "topic": "IA et agents"
+        "isWIP": false,
+        "topic": "IA et agents",
+        "status": "on_hold"
     },
     {
         "id": "experiment-engram-semantic-cli",
@@ -176,8 +180,9 @@
         "isSandbox": false,
         "display": true,
         "year": 2026,
-        "isWIP": true,
-        "topic": "IA et agents"
+        "isWIP": false,
+        "topic": "IA et agents",
+        "status": "on_hold"
     },
     {
         "id": "experiment-type-safe-graphql-api",
@@ -199,8 +204,9 @@
         "isSandbox": false,
         "display": true,
         "year": 2026,
-        "isWIP": true,
-        "topic": "Logiciels et API"
+        "isWIP": false,
+        "topic": "Logiciels et API",
+        "status": "on_hold"
     },
     {
         "id": "experiment-cognitive-usability-tool",
@@ -222,8 +228,9 @@
         "isSandbox": false,
         "display": true,
         "year": 2026,
-        "isWIP": true,
-        "topic": "Produit et UX"
+        "isWIP": false,
+        "topic": "Produit et UX",
+        "status": "on_hold"
     },
     {
         "id": "experiment-basic-sticky-notes-webapp",

@@ -30,6 +30,8 @@
         "filter_topics": "Topics",
         "filter_wip": "In progress only",
         "in_progress": "Work in progress",
+        "on_hold": "On hold",
+        "active_project": "Active",
         "reset_filters": "Reset filters",
         "grid_view": "Grid view",
         "compact_view": "Compact view",
@@ -102,6 +104,13 @@
                 "anchorId": "selected_works",
                 "label": "Selected Works",
                 "active": true
+            },
+            {
+                "anchorId": "selected_works",
+                "label": "AI Projects",
+                "active": true,
+                "href": "?topic=AI%20%26%20Agents#selected_works",
+                "emphasized": true
             },
             {
                 "anchorId": "background",

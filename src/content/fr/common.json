@@ -30,6 +30,8 @@
         "filter_topics": "Sujets",
         "filter_wip": "En cours uniquement",
         "in_progress": "Travail en cours",
+        "on_hold": "En pause",
+        "active_project": "Actif",
         "reset_filters": "Réinitialiser les filtres",
         "grid_view": "Vue en grille",
         "compact_view": "Vue compacte",
@@ -102,6 +104,13 @@
                 "anchorId": "selected_works",
                 "label": "Sélection de travaux",
                 "active": true
+            },
+            {
+                "anchorId": "selected_works",
+                "label": "Projets IA",
+                "active": true,
+                "href": "?topic=IA%20et%20agents#selected_works",
+                "emphasized": true
             },
             {
                 "anchorId": "background",

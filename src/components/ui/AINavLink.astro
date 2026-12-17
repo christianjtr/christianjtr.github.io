@@ -1,0 +1,240 @@
+---
+interface Props {
+    href: string;
+    label: string;
+    variant?: 'desktop' | 'tablet-bar' | 'mobile-menu';
+    class?: string;
+}
+
+const { href, label, variant = 'desktop', class: className = '' } = Astro.props;
+---
+
+<a
+    class:list={['ai-nav-link', `ai-nav-link--${variant}`, className]}
+    href={href}
+    aria-label={`Go to ${label}`}
+>
+    <svg
+        class="ai-nav-link__spark"
+        viewBox="0 0 20 20"
+        fill="none"
+        aria-hidden="true"
+    >
+        <path
+            d="M9.25 2.5 10.8 7.2l4.7 1.55-4.7 1.55-1.55 4.7-1.55-4.7-4.7-1.55 4.7-1.55L9.25 2.5Z"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linejoin="round"
+        />
+        <circle
+            class="ai-nav-link__satellite"
+            cx="15.75"
+            cy="4.25"
+            r="1.35"
+            fill="currentColor"
+        />
+    </svg>
+
+    <span class="ai-nav-link__label">{label}</span>
+
+    <svg
+        class="ai-nav-link__arrow"
+        viewBox="0 0 16 16"
+        fill="none"
+        aria-hidden="true"
+    >
+        <path
+            d="M3.5 8h9m0 0-3.25-3.25M12.5 8l-3.25 3.25"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+        />
+    </svg>
+</a>
+
+<style>
+    @reference "@styles/global.css";
+
+    .ai-nav-link {
+        --ai-link-accent: var(--color-primary);
+        --ai-link-gradient: linear-gradient(
+            115deg,
+            #353bc4 0%,
+            #484fd9 38%,
+            #0f766e 68%,
+            #353bc4 100%
+        );
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.425rem;
+        color: var(--ai-link-accent);
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        line-height: 1.2;
+        text-decoration: none;
+        white-space: nowrap;
+        transition:
+            transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+            color 180ms ease;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .ai-nav-link--desktop {
+        min-height: 2.5rem;
+        inline-size: min(10.75rem, 16.8vw);
+        padding-inline: 0.5rem;
+        font-size: 1.125rem;
+    }
+
+    .ai-nav-link--tablet-bar {
+        min-height: 2.5rem;
+        padding-inline: 0.5rem;
+        font-size: 1rem;
+    }
+
+    .ai-nav-link--mobile-menu {
+        width: 100%;
+        min-height: 2.75rem;
+        justify-content: flex-start;
+        padding-block: 0.75rem;
+        padding-inline: 1rem;
+        font-size: 0.875rem;
+        font-weight: 600;
+    }
+
+    .ai-nav-link--mobile-menu .ai-nav-link__arrow {
+        margin-inline-start: auto;
+    }
+
+    .ai-nav-link__spark {
+        width: 1.1rem;
+        height: 1.1rem;
+        flex: 0 0 auto;
+        transform-origin: center;
+        animation: ai-spark-float 3.2s ease-in-out infinite;
+        transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .ai-nav-link--mobile-menu .ai-nav-link__spark {
+        width: 1rem;
+        height: 1rem;
+    }
+
+    .ai-nav-link__satellite {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ai-spark-twinkle 2.2s ease-in-out infinite;
+    }
+
+    .ai-nav-link__label {
+        background-image: var(--ai-link-gradient);
+        background-size: 220% 100%;
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        animation: ai-text-shimmer 6s ease-in-out infinite;
+    }
+
+    .ai-nav-link__arrow {
+        width: 0.875rem;
+        height: 0.875rem;
+        flex: 0 0 auto;
+        opacity: 0.75;
+        transition:
+            transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+            opacity 180ms ease;
+    }
+
+    .ai-nav-link:hover .ai-nav-link__spark,
+    .ai-nav-link:focus-visible .ai-nav-link__spark {
+        animation-play-state: paused;
+        transform: rotate(15deg) scale(1.14);
+    }
+
+    .ai-nav-link:hover .ai-nav-link__arrow,
+    .ai-nav-link:focus-visible .ai-nav-link__arrow {
+        opacity: 1;
+        transform: translateX(3px);
+    }
+
+    .ai-nav-link:active {
+        transform: scale(0.98);
+    }
+
+    :global(html[data-theme="dark"]) .ai-nav-link {
+        --ai-link-accent: var(--color-accent);
+        --ai-link-gradient: linear-gradient(
+            115deg,
+            #29f2b9 0%,
+            #7efce0 42%,
+            #93c5fd 72%,
+            #29f2b9 100%
+        );
+    }
+
+    :global(html[data-accessibility-contrast="high"]) .ai-nav-link__label {
+        background-image: none;
+        color: var(--color-primary);
+        -webkit-background-clip: border-box;
+        background-clip: border-box;
+    }
+
+    :global(html[data-theme="dark"][data-accessibility-contrast="high"]) .ai-nav-link__label {
+        color: var(--color-accent);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .ai-nav-link,
+        .ai-nav-link__spark,
+        .ai-nav-link__arrow {
+            transition: none;
+        }
+
+        .ai-nav-link__spark,
+        .ai-nav-link__satellite,
+        .ai-nav-link__label {
+            animation: none;
+        }
+
+        .ai-nav-link:hover .ai-nav-link__spark,
+        .ai-nav-link:hover .ai-nav-link__arrow,
+        .ai-nav-link:active {
+            transform: none;
+        }
+    }
+
+    @keyframes ai-spark-float {
+        0%,
+        100% {
+            transform: rotate(-6deg) scale(0.94);
+        }
+        50% {
+            transform: rotate(10deg) scale(1.1);
+        }
+    }
+
+    @keyframes ai-text-shimmer {
+        0%,
+        100% {
+            background-position: 0% 50%;
+        }
+        50% {
+            background-position: 100% 50%;
+        }
+    }
+
+    @keyframes ai-spark-twinkle {
+        0%,
+        100% {
+            opacity: 1;
+            transform: scale(1);
+        }
+        50% {
+            opacity: 0.4;
+            transform: scale(0.72);
+        }
+    }
+</style>

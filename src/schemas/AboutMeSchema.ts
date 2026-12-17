@@ -43,6 +43,8 @@ const CommonTextSchema = z.object({
     filter_topics: z.string(),
     filter_wip: z.string(),
     in_progress: z.string(),
+    on_hold: z.string(),
+    active_project: z.string(),
     reset_filters: z.string(),
     grid_view: z.string(),
     compact_view: z.string(),
@@ -100,7 +102,9 @@ const HeaderSchema = z.object({
     main_sections: z.array(z.object({
         anchorId: z.string(),
         label: z.string(),
-        active: z.boolean()
+        active: z.boolean(),
+        href: z.string().optional(),
+        emphasized: z.boolean().optional()
     })),
     locale_banner: LocaleBannerSchema
 });

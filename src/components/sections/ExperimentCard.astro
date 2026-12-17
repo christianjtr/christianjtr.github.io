@@ -33,10 +33,22 @@ const modalId = `experiment_modal_${experiment.id}`;
             <span class="experiment-card-category">{experiment.category}</span>
             <div class="experiment-card-meta-right">
                 {experiment.year && <span class="experiment-card-year">{experiment.year}</span>}
+                {experiment.status === 'active' && (
+                    <span class="experiment-status experiment-status--active">
+                        <span class="experiment-status-indicator" aria-hidden="true"></span>
+                        {common.active_project}
+                    </span>
+                )}
                 {experiment.isWIP && (
                     <span class="experiment-status">
                         <span class="experiment-status-indicator" aria-hidden="true"></span>
                         {common.in_progress}
+                    </span>
+                )}
+                {experiment.status === 'on_hold' && (
+                    <span class="experiment-status experiment-status--on-hold">
+                        <span class="experiment-status-indicator" aria-hidden="true"></span>
+                        {common.on_hold}
                     </span>
                 )}
             </div>
@@ -190,6 +202,24 @@ const modalId = `experiment_modal_${experiment.id}`;
     .experiment-status-indicator {
         @apply h-1.5 w-1.5 rounded-full bg-warning;
         box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-warning) 16%, transparent);
+    }
+
+    .experiment-status--on-hold {
+        @apply text-base-content/60;
+    }
+
+    .experiment-status--active {
+        @apply text-success;
+    }
+
+    .experiment-status--active .experiment-status-indicator {
+        @apply bg-success;
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-success) 16%, transparent);
+    }
+
+    .experiment-status--on-hold .experiment-status-indicator {
+        @apply bg-base-content/40;
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-base-content) 10%, transparent);
     }
 
     .experiment-card-role-divider {
