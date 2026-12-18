@@ -86,6 +86,12 @@ html[data-accessibility-contrast="high"] a:not(.btn) {
     min-width: 0;
 }
 
+@media (max-width: 639px) {
+    .app-modal-heading {
+        text-align: left;
+    }
+}
+
 .app-modal-eyebrow {
     display: block;
     color: var(--color-primary);

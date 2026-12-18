@@ -266,6 +266,13 @@ const uniqueTopics = Array.from(
     }
 
     @media (max-width: 639px) {
+        .experiment-filters-column {
+            /* Cover the section and layout gutters while the filters stick. */
+            width: calc(100% + 2rem);
+            margin-inline: -1rem;
+            padding-inline: 1rem;
+        }
+
         :global(.experiment-cards[data-layout="compact"] .experiment-card) {
             @apply flex-col;
         }

@@ -19,7 +19,7 @@ const [commonData, [ experimentsData ]] = await Promise.all([
 const { section_skills, section_about, common } = (commonData?.data as AboutMeData) || {};
 const { data: experiments } = experimentsData as { data: Experiment[] };
 
-const wipExperiment = experiments.find((experiment) => experiment.status === 'active' && experiment.display && !experiment.isSandbox);
+const wipExperiment = experiments.find((experiment) => experiment.status === 'in_progress' && experiment.display && !experiment.isSandbox);
 const hasInProgressExperiments = Boolean(wipExperiment);
 type StyleItem = { text: string; bg: string; };
 
@@ -51,14 +51,18 @@ const skills = section_about.expertise.subjects.map((subject) => {
     <Logo slot="beforeHeading" width={90} height={90} />
     <VerticalSpacer />
   {hasInProgressExperiments && (
-        <div class="flex w-full mx-auto px-10 mb-7 md:justify-end justify-center">
+        <div class="wip-cta-wrap">
             <a href="?wip=true#selected_works" class="btn-wip-indicator">
-                <span class="wip-pulse-container">
+                <span class="wip-pulse-container" aria-hidden="true">
                     <span class="wip-pulse-ping"></span>
                     <span class="wip-pulse-dot"></span>
                 </span>
                 <span>{common.in_progress}</span>
-                <span class="text-sm font-bold">↓</span>
+                <span class="wip-cta-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <path d="M10 3.75v12.5m0 0 5-5m-5 5-5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
             </a>
         </div>
     )}
@@ -155,32 +159,82 @@ const skills = section_about.expertise.subjects.map((subject) => {
       linear-gradient(135deg, #111827, #131c2b);
   }
 
+  .wip-cta-wrap {
+    @apply mb-7 flex w-full justify-center px-3 sm:px-5 md:justify-end lg:px-14;
+  }
+
   .btn-wip-indicator {
-      @apply inline-flex items-center gap-2.5 px-5 py-3 rounded-full 
-          text-xs font-mono font-bold uppercase tracking-wider 
-          transition-all duration-200 shadow-xs hover:shadow-md cursor-pointer
-          bg-primary/10 hover:bg-primary/20 border border-primary/30 text-primary;
-    }
+    @apply inline-flex items-center gap-3 rounded-xl border border-primary/25 bg-base-100 px-4 py-2.5 text-xs font-mono font-bold uppercase tracking-wider text-primary shadow-sm transition-all duration-200;
+    box-shadow: 0 6px 18px -14px color-mix(in srgb, var(--color-primary) 70%, transparent);
+  }
+
+  .btn-wip-indicator:hover {
+    @apply -translate-y-0.5 border-primary/60 bg-primary/5 shadow-md;
+  }
+
+  .btn-wip-indicator:focus-visible {
+    @apply outline-2 outline-primary outline-offset-3;
+  }
 
   :global(html[data-theme="dark"]) .btn-wip-indicator {
-      @apply bg-accent/10 hover:bg-accent/20 border-accent/30 text-accent;
+    @apply border-accent/30 bg-neutral-900 text-accent;
+    box-shadow: 0 6px 18px -14px color-mix(in srgb, var(--color-accent) 75%, transparent);
+  }
+
+  :global(html[data-theme="dark"]) .btn-wip-indicator:hover {
+    @apply border-accent/60 bg-accent/10;
+  }
+
+  :global(html[data-theme="dark"]) .btn-wip-indicator:focus-visible {
+    @apply outline-accent;
   }
 
   .wip-pulse-container {
-      @apply relative flex h-2.5 w-2.5 shrink-0;
+    @apply relative flex h-2.5 w-2.5 shrink-0;
   }
 
   .wip-pulse-ping {
-      @apply animate-ping absolute inline-flex h-full w-full rounded-full opacity-75 bg-primary;
+    @apply absolute inline-flex h-full w-full rounded-full bg-primary opacity-60 animate-ping;
   }
 
   .wip-pulse-dot {
-      @apply relative inline-flex rounded-full h-2.5 w-2.5 bg-primary;
+    @apply relative inline-flex h-2.5 w-2.5 rounded-full bg-primary;
   }
 
   :global(html[data-theme="dark"]) .wip-pulse-ping,
   :global(html[data-theme="dark"]) .wip-pulse-dot {
-      @apply bg-accent;
+    @apply bg-accent;
+  }
+
+  .wip-cta-arrow {
+    @apply ml-1 inline-flex h-7 w-7 items-center justify-center rounded-lg bg-primary/10 transition-transform duration-200;
+  }
+
+  .btn-wip-indicator:hover .wip-cta-arrow {
+    transform: translateY(0.125rem);
+  }
+
+  .wip-cta-arrow svg {
+    @apply h-4 w-4;
+  }
+
+  :global(html[data-theme="dark"]) .wip-cta-arrow {
+    @apply bg-accent/10;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .wip-pulse-ping {
+      animation: none;
+    }
+
+    .btn-wip-indicator,
+    .wip-cta-arrow {
+      transition-duration: 0.01ms;
+    }
+
+    .btn-wip-indicator:hover {
+      transform: none;
+    }
   }
 
   /* ==================== EDITORIAL CARDS ==================== */

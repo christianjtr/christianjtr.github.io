@@ -14,12 +14,10 @@ const { experiment, common } = Astro.props;
 const modalId = `experiment_modal_${experiment.id}`;
 const statusCopy = {
     ideation: common.ideation,
-    active: common.in_progress,
-    evaluating: common.evaluating,
-    on_hold: common.on_hold,
-    completed: common.completed,
+    in_progress: common.in_progress,
+    evaluation: common.evaluation,
 };
-const isLiveStatus = experiment.status === 'active' || experiment.status === 'ideation' || experiment.status === 'evaluating';
+const isLiveStatus = Boolean(experiment.status);
 ---
 
 <div
@@ -27,7 +25,7 @@ const isLiveStatus = experiment.status === 'active' || experiment.status === 'id
     data-experiment-id={experiment.id}
     data-pinned-order={experiment.pinnedOrder}
     data-topic={experiment.topic}
-    data-wip={experiment.status === 'active' ? 'true' : 'false'}
+    data-wip={experiment.status === 'in_progress' ? 'true' : 'false'}
 >
     <div class="experiment-image-wrap">
         <figure class="experiment-image-stage">
@@ -42,7 +40,7 @@ const isLiveStatus = experiment.status === 'active' || experiment.status === 'id
             <div class="experiment-card-meta-right">
                 {experiment.year && <span class="experiment-card-year">{experiment.year}</span>}
                 {experiment.status && (
-                    <span class={`experiment-status experiment-status--${experiment.status}`}>
+                    <span class={`experiment-status experiment-status--${experiment.status.replace('_', '-')}`}>
                         <span class="experiment-status-indicator" aria-hidden="true">
                             {isLiveStatus && <span class="experiment-status-ping"></span>}
                             <span class="experiment-status-dot"></span>
@@ -233,17 +231,25 @@ const isLiveStatus = experiment.status === 'active' || experiment.status === 'id
         @apply text-warning;
     }
 
-    .experiment-status--active {
-        @apply text-success;
+    .experiment-status--in-progress {
+        color: #0f766e;
     }
 
-    .experiment-status--evaluating {
+    .experiment-status--in-progress .experiment-status-indicator,
+    .experiment-status--in-progress .experiment-status-dot {
+        @apply h-2 w-2;
+    }
+
+    :global(html[data-theme="dark"]) .experiment-status--in-progress {
+        color: var(--color-accent);
+    }
+
+    :global(html[data-accessibility-contrast="high"]) .experiment-status--in-progress {
+        color: var(--color-primary);
+    }
+
+    .experiment-status--evaluation {
         @apply text-primary;
-    }
-
-    .experiment-status--on-hold,
-    .experiment-status--completed {
-        @apply text-base-content/60;
     }
 
     .experiment-card-role-divider {
