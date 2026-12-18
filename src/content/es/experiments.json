@@ -23,7 +23,7 @@
     },
     {
         "id": "experiment-rag-three-ways",
-        "pinnedOrder": 2,
+        "pinnedOrder": 3,
         "section": "experiments",
         "title": "RAG: Three Ways — Un experimento controlado de retrieval",
         "description": "Un experimento de retrieval para RAG que compara PostgreSQL + pgvector, MongoDB Atlas Local y Qdrant bajo las mismas condiciones. Utiliza el mismo corpus, estrategia de fragmentación, embeddings ONNX locales y contrato HTTP en los tres motores. Incluye una evaluación de 30 consultas y un showcase didáctico e interactivo que explica la arquitectura, el proceso de recuperación y sus trade-offs técnicos.",
@@ -44,7 +44,7 @@
     },
     {
         "id": "experiment-tasklane-local-first-kanban",
-        "pinnedOrder": 4,
+        "pinnedOrder": 5,
         "section": "experiments",
         "title": "Tasklane — tablero Kanban local-first",
         "description": "Tablero Kanban local-first para organizar proyectos y tareas directamente en el navegador sin cuentas, servidores ni sincronización en la nube. Los datos persisten en IndexedDB con Dexie, con navegación por teclado, cambio de tema y portabilidad mediante respaldos JSON versionados.",
@@ -68,7 +68,7 @@
     },
     {
         "id": "project-agent-orchestrator",
-        "pinnedOrder": 3,
+        "pinnedOrder": 4,
         "section": "experiments",
         "title": "Agent Orchestrator, panel de telemetría de IA en tiempo real",
         "description": "Panel en tiempo real para consultar el estado y la telemetría de agentes de IA simulados. Desarrollado con Vue 3, TypeScript y Docker.",
@@ -91,7 +91,7 @@
     },
     {
         "id": "experiment-data-visualization-error-reporting-chart",
-        "pinnedOrder": 5,
+        "pinnedOrder": 6,
         "section": "experiments",
         "title": "Vitalscope — panel de Web Vitals y salud del gateway",
         "description": "Dashboard autoalojado que reúne en una sola vista la disponibilidad del sitio, Google PageSpeed y Web Vitals de usuarios reales, y la salud del gateway backend. Incluye agentes para navegador y Node.js, recepción segura de métricas y paneles que se generan automáticamente; está en desarrollo activo.",
@@ -429,5 +429,27 @@
         "isSandbox": true,
         "display": true,
         "topic": "Software y APIs"
+    },
+    {
+        "id": "tool-ai-interview-companion",
+        "pinnedOrder": 2,
+        "section": "experiments",
+        "title": "AI Interview Companion — Un flujo de trabajo supervisado para entrevistas técnicas con IA",
+        "description": "Una CLI de código abierto que ayuda a los candidatos a abordar entrevistas técnicas asistidas por IA mediante un flujo de trabajo enfocado. Recoge el tipo de ejercicio y el tiempo disponible para generar un prompt adaptado al agente de código que ya utilizan. Incluye notas de sesión opcionales, playbooks de ingeniería y un modo de práctica para generar y resolver ejercicios realistas. El candidato mantiene el control de las decisiones, la implementación y la entrega.",
+        "image": "/src/assets/images/experiments/ai-interview-companion.jpeg",
+        "tags": [
+            "Entrevistas con IA / Agentes de código",
+            "Ingeniería con tiempo limitado / Priorización de riesgos",
+            "Desarrollo con supervisión humana"
+        ],
+        "role": "Author",
+        "category": "Herramienta para desarrolladores",
+        "type": "CLI y flujo de trabajo para entrevistas técnicas asistidas por IA",
+        "url": "https://github.com/christianjtr/ai-interview-companion",
+        "isSandbox": false,
+        "display": true,
+        "year": 2026,
+        "topic": "IA y agentes",
+        "status": "evaluation"
     }
 ]

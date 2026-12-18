@@ -23,7 +23,7 @@
     },
     {
         "id": "experiment-rag-three-ways",
-        "pinnedOrder": 2,
+        "pinnedOrder": 3,
         "section": "experiments",
         "title": "RAG: Three Ways — Une expérience contrôlée de retrieval",
         "description": "Une expérience de retrieval pour RAG comparant PostgreSQL + pgvector, MongoDB Atlas Local et Qdrant dans des conditions identiques. Le corpus, la stratégie de découpage, les embeddings ONNX locaux et le contrat HTTP sont communs aux trois moteurs. Le projet comprend une évaluation sur 30 requêtes et une présentation pédagogique interactive expliquant l'architecture, le processus de recherche et les compromis techniques.",
@@ -44,7 +44,7 @@
     },
     {
         "id": "experiment-tasklane-local-first-kanban",
-        "pinnedOrder": 4,
+        "pinnedOrder": 5,
         "section": "experiments",
         "title": "Tasklane — tableau Kanban local-first",
         "description": "Un tableau Kanban local-first pour organiser projets et tâches directement dans le navigateur, sans compte, serveur ni synchronisation cloud. Les données sont stockées localement dans IndexedDB via Dexie, avec navigation au clavier, gestion des thèmes et sauvegarde portable en JSON.",
@@ -68,7 +68,7 @@
     },
     {
         "id": "project-agent-orchestrator",
-        "pinnedOrder": 3,
+        "pinnedOrder": 4,
         "section": "experiments",
         "title": "Agent Orchestrator, tableau de bord de télémétrie IA en temps réel",
         "description": "Tableau de bord en temps réel pour suivre l’état et la télémétrie d’agents d’IA simulés. Réalisé avec Vue 3, TypeScript et Docker.",
@@ -91,7 +91,7 @@
     },
     {
         "id": "experiment-data-visualization-error-reporting-chart",
-        "pinnedOrder": 5,
+        "pinnedOrder": 6,
         "section": "experiments",
         "title": "Vitalscope — tableau de bord Web Vitals et santé de la passerelle",
         "description": "Un tableau de bord auto-hébergé qui réunit la disponibilité du site, Google PageSpeed et les Web Vitals des utilisateurs, ainsi que l’état de la passerelle backend. Il prend en charge des agents navigateur et Node.js, l’ingestion sécurisée de métriques et la création automatique de panneaux ; le projet est en développement actif.",
@@ -429,5 +429,27 @@
         "isSandbox": true,
         "display": true,
         "topic": "Logiciels et API"
+    },
+    {
+        "id": "tool-ai-interview-companion",
+        "pinnedOrder": 2,
+        "section": "experiments",
+        "title": "AI Interview Companion — Un workflow humain pour les entretiens techniques assistés par l'IA",
+        "description": "Une CLI open source qui aide les candidats à aborder les entretiens techniques assistés par l'IA avec un workflow ciblé. Elle recueille le type d'exercice et le temps disponible, puis génère un prompt adapté à l'agent de programmation déjà utilisé. Elle comprend des notes de session facultatives, des playbooks d'ingénierie et un mode pratique pour générer et résoudre des exercices réalistes. Le candidat conserve le contrôle des décisions, de l'implémentation et de la livraison.",
+        "image": "/src/assets/images/experiments/ai-interview-companion.jpeg",
+        "tags": [
+            "Entretiens assistés par l'IA / Agents de programmation",
+            "Ingénierie sous contrainte de temps / Gestion des risques",
+            "Développement avec supervision humaine"
+        ],
+        "role": "Author",
+        "category": "Outil pour développeurs",
+        "type": "CLI & workflow humain pour les entretiens techniques assistés par l'IA",
+        "url": "https://github.com/christianjtr/ai-interview-companion",
+        "isSandbox": false,
+        "display": true,
+        "year": 2026,
+        "topic": "IA et agents",
+        "status": "evaluation"
     }
 ]

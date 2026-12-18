@@ -23,7 +23,7 @@
     },
     {
         "id": "experiment-rag-three-ways",
-        "pinnedOrder": 2,
+        "pinnedOrder": 3,
         "section": "experiments",
         "title": "RAG: Three Ways — A Controlled Retrieval Experiment",
         "description": "An experimental RAG retrieval pipeline comparing PostgreSQL + pgvector, MongoDB Atlas Local, and Qdrant under controlled conditions. Uses the same corpus, chunking strategy, local ONNX embeddings, and HTTP contract across all three stores. Includes a 30-query evaluation and an interactive educational showcase explaining the architecture, retrieval process, and technical trade-offs.",
@@ -44,7 +44,7 @@
     },
     {
         "id": "experiment-tasklane-local-first-kanban",
-        "pinnedOrder": 4,
+        "pinnedOrder": 5,
         "section": "experiments",
         "title": "Tasklane — Local-First Kanban Board",
         "description": "A local-first Kanban board for organizing projects and tasks directly in your browser without accounts, servers, or cloud sync. Data persists in IndexedDB with Dexie, featuring keyboard navigation, theme switching, and versioned JSON backup portability.",
@@ -68,7 +68,7 @@
     },
     {
         "id": "project-agent-orchestrator",
-        "pinnedOrder": 3,
+        "pinnedOrder": 4,
         "section": "experiments",
         "title": "Agent Orchestrator, a real-time AI telemetry dashboard",
         "description": "A real-time dashboard for monitoring the status and telemetry of simulated AI agents. Built with Vue 3, TypeScript, and Docker.",
@@ -91,7 +91,7 @@
     },
     {
         "id": "experiment-data-visualization-error-reporting-chart",
-        "pinnedOrder": 5,
+        "pinnedOrder": 6,
         "section": "experiments",
         "title": "Vitalscope — Web Vitals & Gateway Health Dashboard",
         "description": "A self-hosted dashboard that brings website availability, Google PageSpeed and real-user Web Vitals, and backend gateway health into one view. It supports browser and Node.js agents, secure metric ingestion, and automatically generated panels; it is in active development.",
@@ -429,5 +429,27 @@
         "isSandbox": true,
         "display": true,
         "topic": "Software & APIs"
+    },
+    {
+        "id": "tool-ai-interview-companion",
+        "pinnedOrder": 2,
+        "section": "experiments",
+        "title": "AI Interview Companion — A Human-Led Workflow for AI-Assisted Coding Interviews",
+        "description": "An open-source CLI that helps candidates approach AI-assisted coding interviews with a focused workflow. It captures the exercise type and time budget, then generates a tailored prompt for the coding agent they already use. Includes optional session notes, engineering playbooks, and a practice mode for generating and solving realistic exercises. The candidate stays in control of decisions, implementation, and delivery.",
+        "image": "/src/assets/images/experiments/ai-interview-companion.jpeg",
+        "tags": [
+            "AI-Assisted Interviews / Coding Agents",
+            "Time-Boxed Engineering / Risk-First Delivery",
+            "Human-in-the-Loop Development"
+        ],
+        "role": "Author",
+        "category": "Developer Tool",
+        "type": "CLI & Human-Led AI-Assisted Interview Workflow",
+        "url": "https://github.com/christianjtr/ai-interview-companion",
+        "isSandbox": false,
+        "display": true,
+        "year": 2026,
+        "topic": "AI & Agents",
+        "status": "evaluation"
     }
 ]

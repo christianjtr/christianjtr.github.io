@@ -10,6 +10,7 @@ interface ExperimentMetadata {
 
 const pinnedExperimentIds = [
     'tool-development-workflow',
+    'tool-ai-interview-companion',
     'experiment-rag-three-ways',
     'project-agent-orchestrator',
     'experiment-tasklane-local-first-kanban',
@@ -24,15 +25,15 @@ const readExperiments = (locale: (typeof locales)[number]): ExperimentMetadata[]
 };
 
 describe('experiment ordering', () => {
-    it('keeps the same five experiments pinned in order across locales', () => {
+    it('keeps the same six experiments pinned in order across locales', () => {
         for (const locale of locales) {
             const pinned = readExperiments(locale)
                 .filter((experiment) => experiment.pinnedOrder !== undefined)
                 .sort((a, b) => (a.pinnedOrder ?? 0) - (b.pinnedOrder ?? 0));
 
-            expect(pinned).toHaveLength(5);
+            expect(pinned).toHaveLength(6);
             expect(pinned.map(({ id }) => id)).toEqual(pinnedExperimentIds);
-            expect(pinned.map(({ pinnedOrder }) => pinnedOrder)).toEqual([1, 2, 3, 4, 5]);
+            expect(pinned.map(({ pinnedOrder }) => pinnedOrder)).toEqual([1, 2, 3, 4, 5, 6]);
         }
     });
 
