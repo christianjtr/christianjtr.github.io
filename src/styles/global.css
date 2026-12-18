@@ -29,6 +29,8 @@
 
 html {
     font-family: "Lato", sans-serif;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
 }
 
 html[data-accessibility-contrast="high"] {

@@ -86,7 +86,11 @@ const skills = section_about.expertise.subjects.map((subject) => {
       <div class="w-full md:w-4/5 flex flex-col md:flex-row gap-6 items-stretch relative">
         <div class="w-full md:w-2/4 flex flex-col gap-6 justify-center z-10">
           {skills.map((skill) => (
-            <div class={`pillar-card pilar-${skill.id} px-5 py-4 rounded-lg cursor-pointer transition-all duration-300 hover:scale-[1.01] flex flex-col gap-3 relative`}>
+            <div
+              class={`pillar-card pilar-${skill.id} px-5 py-4 rounded-lg cursor-pointer transition-all duration-300 hover:scale-[1.02] flex flex-col gap-3 relative`}
+              tabindex="0"
+              role="group"
+            >
               <div class="flex items-center justify-between w-full">
                 <div class="flex flex-col text-left">
                   <span class="pillar-category text-xs font-bold uppercase tracking-widest">{skill.category}</span>
@@ -343,6 +347,12 @@ const skills = section_about.expertise.subjects.map((subject) => {
     box-shadow: 0 6px 16px -16px var(--pillar-accent);
   }
 
+  .pillar-card:focus-visible {
+    outline: 2px solid var(--pillar-accent);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--pillar-accent) 15%, transparent);
+  }
+
   .pillar-card::before {
     content: "";
     @apply absolute bottom-3 left-0 top-3 w-1 rounded-r-full transition-all duration-300;
@@ -430,6 +440,8 @@ const skills = section_about.expertise.subjects.map((subject) => {
     @apply absolute inset-0 z-1 hidden h-full w-full flex-col justify-start overflow-hidden rounded-2xl p-5
            bg-slate-800 transition-all duration-300 opacity-0;
     background-color: #1e293b;
+    transform: translateY(0.25rem);
+    transition: opacity 180ms ease, transform 180ms ease;
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 12px 28px -24px rgba(15, 23, 42, 0.6);
   }
 
@@ -552,9 +564,25 @@ const skills = section_about.expertise.subjects.map((subject) => {
   .group-main:has(.pilar-ai:hover) .topics-ai {
     display: flex !important;
     opacity: 1 !important;
+    transform: translateY(0);
+  }
+
+  .group-main:has(.pilar-product:focus-visible) .topics-product,
+  .group-main:has(.pilar-coding:focus-visible) .topics-coding,
+  .group-main:has(.pilar-data:focus-visible) .topics-data,
+  .group-main:has(.pilar-systems:focus-visible) .topics-systems,
+  .group-main:has(.pilar-ai:focus-visible) .topics-ai {
+    display: flex !important;
+    opacity: 1 !important;
+    transform: translateY(0);
   }
 
   .group-main:has(.pillar-card:hover) .placeholder-text {
+    opacity: 0 !important;
+    pointer-events: none;
+  }
+
+  .group-main:has(.pillar-card:focus-visible) .placeholder-text {
     opacity: 0 !important;
     pointer-events: none;
   }

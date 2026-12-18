@@ -122,6 +122,25 @@ const modalId = `experiment_modal_${experiment.id}`;
         display: none;
     }
 
+    .experiment-card {
+        position: relative;
+        transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+    }
+
+    .experiment-card:hover,
+    .experiment-card:focus-within {
+        z-index: 1;
+        transform: translateY(-3px) scale(1.015);
+        border-color: var(--color-primary);
+        box-shadow: 0 0.75rem 1.75rem color-mix(in srgb, var(--color-primary) 12%, transparent);
+    }
+
+    :global(html[data-theme="dark"]) .experiment-card:hover,
+    :global(html[data-theme="dark"]) .experiment-card:focus-within {
+        border-color: var(--color-accent);
+        box-shadow: 0 0.75rem 1.75rem color-mix(in srgb, var(--color-accent) 10%, transparent);
+    }
+
     .experiment-image-wrap {
         @apply min-w-0 overflow-hidden border-b border-base-300/70 transition-colors duration-300;
     }
@@ -168,7 +187,7 @@ const modalId = `experiment_modal_${experiment.id}`;
     }
 
     .experiment-card-category {
-        @apply text-[11px] font-bold leading-tight text-base-content/55 uppercase tracking-wide;
+        @apply text-[11px] font-bold leading-tight text-base-content/70 uppercase tracking-wide;
     }
 
     .experiment-card-meta-right {
@@ -176,7 +195,7 @@ const modalId = `experiment_modal_${experiment.id}`;
     }
 
     .experiment-card-year {
-        @apply font-mono text-[11px] font-medium tabular-nums text-base-content/45;
+        @apply font-mono text-[11px] font-medium tabular-nums text-base-content/60;
     }
 
     .experiment-card-role {
@@ -196,7 +215,7 @@ const modalId = `experiment_modal_${experiment.id}`;
     }
 
     .experiment-status {
-        @apply inline-flex shrink-0 items-center gap-1.5 text-[10px] font-bold text-warning uppercase tracking-wide;
+        @apply inline-flex shrink-0 items-center gap-1.5 rounded-full border border-warning/25 bg-warning/10 px-2 py-1 text-[10px] font-bold text-warning uppercase tracking-wide;
     }
 
     .experiment-status-indicator {
@@ -205,11 +224,11 @@ const modalId = `experiment_modal_${experiment.id}`;
     }
 
     .experiment-status--on-hold {
-        @apply text-base-content/60;
+        @apply border-base-content/15 bg-base-content/5 text-base-content/65;
     }
 
     .experiment-status--active {
-        @apply text-success;
+        @apply border-success/25 bg-success/10 text-success;
     }
 
     .experiment-status--active .experiment-status-indicator {
@@ -258,10 +277,26 @@ const modalId = `experiment_modal_${experiment.id}`;
         @apply gap-1.5;
     }
 
+    .experiment-card .experiment-project-link {
+        @apply min-h-8 gap-1.5 rounded-full px-3 py-1 text-[11px] font-bold tracking-wide;
+        transition: scale 180ms ease, background-color 180ms ease;
+    }
+
+    .experiment-card .experiment-project-link:hover {
+        scale: 1.02;
+    }
+
     @media (prefers-reduced-motion: reduce) {
+        .experiment-card,
         .experiment-image-frame,
-        :global(.experiment-image-frame img) {
+        :global(.experiment-image-frame img),
+        .experiment-card .experiment-project-link {
             transition-duration: 0.01ms;
+        }
+
+        .experiment-card:hover,
+        .experiment-card:focus-within {
+            transform: none;
         }
     }
 </style>

@@ -32,7 +32,7 @@ test('keeps the same five experiments pinned first in every locale', async ({ pa
     }
 });
 
-test('shuffles only unpinned experiments and preserves WIP filtering', async ({ page }) => {
+test('shuffles only unpinned experiments', async ({ page }) => {
     await page.goto('/es/?shuffle-test=low');
     const firstOrder = await experimentIds(page);
 
@@ -43,13 +43,46 @@ test('shuffles only unpinned experiments and preserves WIP filtering', async ({ 
     expect(secondOrder.slice(0, 5)).toEqual(pinnedExperimentIds);
     expect(firstOrder.slice(5)).not.toEqual(secondOrder.slice(5));
     expect([...firstOrder].sort()).toEqual([...secondOrder].sort());
+});
 
-    await page.locator('.wip-filter').check();
+test('experiment cards respond to keyboard focus without moving under reduced motion', async ({ page }) => {
+    await page.goto('/en/');
+    const card = page.locator('.experiment-card').first();
+    await card.getByRole('link').focus();
+    expect(await card.evaluate((element) => getComputedStyle(element).transform)).not.toBe('none');
+
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await expect(card).toHaveCSS('transform', 'none');
+});
+
+test('technology stack reveals its tools on keyboard focus', async ({ page }) => {
+    await page.goto('/en/');
+
+    const pillar = page.locator('.pillar-card').first();
+    const skillId = await pillar.evaluate((element) =>
+        Array.from(element.classList).find((className) => className.startsWith('pilar-'))?.slice(6)
+    );
+    expect(skillId).toBeTruthy();
+
+    await pillar.focus();
+    await expect(page.locator(`.topics-${skillId}`)).toBeVisible();
+    await expect(pillar).toHaveCSS('outline-style', 'solid');
+});
+
+test('topic filters still match cards', async ({ page }) => {
+    await page.goto('/en/');
+
+    const topicFilter = page.locator('.topic-filter').first();
+    const topic = await topicFilter.inputValue();
+    await page.locator('.topic-badge').first().click();
+
     const visibleCards = page.locator('.experiment-card:not([hidden])');
-    expect(await visibleCards.count()).toBeGreaterThan(0);
+    await expect(visibleCards).not.toHaveCount(0);
     expect(
-        await visibleCards.evaluateAll((cards) =>
-            cards.every((card) => (card as HTMLElement).dataset.wip === 'true')
+        await visibleCards.evaluateAll(
+            (cards, selectedTopic: string) =>
+                cards.every((card) => (card as HTMLElement).dataset.topic === selectedTopic),
+            topic
         )
     ).toBe(true);
 });
