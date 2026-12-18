@@ -134,8 +134,8 @@
         "my_name": "Christian José Torrealba Rondón<span class='text-accent text-3xl'>.</span>",
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
         "about_me_title": "Je relie métier, systèmes et IA agentique pour construire des solutions utiles.",
-        "about_me": "Je travaille avec les équipes produit et ingénierie pour transformer les besoins métier en produits numériques, intégrations et workflows agentiques, de la définition à une livraison technique fiable.",
-        "systems_thinking_mindset": "Ingénieur orienté produit",
+        "about_me": "J’apporte une approche systémique à l’ingénierie produit, en reliant les besoins métier et opérationnels au logiciel, aux intégrations et à une livraison fiable. J’étends cette démarche à l’IA agentique et j’explore le passage des prototypes à la production.",
+        "systems_thinking_mindset": "Ingénieur logiciel orienté produit",
         "summary": "Ingénieur orienté produit, de formation en <strong>génie des systèmes</strong>. Je transforme les défis métier en produits numériques, intégrations et solutions d'IA agentique.",
         "availability": "Ouvert aux opportunités de mobilité géographique et de conseil",
         "hobbies_title": "Loisirs",
@@ -258,7 +258,7 @@
                 {
                     "name": "IA Agentique",
                     "category": "ai",
-                    "description": "J'orchestre des agents et des automatisations pour les workflows complexes.",
+                    "description": "J’explore les workflows d’IA agentique et la manière de faire évoluer des prototypes prometteurs vers la production.",
                     "topics": [
                         "Intégration de LLMs",
                         "Orchestration d'agents",

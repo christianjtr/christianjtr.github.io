@@ -8,7 +8,7 @@
         "category": "consulting",
         "category_description": "Consultoría",
         "url": "https://optimustc.com/",
-        "summary": "Acompaño al equipo fundador en la dirección de producto, las decisiones técnicas y la entrega de la presencia digital de OptimusTC. Contribuí a llevar a producción la landing pública de fabricación y abastecimiento, y a la entrega del back-office, conectando la experiencia de clientes con los flujos principales de la plataforma.",
+        "summary": "Asesoro al equipo fundador en la dirección de producto y las decisiones técnicas, y contribuí a lanzar el sitio público de OptimusTC y entregar los flujos del back-office, conectando el recorrido del cliente con las operaciones centrales de la plataforma.",
         "tags": [
             "Entrega de producto digital",
             "Webflow/Glide/Framer/WordPress",
@@ -31,7 +31,7 @@
         "period": "May. 2024 – Jul. 2025",
         "category": "product-engineering",
         "category_description": "Ingeniería de Producto",
-        "summary": "Modernización y escalabilidad de la arquitectura frontend para acelerar el ciclo de desarrollo en la plataforma de movilidad corporativa de Zeelo. La iniciativa abordó la fragmentación del código y los cuellos de botella de integración mediante la migración estratégica a TypeScript, la adopción de una arquitectura basada en monorepo y la estandarización del flujo de datos asíncronos con TanStack Query y validación con Zod, reduciendo drásticamente los errores en tiempo de ejecución y acelerando la entrega de producto.",
+        "summary": "Co-lideré una modernización frontend en Zeelo —migración a TypeScript, adopción de monorepo y estandarización de flujos de datos— para reducir la fricción de integración y los errores en ejecución, y acelerar la entrega de funcionalidades.",
         "tags": [
             "React/TypeScript",
             "ReactQuery",
@@ -56,7 +56,7 @@
         "period": "Oct. 2020 – Jun. 2023",
         "category": "solutions-engineering",
         "category_description": "Ingeniería de Soluciones",
-        "summary": "Este caso de estudio sintetiza el desarrollo de la plataforma Live Monitoring & Fleet Tracking Engine, diseñada para centralizar la visibilidad operativa en tiempo real de flotas subcontratadas. Mediante una arquitectura basada en monorepo, la solución elimina los procesos manuales y los silos de información, proporcionando a los operadores métricas en directo, alertas y mapas interactivos para optimizar la toma de decisiones.",
+        "summary": "Co-desarrollé una plataforma de monitorización en vivo y seguimiento de flotas que integró mapas, APIs REST/GraphQL y KPIs operativos para ofrecer visibilidad en tiempo real de flotas de reparto subcontratadas.",
         "tags": [
             "React/TypeScript",
             "NodeJS/Express",
@@ -83,7 +83,7 @@
         "period": "Nov. 2009 – May 2011",
         "category": "enterprise-software",
         "category_description": "Software Empresarial",
-        "summary": "Modernización de la atención presencial mediante la automatización y la integración de sistemas. Diseñé e implementé una plataforma web de atención con quioscos táctiles de autoservicio conectados al software financiero central, que permitían a los asociados consultar e imprimir sus saldos de forma autónoma. Además, desarrollé un CRM web centralizado para coordinar las distintas áreas de la institución, automatizar la gestión de turnos y registrar métricas operativas en tiempo real, como los tiempos de espera y el rendimiento del personal de atención",
+        "summary": "Desarrollé un CRM centralizado, flujos de gestión de turnos y un quiosco de autoservicio integrado con el sistema financiero central, agilizando la atención a los asociados y dando visibilidad a los tiempos de espera y al rendimiento del servicio.",
         "tags": [
             "Web Development",
             "System Integrations",

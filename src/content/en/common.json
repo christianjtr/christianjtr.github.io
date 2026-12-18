@@ -134,8 +134,8 @@
         "my_name": "Christian José Torrealba Rondón<span class='text-accent text-3xl'>.</span>",
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
         "about_me_title": "Connecting business, systems, and agentic AI to build useful solutions.",
-        "about_me": "I work with product and engineering teams to turn business needs into digital products, integrations, and agentic workflows, from solution definition through reliable delivery.",
-        "systems_thinking_mindset": "Product-Minded Engineer",
+        "about_me": "I bring systems thinking to product engineering, connecting business and operational needs with software, integrations, and reliable delivery. I’m extending that approach into agentic AI and exploring the path from prototypes to production.",
+        "systems_thinking_mindset": "Product-minded Software Engineer",
         "summary": "Product-minded engineer with a <strong>Systems Engineering background</strong>. I turn business challenges into digital products, integrations, and agentic AI solutions.",
         "availability": "Open to relocation / consulting opportunities",
         "hobbies_title": "Hobbies",
@@ -258,7 +258,7 @@
                 {
                     "name": "Agentic AI",
                     "category": "ai",
-                    "description": "Orchestrate agents and automations for complex workflows.",
+                    "description": "Exploring agentic AI workflows and how to take promising prototypes into production.",
                     "topics": [
                         "LLM integration",
                         "Agent orchestration",

@@ -8,7 +8,7 @@
         "category": "consulting",
         "category_description": "Consultant",
         "url": "https://optimustc.com/",
-        "summary": "J'accompagne l'équipe fondatrice sur la direction produit, les décisions techniques et la livraison numérique d'OptimusTC. J'ai contribué à la mise en ligne du site public de fabrication et d'approvisionnement ainsi qu'à la livraison du back-office, en reliant le parcours client aux principaux workflows de la plateforme.",
+        "summary": "J’accompagne l’équipe fondatrice sur la direction produit et les choix techniques, et j’ai contribué à la mise en ligne du site public d’OptimusTC ainsi qu’à la livraison des workflows du back-office, en reliant le parcours client aux opérations clés de la plateforme.",
         "tags": [
             "Livraison de produit numérique",
             "Webflow/Glide/Framer/WordPress",
@@ -31,7 +31,7 @@
         "period": "Mai 2024 – Juil. 2025",
         "category": "product-engineering",
         "category_description": "Ingénierie Produit Logiciel",
-        "summary": "Modernisation et mise à l'échelle de l'architecture front-end pour accélérer les cycles de développement sur la plateforme de mobilité d'entreprise de Zeelo. L'initiative a résolu la fragmentation du code et les goulots d'étranglement d'intégration grâce à une migration stratégique vers TypeScript, l'adoption d'une architecture monorepo et la standardisation des flux de données asynchrones avec TanStack Query et la validation Zod, réduisant considérablement les erreurs d'exécution et accélérant la livraison de produit.",
+        "summary": "J’ai co-piloté la modernisation front-end de Zeelo —migration vers TypeScript, adoption d’un monorepo et standardisation des flux de données— afin de réduire les frictions d’intégration et les erreurs à l’exécution, tout en accélérant la livraison des fonctionnalités.",
         "tags": [
             "React/TypeScript",
             "ReactQuery",
@@ -56,7 +56,7 @@
         "period": "Oct. 2020 – Juin 2023",
         "category": "solutions-engineering",
         "category_description": "Ingénierie de Solutions",
-        "summary": "Présentation de l'étude de cas sur la plateforme Live Monitoring & Fleet Tracking Engine, conçue pour centraliser la visibilité opérationnelle en temps réel des flottes sous-traitantes. Grâce à une architecture moderne en monorepo, cette solution élimine les processus manuels et les silos d'information, offrant aux opérateurs des métriques en direct, des alertes et des cartes interactives pour optimiser la prise de décision.",
+        "summary": "J’ai co-développé une plateforme de supervision en temps réel et de suivi des flottes réunissant cartographie, API REST/GraphQL et indicateurs opérationnels pour donner aux équipes une visibilité en direct sur les flottes sous-traitantes.",
         "tags": [
             "React/TypeScript",
             "NodeJS/Express",
@@ -83,7 +83,7 @@
         "period": "Nov. 2009 – Mai 2011",
         "category": "enterprise-software",
         "category_description": "Logiciels d'Entreprise",
-        "summary": "Modernisation de l'accueil en présentiel grâce à l'automatisation et à l'intégration des systèmes. J'ai conçu et mis en place une plateforme web de gestion de l'accueil intégrant des bornes tactiles en libre-service connectées au logiciel financier central, permettant aux adhérents de consulter et d'imprimer leurs soldes en toute autonomie. J'ai également développé un CRM web centralisé pour coordonner les différents services de l'établissement, automatiser la gestion des files d'attente et suivre en temps réel des indicateurs opérationnels tels que les temps d'attente et les performances du personnel d'accueil",
+        "summary": "J’ai développé un CRM centralisé, des workflows de gestion des files d’attente et une borne en libre-service intégrée au système financier central, afin de fluidifier l’accueil des membres et de rendre visibles les temps d’attente et la performance du service.",
         "tags": [
             "Web Development",
             "System Integrations",

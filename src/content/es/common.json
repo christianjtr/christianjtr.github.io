@@ -134,8 +134,8 @@
         "my_name": "Christian José Torrealba Rondón<span class='text-accent text-3xl'>.</span>",
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
         "about_me_title": "Conecto negocio, sistemas e IA agéntica para construir soluciones útiles.",
-        "about_me": "Acompaño a equipos de producto e ingeniería para convertir necesidades de negocio en productos digitales, integraciones y flujos agénticos, desde la definición hasta una entrega técnica fiable.",
-        "systems_thinking_mindset": "Ingeniero orientado a producto",
+        "about_me": "Aplico el pensamiento sistémico a la ingeniería de producto; para conectar necesidades de negocio y operación con software, integraciones y entregas fiables. Estoy extendiendo ese enfoque a la IA agéntica y explorando el camino de los prototipos a producción.",
+        "systems_thinking_mindset": "Ingeniero de software orientado a producto",
         "summary": "Ingeniero orientado a producto con formación en <strong>Ingeniería de Sistemas</strong>. Convierto retos de negocio en productos digitales, integraciones y soluciones con IA agéntica.",
         "availability": "Abierto a oportunidades de reubicación y consultoría",
         "hobbies_title": "Aficiones",
@@ -258,7 +258,7 @@
                 {
                     "name": "IA Agéntica",
                     "category": "ai",
-                    "description": "Orquesto agentes y automatizaciones para flujos de trabajo complejos.",
+                    "description": "Exploro flujos de trabajo con IA agéntica y cómo llevar los prototipos prometedores a producción.",
                     "topics": [
                         "Integración de LLMs",
                         "Orquestación de agentes",

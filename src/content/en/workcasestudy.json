@@ -8,7 +8,7 @@
         "category": "consulting",
         "category_description": "Consulting",
         "url": "https://optimustc.com/",
-        "summary": "Advise the founding team on product direction, technical decisions, and digital delivery for OptimusTC. Contributed to bringing the public manufacturing and sourcing website live and delivering the back-office experience, connecting the customer journey with the platform's core workflows.",
+        "summary": "I advise the founding team on product direction and technical decisions, and contributed to delivering OptimusTC’s public site and back-office workflows, connecting the customer journey to core platform operations.",
         "tags": [
             "Digital product delivery",
             "Webflow/Glide/Framer/WordPress",
@@ -31,7 +31,7 @@
         "period": "May 2024 – Jul 2025",
         "category": "product-engineering",
         "category_description": "Product Engineering",
-        "summary": "Frontend architecture modernization and scaling to accelerate development cycles across Zeelo's corporate transit platform. The initiative tackled codebase fragmentation and cross-repository integration bottlenecks through a strategic TypeScript migration, monorepo adoption, and standardized asynchronous data workflows with TanStack Query and Zod validation, significantly reducing runtime defects and accelerating feature delivery.",
+        "summary": "Co-led a frontend modernization at Zeelo—TypeScript migration, monorepo adoption, and standardized data workflows—to reduce integration friction and runtime defects while accelerating feature delivery.",
         "tags": [
             "React/TypeScript",
             "ReactQuery",
@@ -56,7 +56,7 @@
         "period": "Oct 2020 – Jun 2023",
         "category": "solutions-engineering",
         "category_description": "Solutions Engineering",
-        "summary": "A case study overview of the Live Monitoring & Fleet Tracking Engine, designed to centralize real-time operational visibility for subcontractor courier fleets. Leveraging a modern monorepo architecture, this solution eliminates manual workflows and data silos, providing operators with live metrics, alerts, and interactive mapping to streamline decision-making.",
+        "summary": "Co-developed a live monitoring and fleet-tracking platform that brought mapping, REST/GraphQL APIs, and operational KPIs together to give courier teams real-time visibility into subcontracted fleets.",
         "tags": [
             "React/TypeScript",
             "NodeJS/Express",
@@ -83,7 +83,7 @@
         "period": "Nov 2009 – May 2011",
         "category": "enterprise-software",
         "category_description": "Enterprise Software",
-        "summary": "Modernized in-person customer service through system automation and integration. Designed and implemented a web-based service platform featuring self-service touchscreen kiosks connected to the core financial software, enabling members to independently check and print their account balances. Also developed a centralized web CRM to coordinate the institution's departments, automate queue management, and track real-time operational metrics such as waiting times and service analyst performance",
+        "summary": "Built a centralized CRM, queue-management workflows, and a self-service kiosk integrated with the core financial system, streamlining member service and making wait times and service performance visible.",
         "tags": [
             "Web Development",
             "System Integrations",
