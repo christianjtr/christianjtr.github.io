@@ -24,8 +24,7 @@ export const ExperimentSchema = z.object({
     pinnedOrder: z.number().int().positive().optional(),
     abstract: z.string().optional(),
     year: z.number().optional(),
-    isWIP: z.boolean().optional(),
-    status: z.enum(['active', 'on_hold', 'completed']).optional()
+    status: z.enum(['ideation', 'active', 'evaluating', 'on_hold', 'completed']).optional()
 });
 
 export type Experiment = z.infer<typeof ExperimentSchema>;

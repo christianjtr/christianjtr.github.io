@@ -12,6 +12,14 @@ interface Props {
 const { experiment, common } = Astro.props;
 
 const modalId = `experiment_modal_${experiment.id}`;
+const statusCopy = {
+    ideation: common.ideation,
+    active: common.in_progress,
+    evaluating: common.evaluating,
+    on_hold: common.on_hold,
+    completed: common.completed,
+};
+const isLiveStatus = experiment.status === 'active' || experiment.status === 'ideation' || experiment.status === 'evaluating';
 ---
 
 <div
@@ -19,7 +27,7 @@ const modalId = `experiment_modal_${experiment.id}`;
     data-experiment-id={experiment.id}
     data-pinned-order={experiment.pinnedOrder}
     data-topic={experiment.topic}
-    data-wip={experiment.isWIP ? 'true' : 'false'}
+    data-wip={experiment.status === 'active' ? 'true' : 'false'}
 >
     <div class="experiment-image-wrap">
         <figure class="experiment-image-stage">
@@ -33,22 +41,13 @@ const modalId = `experiment_modal_${experiment.id}`;
             <span class="experiment-card-category">{experiment.category}</span>
             <div class="experiment-card-meta-right">
                 {experiment.year && <span class="experiment-card-year">{experiment.year}</span>}
-                {experiment.status === 'active' && (
-                    <span class="experiment-status experiment-status--active">
-                        <span class="experiment-status-indicator" aria-hidden="true"></span>
-                        {common.active_project}
-                    </span>
-                )}
-                {experiment.isWIP && (
-                    <span class="experiment-status">
-                        <span class="experiment-status-indicator" aria-hidden="true"></span>
-                        {common.in_progress}
-                    </span>
-                )}
-                {experiment.status === 'on_hold' && (
-                    <span class="experiment-status experiment-status--on-hold">
-                        <span class="experiment-status-indicator" aria-hidden="true"></span>
-                        {common.on_hold}
+                {experiment.status && (
+                    <span class={`experiment-status experiment-status--${experiment.status}`}>
+                        <span class="experiment-status-indicator" aria-hidden="true">
+                            {isLiveStatus && <span class="experiment-status-ping"></span>}
+                            <span class="experiment-status-dot"></span>
+                        </span>
+                        {statusCopy[experiment.status]}
                     </span>
                 )}
             </div>
@@ -215,30 +214,36 @@ const modalId = `experiment_modal_${experiment.id}`;
     }
 
     .experiment-status {
-        @apply inline-flex shrink-0 items-center gap-1.5 rounded-full border border-warning/25 bg-warning/10 px-2 py-1 text-[10px] font-bold text-warning uppercase tracking-wide;
+        @apply inline-flex shrink-0 items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide;
     }
 
     .experiment-status-indicator {
-        @apply h-1.5 w-1.5 rounded-full bg-warning;
-        box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-warning) 16%, transparent);
+        @apply relative flex h-1.5 w-1.5 shrink-0;
     }
 
-    .experiment-status--on-hold {
-        @apply border-base-content/15 bg-base-content/5 text-base-content/65;
+    .experiment-status-dot {
+        @apply relative inline-flex h-1.5 w-1.5 rounded-full bg-current;
+    }
+
+    .experiment-status-ping {
+        @apply absolute inline-flex h-full w-full rounded-full bg-current opacity-75 animate-ping;
+    }
+
+    .experiment-status--ideation {
+        @apply text-warning;
     }
 
     .experiment-status--active {
-        @apply border-success/25 bg-success/10 text-success;
+        @apply text-success;
     }
 
-    .experiment-status--active .experiment-status-indicator {
-        @apply bg-success;
-        box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-success) 16%, transparent);
+    .experiment-status--evaluating {
+        @apply text-primary;
     }
 
-    .experiment-status--on-hold .experiment-status-indicator {
-        @apply bg-base-content/40;
-        box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-base-content) 10%, transparent);
+    .experiment-status--on-hold,
+    .experiment-status--completed {
+        @apply text-base-content/60;
     }
 
     .experiment-card-role-divider {
@@ -297,6 +302,10 @@ const modalId = `experiment_modal_${experiment.id}`;
         .experiment-card:hover,
         .experiment-card:focus-within {
             transform: none;
+        }
+
+        .experiment-status-ping {
+            animation: none;
         }
     }
 </style>
