@@ -160,6 +160,14 @@ const { common } = (commonData?.data as AboutMeData) || {};
         @apply text-accent/70;
     }
 
+    @media (max-width: 639px) {
+        .workcase-contributions > div {
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+    }
+
     @media (prefers-reduced-motion: reduce) {
         dialog[open] .workcase-modal-box,
         dialog[open] .workcase-modal-visual {

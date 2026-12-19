@@ -50,22 +50,23 @@ const skills = section_about.expertise.subjects.map((subject) => {
   <Section headingTitle={section_skills.title} subtitle={section_skills.subtitle} headingLevel={1} class="container mx-auto px-1 lg:px-10">
     <Logo slot="beforeHeading" width={90} height={90} />
     <VerticalSpacer />
-  {hasInProgressExperiments && (
-        <div class="wip-cta-wrap">
-            <a href="?wip=true#selected_works" class="btn-wip-indicator">
-                <span class="wip-pulse-container" aria-hidden="true">
-                    <span class="wip-pulse-ping"></span>
-                    <span class="wip-pulse-dot"></span>
-                </span>
-                <span>{common.in_progress}</span>
-                <span class="wip-cta-arrow" aria-hidden="true">
-                  <svg viewBox="0 0 20 20" fill="none">
-                    <path d="M10 3.75v12.5m0 0 5-5m-5 5-5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </span>
-            </a>
-        </div>
-    )}
+    <div class="skillset-main">
+      {hasInProgressExperiments && (
+          <div class="wip-cta-wrap">
+              <a href="?wip=true#selected_works" class="btn-wip-indicator">
+                  <span class="wip-pulse-container" aria-hidden="true">
+                      <span class="wip-pulse-ping"></span>
+                      <span class="wip-pulse-dot"></span>
+                  </span>
+                  <span>{common.in_progress}</span>
+                  <span class="wip-cta-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none">
+                      <path d="M10 3.75v12.5m0 0 5-5m-5 5-5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+              </a>
+          </div>
+      )}
     <div class="group-main">
       <div class="w-full md:w-1/5 flex items-center justify-center md:justify-start z-10">
         <div class="vshape-box vshape-target">
@@ -88,7 +89,7 @@ const skills = section_about.expertise.subjects.map((subject) => {
         </g>
       </svg>
       <div class="w-full md:w-4/5 flex flex-col md:flex-row gap-6 items-stretch relative">
-        <div class="w-full md:w-2/4 flex flex-col gap-6 justify-center z-10">
+        <div class="grid w-full grid-cols-2 gap-3 z-10 md:flex md:w-2/4 md:flex-col md:justify-center md:gap-6">
           {skills.map((skill) => (
             <div
               class={`pillar-card pilar-${skill.id} px-5 py-4 rounded-lg cursor-pointer transition-all duration-300 hover:scale-[1.02] flex flex-col gap-3 relative`}
@@ -106,9 +107,20 @@ const skills = section_about.expertise.subjects.map((subject) => {
         </div>
         <div class="ghost-container w-full md:w-[44%] z-10 relative min-h-[280px]">
           <div class="placeholder-text">
-            <div class="w-8 h-8 rounded-full flex items-center justify-center mb-3 placeholder-icon">
-              <span class="text-lg font-mono">⇄</span>
-            </div>
+            <svg class="stack-illustration" viewBox="0 0 240 148" aria-hidden="true">
+              <ellipse class="stack-shadow" cx="120" cy="137" rx="78" ry="7" />
+              {skills.map((skill, index) => (
+                <g
+                  class={`stack-layer stack-layer--${skill.id}`}
+                  transform={`translate(0 ${(skills.length - index - 1) * 18})`}
+                >
+                  <polygon class="stack-face stack-face--left" points="42,32 120,59 120,71 42,44" />
+                  <polygon class="stack-face stack-face--right" points="120,59 198,32 198,44 120,71" />
+                  <polygon class="stack-top" points="120,5 198,32 120,59 42,32" />
+                  <path class="stack-detail" d="m82 32 38 13 38-13" />
+                </g>
+              ))}
+            </svg>
             <span class="text-xs font-mono uppercase tracking-widest block mb-2">{common.stack}</span>
             <p class="text-sm leading-relaxed font-medium">
               {common.interact_with}
@@ -136,6 +148,7 @@ const skills = section_about.expertise.subjects.map((subject) => {
         </div>
       </div>
     </div>
+    </div>
     <VerticalSpacer />
   </Section>
 </div>
@@ -159,8 +172,15 @@ const skills = section_about.expertise.subjects.map((subject) => {
       linear-gradient(135deg, #111827, #131c2b);
   }
 
+  .skillset-main { @apply flex w-full flex-col; }
+
   .wip-cta-wrap {
     @apply mb-7 flex w-full justify-center px-3 sm:px-5 md:justify-end lg:px-14;
+  }
+
+  @media (max-width: 767px) {
+    .skillset-main .group-main { order: 1; }
+    .skillset-main .wip-cta-wrap { @apply order-2 mt-7 mb-0; }
   }
 
   .btn-wip-indicator {
@@ -477,13 +497,46 @@ const skills = section_about.expertise.subjects.map((subject) => {
   }
   
   .ghost-container {
-    @apply relative overflow-hidden rounded-2xl border border-dashed border-primary/40 p-5 text-center
+    @apply relative overflow-hidden rounded-2xl border border-primary/25 p-5 text-center
            mt-0 flex min-h-[240px] flex-col items-center justify-center bg-base-100 sm:min-h-[280px] md:mt-0 md:min-h-auto;
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
   }
 
-  .placeholder-icon { 
-    @apply bg-primary text-white shadow-lg shadow-primary/25;
+  .stack-illustration {
+    @apply mb-2 h-auto w-48 sm:w-52;
+    overflow: visible;
+    filter: drop-shadow(0 8px 10px rgb(15 23 42 / 0.12));
+  }
+
+  .stack-shadow {
+    fill: rgb(15 23 42 / 0.12);
+  }
+
+  .stack-layer--product { --layer-accent: #06b6d4; }
+  .stack-layer--coding { --layer-accent: #db2777; }
+  .stack-layer--data,
+  .stack-layer--systems { --layer-accent: #059669; }
+  .stack-layer--ai { --layer-accent: #7c3aed; }
+
+  .stack-face--left {
+    fill: color-mix(in srgb, var(--layer-accent, #64748b) 20%, #e2e8f0);
+  }
+
+  .stack-face--right {
+    fill: color-mix(in srgb, var(--layer-accent, #64748b) 34%, #cbd5e1);
+  }
+
+  .stack-top {
+    fill: color-mix(in srgb, var(--layer-accent, #64748b) 10%, #fff);
+    stroke: color-mix(in srgb, var(--layer-accent, #64748b) 65%, #64748b);
+    stroke-width: 1.5;
+  }
+
+  .stack-detail {
+    fill: none;
+    stroke: color-mix(in srgb, var(--layer-accent, #64748b) 65%, #64748b);
+    stroke-linecap: round;
+    stroke-width: 2;
   }
 
   .placeholder-text {
@@ -504,8 +557,20 @@ const skills = section_about.expertise.subjects.map((subject) => {
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
   }
 
-  :global(html[data-theme="dark"]) .placeholder-icon {
-    @apply bg-accent text-neutral-950 shadow-accent/20;
+  :global(html[data-theme="dark"]) .stack-shadow {
+    fill: rgb(0 0 0 / 0.35);
+  }
+
+  :global(html[data-theme="dark"]) .stack-face--left {
+    fill: color-mix(in srgb, var(--layer-accent, #64748b) 24%, #1e293b);
+  }
+
+  :global(html[data-theme="dark"]) .stack-face--right {
+    fill: color-mix(in srgb, var(--layer-accent, #64748b) 38%, #0f172a);
+  }
+
+  :global(html[data-theme="dark"]) .stack-top {
+    fill: color-mix(in srgb, var(--layer-accent, #64748b) 18%, #0f172a);
   }
 
   .topics-product { border-color: rgba(56, 189, 248, 0.52); }

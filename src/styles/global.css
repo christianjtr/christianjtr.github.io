@@ -87,7 +87,8 @@ html[data-accessibility-contrast="high"] a:not(.btn) {
 }
 
 @media (max-width: 639px) {
-    .app-modal-heading {
+    .app-modal-heading,
+    .modal-box {
         text-align: left;
     }
 }
