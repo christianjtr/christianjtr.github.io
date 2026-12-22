@@ -804,18 +804,46 @@ const skills = section_about.expertise.subjects.map((subject) => {
   :global(html[data-theme="dark"]) .topic-pill--ai { color: #a78bfa; border-color: rgba(167, 139, 250, 0.5); background: rgba(167, 139, 250, 0.15); }
 
   /* ==================== SCROLLBAR STYLES ==================== */
-  .scrollbar-thin::-webkit-scrollbar {
-    width: 4px;
+  .scrollbar-thin {
+    --scrollbar-thumb: #cbd5e1;
+    --scrollbar-track: #1e293b;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    scrollbar-width: thin;
   }
-  .scrollbar-thin::-webkit-scrollbar-track {
-    background: transparent;
+
+  :global(html[data-theme="dark"]) .scrollbar-thin {
+    --scrollbar-track: #020617;
   }
-  .scrollbar-thin::-webkit-scrollbar-thumb {
-    background: rgba(148, 163, 184, 0.3);
-    border-radius: 4px;
+
+  @media (prefers-contrast: more) {
+    .scrollbar-thin {
+      --scrollbar-thumb: CanvasText;
+      --scrollbar-track: Canvas;
+      scrollbar-width: auto;
+    }
   }
-  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
-    background: rgba(148, 163, 184, 0.5);
+
+  @media (forced-colors: active) {
+    .scrollbar-thin {
+      scrollbar-color: auto;
+      scrollbar-width: auto;
+    }
+  }
+
+  @supports not (scrollbar-color: auto) {
+    .scrollbar-thin {
+      scrollbar-width: auto;
+    }
+    .scrollbar-thin::-webkit-scrollbar {
+      width: 8px;
+    }
+    .scrollbar-thin::-webkit-scrollbar-track {
+      background: var(--scrollbar-track);
+    }
+    .scrollbar-thin::-webkit-scrollbar-thumb {
+      background: var(--scrollbar-thumb);
+      border-radius: 4px;
+    }
   }
 
   /* ==================== ANIMATIONS ==================== */

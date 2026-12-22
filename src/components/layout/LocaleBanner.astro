@@ -54,16 +54,17 @@ const languageMap = Object.fromEntries(
 
     .locale-banner {
         @apply w-full bg-info/10 border-b border-info/20 overflow-hidden;
-        transition: max-height 0.3s ease, opacity 0.3s ease, padding 0.3s ease;
-        max-height: 0;
+        interpolate-size: allow-keywords;
+        block-size: 0;
         opacity: 0;
-        padding: 0;
+        padding-block: 0;
+        transition: block-size 0.3s ease, opacity 0.3s ease, padding-block 0.3s ease;
     }
 
     .locale-banner[data-visible="true"] {
-        @apply py-2;
-        max-height: 80px;
+        block-size: auto;
         opacity: 1;
+        padding-block: 0.5rem;
     }
 
     .locale-banner-content {
@@ -80,6 +81,12 @@ const languageMap = Object.fromEntries(
 
     html[data-theme="dark"] .locale-banner {
         @apply bg-info/5 border-info/10;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .locale-banner {
+            transition: none;
+        }
     }
 </style>
 
@@ -134,7 +141,12 @@ const languageMap = Object.fromEntries(
         dismissBtn.addEventListener('click', () => {
             banner.setAttribute('data-visible', 'false');
             safeSet(BANNER_DISMISSED_KEY, 'true');
-            setTimeout(() => banner.setAttribute('hidden', ''), 300);
+            const hideBanner = () => banner.setAttribute('hidden', '');
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                hideBanner();
+            } else {
+                setTimeout(hideBanner, 300);
+            }
         });
     })();
 </script>

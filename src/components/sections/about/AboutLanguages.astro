@@ -26,8 +26,8 @@ const { languages, languageTip } = Astro.props;
                 <div class="language-level-group">
                     <div
                         class="language-meter"
-                        role="progressbar"
-                        aria-label={`${language.name} proficiency: ${language.proficiency} (${language.value}%)`}
+                        role="meter"
+                        aria-label={`${language.name}: ${language.proficiency}`}
                         aria-valuemin="0"
                         aria-valuemax="100"
                         aria-valuenow={language.value}

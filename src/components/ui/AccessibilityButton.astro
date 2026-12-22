@@ -32,6 +32,7 @@ const { labels } = Astro.props;
 <dialog
     id="accessibility-dialog"
     class="accessibility-dialog"
+    closedby="any"
     aria-labelledby="accessibility-title"
     aria-describedby="accessibility-description"
     tabindex="-1"
@@ -649,11 +650,20 @@ const { labels } = Astro.props;
 
         closeButton.addEventListener('click', () => dialog.close());
         dialog.addEventListener('close', () => trigger.setAttribute('aria-expanded', 'false'));
-        dialog.addEventListener('click', (event) => {
-            if (event.target === dialog) {
-                dialog.close();
-            }
-        });
+        if (!('closedBy' in HTMLDialogElement.prototype)) {
+            dialog.addEventListener('click', (event) => {
+                if (event.target !== dialog) return;
+
+                const rect = dialog.getBoundingClientRect();
+                const clickedInsideDialog =
+                    event.clientX >= rect.left &&
+                    event.clientX <= rect.right &&
+                    event.clientY >= rect.top &&
+                    event.clientY <= rect.bottom;
+
+                if (!clickedInsideDialog) dialog.close();
+            });
+        }
 
         fontSizeButtons.forEach((button) => {
             button.addEventListener('click', () => {
