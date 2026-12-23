@@ -115,29 +115,6 @@
         "status": "evaluation"
     },
     {
-        "id": "experiment-manage-employees-dashboard",
-        "section": "experiments",
-        "title": "TeamMap - Panel de Gestión de Empleados",
-        "description": "Un panel administrativo diseñado para agilizar la gestión del directorio de empleados, el seguimiento organizacional y las operaciones de equipo. Construido con una interfaz limpia y responsiva para operaciones CRUD rápidas, filtrado por roles y visualización clara de datos.",
-        "image": "/src/assets/images/experiments/manage-employees.webp",
-        "tags": [
-            "Vue / TypeScript",
-            "Interfaz de Dashboard",
-            "Operaciones CRUD",
-            "Gestión de Estado",
-            "Diseño Responsivo"
-        ],
-        "role": "Author",
-        "category": "Aplicación / herramienta",
-        "type": "Panel de Gestión",
-        "url": "https://christianjtr.github.io/manage-employees-dashboard/#/",
-        "isSandbox": false,
-        "display": true,
-        "abstract": "Este panel de gestión de empleados ofrece una interfaz centralizada para administrar registros de personal y estructuras de equipo. Permite a los administradores añadir, editar, buscar y filtrar perfiles de empleados por departamento o rol, brindando un diseño intuitivo enfocado en la eficiencia operativa.",
-        "year": 2026,
-        "topic": "Software y APIs"
-    },
-    {
         "id": "experiment-team-memory-health",
         "section": "experiments",
         "title": "Team-Memory-Health (TMH)",
@@ -224,26 +201,6 @@
         "status": "ideation"
     },
     {
-        "id": "experiment-basic-sticky-notes-webapp",
-        "section": "experiments",
-        "title": "Tablero de notas adhesivas por contextos con React, TypeScript y Vite",
-        "description": "Tablero accesible para capturar y organizar ideas con notas adhesivas. Permite crear, editar, mover, redimensionar y eliminar notas, además de agruparlas en contextos con nombre para filtrar el tablero o clasificarlas. Las notas y sus contextos se guardan en el navegador; incluye controles de teclado y anuncios para lectores de pantalla.",
-        "image": "/src/assets/images/experiments/sticky_notes.webp",
-        "tags": [
-            "Frontend Development",
-            "ReactJS / TypeScript / Vite",
-            "Web APIs & Accessibility"
-        ],
-        "role": "Author",
-        "category": "Aplicación / herramienta",
-        "type": "Aplicación web (Tablero de notas adhesivas)",
-        "url": "https://christianjtr.github.io/sticky-notes/",
-        "isSandbox": false,
-        "display": true,
-        "year": 2026,
-        "topic": "Producto y UX"
-    },
-    {
         "id": "experiment-dynamic-pricing-calendar-webapp",
         "section": "experiments",
         "title": "Aplicación de referencia de calendario de precios contract-first con OpenAPI",
@@ -261,27 +218,6 @@
         "isSandbox": false,
         "display": true,
         "year": 2026,
-        "topic": "Software y APIs"
-    },
-    {
-        "id": "experiment-tv-movie-streaming-like-webapp",
-        "section": "experiments",
-        "title": "Catálogo TMDB de películas y series",
-        "description": "Aplicación web full-stack para explorar un catálogo de películas y series. Reúne la información de cada título en una interfaz sencilla.",
-        "image": "/src/assets/images/experiments/tv_app.webp",
-        "tags": [
-            "Desarrollo FullStack",
-            "ReactJS / NodeJS / TypeScript",
-            "Pruebas Unitarias / E2E",
-            "Procesos CI/CD"
-        ],
-        "role": "Author",
-        "category": "Aplicación / herramienta",
-        "type": "Aplicación Web (Catálogo de Películas/Series de TV)",
-        "url": "https://christianjtr.github.io/tv-app/",
-        "isSandbox": false,
-        "display": true,
-        "year": 2024,
         "topic": "Software y APIs"
     },
     {
@@ -368,46 +304,6 @@
         "abstract": "Concepto de UX de un curso de 2017 para un producto móvil con el que encontrar eventos y lugares culturales en la ciudad, como centros de diseño, museos locales y arte urbano, cuando agendas y sitios están dispersos. El concepto tiene tres partes. Un listado de eventos locales con agenda personal, rutas geolocalizadas por recorridos culturales, y almacenamiento local para notas y favoritos. Participé en la investigación, el concepto de producto y los prototipos de interfaz. Es un concepto de diseño del curso, no una aplicación publicada.",
         "year": 2017,
         "topic": "Académico e investigación"
-    },
-    {
-        "id": "experiment-pokedex-pwa-application",
-        "section": "experiments",
-        "title": "Pokédex, hazte con todos",
-        "description": "Aplicación web progresiva desarrollada con Svelte que explora datos de Pokémon mediante su API. Combina persistencia local, síntesis de voz y gráficos de Plotly en una experiencia de Pokédex.",
-        "image": "/src/assets/images/pokedex.jpg",
-        "tags": [
-            "Desarrollo Front-end",
-            "Svelte / Vite+PWA",
-            "API SpeechSynthesis",
-            "Librería de Gráficos Plotly"
-        ],
-        "role": "Author",
-        "category": "Aplicación / herramienta",
-        "type": "Aplicación Web (Catálogo Pokémon)",
-        "url": "https://christianjtr.github.io/svelte-pokedex-pwa/",
-        "isSandbox": true,
-        "display": true,
-        "topic": "Software y APIs"
-    },
-    {
-        "id": "experiment-restaurant-browser-app",
-        "section": "experiments",
-        "title": "Buscador de restaurantes",
-        "description": "Aplicación web progresiva que utiliza la geolocalización para encontrar restaurantes cercanos. Está enfocada en el descubrimiento y no permite hacer pedidos ni gestionar entregas.",
-        "image": "/src/assets/images/restaurant_browser.jpg",
-        "tags": [
-            "Desarrollo Front-end",
-            "ReactJS / TypeScript / Vite",
-            "Daisy UI / Tailwind CSS",
-            "API de Geolocalización"
-        ],
-        "role": "Author",
-        "category": "Aplicación / herramienta",
-        "type": "Aplicación Web (Aplicación de Restaurantes)",
-        "url": "https://christianjtr.github.io/restaurant-browser-app/",
-        "isSandbox": true,
-        "display": true,
-        "topic": "Producto y UX"
     },
     {
         "id": "experiment-express-api-boilerplate",
