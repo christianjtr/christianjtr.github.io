@@ -201,26 +201,6 @@
         "status": "ideation"
     },
     {
-        "id": "experiment-dynamic-pricing-calendar-webapp",
-        "section": "experiments",
-        "title": "Contract-first Pricing Calendar reference app with OpenAPI",
-        "description": "An HTTP contract-first reference application for rendering and editing rates from an external backend. Features a canonical OpenAPI 3.1.1 spec, generated Zod runtime validators, embedded Swagger docs, and a dev test backend double.",
-        "image": "/src/assets/images/experiments/dynamic_pricing_calendar.webp",
-        "tags": [
-            "Contract-First Architecture",
-            "OpenAPI 3.1 / Zod",
-            "TypeScript / React / Vite"
-        ],
-        "role": "Author",
-        "category": "Reference App",
-        "type": "Web app (Dynamic Pricing Calendar)",
-        "url": "https://github.com/christianjtr/dynamic-pricing-calendar",
-        "isSandbox": false,
-        "display": true,
-        "year": 2026,
-        "topic": "Software & APIs"
-    },
-    {
         "id": "experiment-healthy-culture-engineering-teams",
         "section": "experiments",
         "title": "Promoting a healthy culture within engineering teams",
