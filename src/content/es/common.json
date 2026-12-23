@@ -334,7 +334,8 @@
     },
     "section_projects": {
         "title": "Proyectos Destacados",
-        "subtitle": "Una selección de casos de estudio y trabajos presentados en conferencias internacionales"
+        "subtitle": "Casos profesionales, proyectos de ingeniería y trabajos presentados en congresos",
+        "case_studies_title": "Casos de estudio profesionales"
     },
     "section_experiments": {
         "title": "Selección de Trabajos",

@@ -334,7 +334,8 @@
     },
     "section_projects": {
         "title": "Featured Projects",
-        "subtitle": "A selection of case studies and works presented at international conferences"
+        "subtitle": "Professional case studies, selected engineering projects, and conference presentations",
+        "case_studies_title": "Professional Case Studies"
     },
     "section_experiments": {
         "title": "Selected Works",

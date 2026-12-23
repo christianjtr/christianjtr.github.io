@@ -116,7 +116,9 @@ const FooterSchema = z.object({
 
 const SectionSkillsSchema = BaseSectionSchema.extend({});
 const SectionCredentialSchema = BaseSectionSchema.extend({});
-const SectionProjectsSchema = BaseSectionSchema.extend({});
+const SectionProjectsSchema = BaseSectionSchema.extend({
+    case_studies_title: z.string(),
+});
 const SectionExperimentsSchema = BaseSectionSchema.extend({
     github_cta: z.string(),
 });

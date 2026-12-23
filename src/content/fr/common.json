@@ -334,7 +334,8 @@
     },
     "section_projects": {
         "title": "Projets Phares",
-        "subtitle": "Une sélection d'études de cas et de travaux présentés lors de conférences internationales"
+        "subtitle": "Études de cas professionnelles, projets d’ingénierie et travaux présentés lors de conférences",
+        "case_studies_title": "Études de cas professionnelles"
     },
     "section_experiments": {
         "title": "Sélection de travaux",
