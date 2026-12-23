@@ -25,6 +25,11 @@ const { headingTitle, headingClass, subtitle, headingLevel = 2, ...attributes } 
                 <h2 class:list={[headingClass, 'section-heading']}>{headingTitle}</h2>
             )}
             {subtitle && (<span class="section-subtitle">{subtitle}</span>)}
+            {Astro.slots.has('afterSubtitle') && (
+                <div class="section-after-subtitle">
+                    <slot name="afterSubtitle" />
+                </div>
+            )}
         </div>
     </div>
     <slot />
@@ -55,6 +60,10 @@ const { headingTitle, headingClass, subtitle, headingLevel = 2, ...attributes } 
 
     .section-subtitle {
         @apply block text-lg font-light text-neutral-500 dark:text-base-content;
+    }
+
+    .section-after-subtitle {
+        @apply mt-1;
     }
 
     .section-heading::after {

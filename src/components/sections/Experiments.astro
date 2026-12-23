@@ -7,6 +7,7 @@ import type { Experiment } from '@schemas/ExperimentSchema';
 import { CONTENT } from '@app-types/Content';
 import { Section } from "@components";
 import Logo from '@assets/svg/case_of_studies.svg';
+import GitHubIcon from '@assets/svg/github.svg';
 import TrashIcon from '@assets/svg/trash.svg';
 import ExperimentCard from './ExperimentCard.astro';
 
@@ -17,7 +18,7 @@ const [commonData, [ experimentsData ]] = await Promise.all([
     await getCollection(lang as ContentDataEntryType, (collection) => collection.id === `${lang}/${CONTENT.EXPERIMENTS}`)
 ]);
 
-const { section_experiments, common, header } = (commonData?.data as AboutMeData) || {};
+const { section_experiments, section_about, common, header } = (commonData?.data as AboutMeData) || {};
 const { data: experiments } = experimentsData as { data: Experiment[]};
 
 const experimentsToDisplay = experiments
@@ -45,6 +46,19 @@ const uniqueTopics = Array.from(
 <div class="bg-primary/5 py-8 sm:py-10" id={header.main_sections[2].anchorId}>
     <Section headingTitle={section_experiments.title} subtitle={section_experiments.subtitle} headingLevel={1} class="container mx-auto px-1 lg:px-10">
         <Logo slot="beforeHeading" width={96} height={96} />
+        <a
+            slot="afterSubtitle"
+            class="github-more-link"
+            href={section_about.githubURL}
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <GitHubIcon width={18} height={18} aria-hidden="true" />
+            <span>{section_experiments.github_cta}</span>
+            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" class="github-more-arrow">
+                <path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+        </a>
         <div class="experiments-layout">
             <aside class="experiment-filters-column">
                 <div class="filter-panel">
@@ -129,6 +143,30 @@ const uniqueTopics = Array.from(
     
     .experiments-layout {
         @apply mt-4 flex flex-col gap-4 px-3 sm:px-5 lg:px-14;
+    }
+
+    .github-more-link {
+        @apply inline-flex min-h-8 items-center gap-2 rounded-sm text-sm font-semibold underline underline-offset-4 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4;
+        color: var(--color-cobalt-blue);
+        text-decoration-color: color-mix(in srgb, var(--color-cobalt-blue) 55%, transparent);
+    }
+
+    .github-more-link:hover,
+    .github-more-link:focus-visible {
+        text-decoration-color: currentColor;
+    }
+
+    .github-more-link:focus-visible {
+        outline-color: currentColor;
+    }
+
+    :global(html[data-theme="dark"]) .github-more-link {
+        color: var(--color-electric-teal);
+        text-decoration-color: color-mix(in srgb, var(--color-electric-teal) 60%, transparent);
+    }
+
+    .github-more-arrow {
+        @apply h-4 w-4 shrink-0;
     }
 
     .experiment-filters-column {

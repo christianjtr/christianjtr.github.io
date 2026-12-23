@@ -338,7 +338,8 @@
     },
     "section_experiments": {
         "title": "Sélection de travaux",
-        "subtitle": "Une sélection de produits, d'explorations techniques et de travaux académiques"
+        "subtitle": "Une sélection de produits, d'explorations techniques et de travaux académiques",
+        "github_cta": "Découvrez d'autres projets sur GitHub"
     },
     "section_experiences": {
         "title": "Parcours",
