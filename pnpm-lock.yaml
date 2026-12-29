@@ -13,6 +13,9 @@ importers:
 
   .:
     dependencies:
+      '@fontsource/figtree':
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/lato':
         specifier: ^5.2.7
         version: 5.2.7
@@ -468,6 +471,9 @@ packages:
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
+
+  '@fontsource/figtree@6.0.0':
+    resolution: {integrity: sha512-qAaaYOwszFue0MxyERWRa5lOS2hm3IvI9NlqZReowS75QWwb1Z4YaGs8NwCcnUoOCqilxNm+0aAWImDdDiy/WQ==}
 
   '@fontsource/lato@5.2.7':
     resolution: {integrity: sha512-k5mum1ADbDW5cTw1Ett1eQVWeoZ6gq0ct6SFBibEhB4LRxhniChJZTBgd6ph5yBxLkN1fcnsnmicBNA4S/3nbw==}
@@ -2752,6 +2758,8 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.1':
     optional: true
+
+  '@fontsource/figtree@6.0.0': {}
 
   '@fontsource/lato@5.2.7': {}
 

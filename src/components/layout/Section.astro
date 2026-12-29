@@ -54,7 +54,10 @@ const { headingTitle, headingClass, subtitle, headingLevel = 2, ...attributes } 
     }
 
     .section-heading {
-        @apply mb-1 font-semibold text-base-content;
+        @apply mb-1 text-base-content;
+        font-family: var(--font-display);
+        font-weight: 600;
+        letter-spacing: -0.015em;
         font-size: clamp(2rem, 3vw, 2.75rem);
     }
 

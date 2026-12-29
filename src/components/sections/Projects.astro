@@ -276,6 +276,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     .workcase-period { @apply font-mono text-[11px] font-medium tabular-nums text-base-content/60; }
     .workcase-title {
         @apply line-clamp-2 text-base font-semibold leading-snug tracking-tight text-base-content transition-colors;
+        font-family: var(--font-display);
     }
     .workcase-card:hover .workcase-title { color: var(--color-primary); }
     :global(html[data-theme="dark"]) .workcase-card:hover .workcase-title { color: var(--color-accent); }
@@ -435,6 +436,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     }
     .title {
         @apply m-0 text-lg font-semibold leading-snug tracking-tight transition-colors duration-300;
+        font-family: var(--font-display);
     }
     .summary {
         @apply line-clamp-2 max-w-3xl text-sm leading-6 text-base-content transition-colors duration-300;
