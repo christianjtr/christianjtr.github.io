@@ -70,7 +70,6 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
                                 <div class="media-column">
                                     <figure>
                                         <div class="industrial-matte-sheet">
-                                            <div class="glass-reflection-overlay"></div>
                                             <AsyncImage 
                                                 imagePath={project.project_asset} 
                                                 title={project.title} 
@@ -497,15 +496,6 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     }
     :global(.industrial-matte-sheet img) {
         @apply relative z-0 h-auto max-h-[360px] w-full rounded-xl object-contain transition-transform duration-500;
-    }
-
-    .glass-reflection-overlay {
-        @apply pointer-events-none absolute inset-0 z-10 opacity-30;
-        background: linear-gradient(135deg, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0) 40%, rgba(0,0,0,0.03) 60%, rgba(0,0,0,0) 100%);
-    }
-    :global(html[data-theme="dark"]) .glass-reflection-overlay {
-        @apply opacity-15;
-        background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0) 50%, rgba(0,0,0,0.2) 100%);
     }
 
     .chevron-icon {

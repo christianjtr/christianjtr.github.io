@@ -144,15 +144,11 @@ const isLiveStatus = experiment.status === 'in_progress';
 
     .experiment-image-stage {
         @apply relative m-0 w-full overflow-hidden px-3 py-5 md:px-4 md:py-6;
-        background-color: #fafafa;
-        background-image: radial-gradient(ellipse at 50% 50%, rgba(72,79,217,0.06), transparent 68%), linear-gradient(rgba(0,0,0,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.025) 1px, transparent 1px);
-        background-size: auto, 24px 24px, 24px 24px;
+        background-color: var(--color-base-200);
     }
 
     :global(html[data-theme="dark"]) .experiment-image-stage {
         background-color: #0c101b;
-        background-image: radial-gradient(ellipse at 50% 50%, rgba(41,242,185,0.06), transparent 68%), linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
-        background-size: auto, 24px 24px, 24px 24px;
     }
 
     .experiment-image-frame {
