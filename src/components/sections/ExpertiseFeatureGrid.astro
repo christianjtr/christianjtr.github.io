@@ -30,16 +30,11 @@ const { subjects } = Astro.props;
             >
                 <div class="expertise-feature-card__content">
                     <div class="expertise-feature-card__header">
-                        <div class="expertise-feature-card__lead">
-                            <span class="expertise-feature-card__index" aria-hidden="true">
-                                {String(index + 1).padStart(2, '0')}
-                            </span>
-                            <div class="expertise-feature-card__icon">
-                                {subject.category === 'product' && <RocketIcon width={24} height={24} />}
-                                {subject.category === 'coding' && <CodeFileIcon width={24} height={24} />}
-                                {subject.category === 'systems' && <MagicStickIcon width={24} height={24} />}
-                                {subject.category === 'ai' && <AiIcon width={24} height={24} />}
-                            </div>
+                        <div class="expertise-feature-card__icon">
+                            {subject.category === 'product' && <RocketIcon width={24} height={24} />}
+                            {subject.category === 'coding' && <CodeFileIcon width={24} height={24} />}
+                            {subject.category === 'systems' && <MagicStickIcon width={24} height={24} />}
+                            {subject.category === 'ai' && <AiIcon width={24} height={24} />}
                         </div>
                         <div class="expertise-feature-card__chevron">
                             <ChevronIcon class="w-4 h-4" />
@@ -85,17 +80,6 @@ const { subjects } = Astro.props;
 
     .expertise-feature-card__header {
         @apply flex items-center justify-between mb-3;
-    }
-
-    .expertise-feature-card__lead {
-        @apply flex items-center gap-2.5;
-    }
-
-    .expertise-feature-card__index {
-        @apply font-mono text-xs font-bold tabular-nums tracking-wider text-base-content/45;
-    }
-    html[data-theme="dark"] .expertise-feature-card__index {
-        @apply text-neutral-500;
     }
 
     .expertise-feature-card__icon {
@@ -159,13 +143,6 @@ const { subjects } = Astro.props;
         .expertise-feature-card__header {
             justify-content: center;
             margin-bottom: 0.375rem;
-        }
-
-        .expertise-feature-card__index {
-            position: absolute;
-            top: 0.625rem;
-            left: 0.625rem;
-            font-size: 0.625rem;
         }
 
         .expertise-feature-card__icon :global(svg) {

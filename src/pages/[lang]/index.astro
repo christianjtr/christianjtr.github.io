@@ -3,7 +3,7 @@ import '@styles/fonts.css';
 import latoRegularWoff2 from '@fontsource/lato/files/lato-latin-400-normal.woff2?url';
 import latoBoldWoff2 from '@fontsource/lato/files/lato-latin-700-normal.woff2?url';
 import figtreeMediumWoff2 from '@fontsource/figtree/files/figtree-latin-500-normal.woff2?url';
-import figtreeBoldWoff2 from '@fontsource/figtree/files/figtree-latin-700-normal.woff2?url';
+import figtreeSemiBoldWoff2 from '@fontsource/figtree/files/figtree-latin-600-normal.woff2?url';
 import { getEntry } from 'astro:content';
 
 import { i18nLocalesConfig } from '../../../i18n.config.mjs';
@@ -38,7 +38,7 @@ const { header } = (entry?.data as AboutMeData) || {};
         <link rel="preload" href={latoRegularWoff2} as="font" type="font/woff2" crossorigin />
         <link rel="preload" href={latoBoldWoff2} as="font" type="font/woff2" crossorigin />
         <link rel="preload" href={figtreeMediumWoff2} as="font" type="font/woff2" crossorigin />
-        <link rel="preload" href={figtreeBoldWoff2} as="font" type="font/woff2" crossorigin />
+        <link rel="preload" href={figtreeSemiBoldWoff2} as="font" type="font/woff2" crossorigin />
         <OpenGraph />
         <title>{pageTitle}</title>
     </head>
