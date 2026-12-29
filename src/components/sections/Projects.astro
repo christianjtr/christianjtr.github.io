@@ -51,6 +51,10 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
                                 </div>
                                 <h2 class="title">{project.title}</h2>
                                 <p class="summary">{project.summary}</p>
+                                <p class="project-showcase-meta">
+                                    <span class="project-showcase-label">{section_projects.presented_at}:</span>
+                                    <span class="project-showcase-name">{project.showcased_at}</span>
+                                </p>
                             </div>
                             <span class="project-toggle-indicator" aria-hidden="true"></span>
                         </div>
@@ -68,18 +72,56 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
                                 </div>
 
                                 <div class="media-column">
-                                    <figure>
-                                        <div class="industrial-matte-sheet">
-                                            <AsyncImage 
-                                                imagePath={project.project_asset} 
-                                                title={project.title} 
-                                            />
-                                        </div>
+                                    <figure class="project-visual">
+                                        <button
+                                            type="button"
+                                            class="project-image-trigger group"
+                                            aria-haspopup="dialog"
+                                            aria-controls={`project-image-dialog-${project.id}`}
+                                            aria-label={`${common.expand_image}: ${project.title}`}
+                                            onclick={`document.getElementById('project-image-dialog-${project.id}').showModal()`}
+                                        >
+                                            <span class="project-image-thumbnail">
+                                                <AsyncImage
+                                                    imagePath={project.project_asset}
+                                                    title={project.title}
+                                                />
+                                                <span class="project-image-zoom" aria-hidden="true">
+                                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                                        <circle cx="10.8" cy="10.8" r="6.8" />
+                                                        <path d="m16 16 4.5 4.5M10.8 7.5v6.6M7.5 10.8h6.6" />
+                                                    </svg>
+                                                </span>
+                                            </span>
+                                        </button>
                                     </figure>
-                                    <div class="info-section">
-                                        <h3 class="section-title text-muted-label">{common.project_result_title}</h3>
-                                        <p class="project-paragraph text-body-content">{project.outcome}</p>
-                                    </div>
+                                    <dialog
+                                        id={`project-image-dialog-${project.id}`}
+                                        class="modal modal-middle project-image-dialog"
+                                        aria-label={`${common.project_visual}: ${project.title}`}
+                                    >
+                                        <div class="project-image-dialog-content">
+                                            <figure class="project-image-dialog-stage">
+                                                <AsyncImage
+                                                    imagePath={project.project_asset}
+                                                    title={project.title}
+                                                    loading="eager"
+                                                    sizes="90vw"
+                                                />
+                                            </figure>
+                                            <button
+                                                type="button"
+                                                class="project-image-dialog-close"
+                                                aria-label={common.close_dialog}
+                                                onclick={`document.getElementById('project-image-dialog-${project.id}').close()`}
+                                            >
+                                                <span aria-hidden="true">×</span>
+                                            </button>
+                                        </div>
+                                        <form method="dialog" class="modal-backdrop">
+                                            <button>{common.close_dialog}</button>
+                                        </form>
+                                    </dialog>
                                     <div class="tech-container">
                                         <MonitorIcon width={14} height={14} class="text-neutral-400 shrink-0 mt-0.5" />
                                         <div class="min-w-0 flex-1">
@@ -88,13 +130,16 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
                                         </div>
                                     </div>
                                 </div>
+                                <div class="info-section project-outcome">
+                                    <h3 class="section-title text-muted-label">{common.project_result_title}</h3>
+                                    <p class="project-paragraph text-body-content">{project.outcome}</p>
+                                </div>
                             </div>
                             <div class="card-footer">
                                 <div class="footer-meta">
                                     <PinIcon width={14} height={14} class="shrink-0 text-neutral-400" />
                                     <div class="meta-inline-flow">
-                                        <span class="font-medium text-showcase">{project.showcased_at}</span>
-                                        <span class="text-location">({project.location})</span>
+                                        <span class="text-location">{project.location}</span>
                                         <span class="hidden md:inline text-bullet-separator">•</span>
                                         <Badge class="badge-warning font-semibold badge-sm">{project.period}</Badge>
                                     </div>
@@ -159,7 +204,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     :global(html[data-theme="dark"]) .primary-text { @apply text-accent; }
 
     .projects-layout {
-        @apply grid grid-cols-1 gap-6 px-3 sm:px-5 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,0.32fr)] lg:items-start lg:px-10;
+        @apply grid grid-cols-1 gap-6 px-0 sm:px-3 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,0.5fr)] lg:items-start lg:px-10;
     }
     .projects-list {
         @apply order-2 min-w-0 lg:order-1;
@@ -343,10 +388,10 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
 
     .card-header {
         @apply relative flex items-start gap-4 p-5 select-none sm:p-6;
-        padding-right: 4.5rem;
+        padding-right: 3.5rem;
         cursor: pointer;
     }
-    .header-text-container { @apply flex min-w-0 grow flex-col gap-2; }
+    .header-text-container { @apply flex min-w-0 grow flex-col gap-3; }
     .project-header-meta {
         @apply flex flex-wrap items-center justify-start gap-x-3 gap-y-2;
         opacity: 0.68;
@@ -381,6 +426,21 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     .project-year {
         @apply inline-block font-mono text-[9px] font-semibold tracking-wide text-base-content/60 tabular-nums;
         line-height: 1.3;
+    }
+    .project-showcase-meta {
+        @apply m-0 flex flex-wrap items-baseline gap-x-2 gap-y-1;
+        padding-top: 0.75rem;
+        border-top: 1px solid color-mix(in srgb, var(--color-primary) 18%, transparent);
+    }
+    .project-showcase-label {
+        @apply font-mono text-[9px] font-bold uppercase tracking-[0.1em];
+        color: var(--color-primary);
+    }
+    :global(html[data-theme="dark"]) .project-showcase-label {
+        color: var(--color-accent);
+    }
+    .project-showcase-name {
+        @apply text-xs font-semibold leading-relaxed text-base-content;
     }
     .project-card:is(:hover, :has(input:checked), :has(input:focus-visible)) :is(.project-index, .project-year, .owner-text, .project-era-label) {
         color: var(--color-primary);
@@ -439,8 +499,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
         font-family: var(--font-display);
     }
     .summary {
-        @apply line-clamp-2 max-w-3xl text-sm leading-6 text-base-content transition-colors duration-300;
-        max-width: 62ch;
+        @apply max-w-full whitespace-nowrap text-xs leading-5 text-base-content transition-colors duration-300;
     }
     .owner-text {
         @apply block truncate text-[11px] font-bold uppercase tracking-[0.12em];
@@ -460,14 +519,14 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
         visibility: hidden;
     }
     .body-grid {
-        @apply grid gap-6 pt-2;
+        @apply grid gap-5 pt-2;
         grid-template-columns: minmax(0, 1fr);
     }
 
-    .text-column { @apply flex min-w-0 flex-col gap-5; }
+    .text-column { @apply flex min-w-0 flex-col gap-4; }
     .info-section {
         border-top: 1px solid color-mix(in srgb, var(--color-base-content) 10%, transparent);
-        padding-top: 1rem;
+        padding-top: 0.85rem;
     }
     .section-title {
         @apply m-0 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.12em] text-neutral-600;
@@ -479,25 +538,92 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
         background-color: var(--color-primary);
         content: "";
     }
+    .info-section .section-title {
+        @apply m-0 flex items-center text-[10px] font-bold uppercase tracking-[0.14em] text-neutral-600;
+    }
     :global(html[data-theme="dark"]) .section-title { @apply text-gray-200; }
-    :global(html[data-theme="dark"]) .section-title::before { background-color: var(--color-accent); }
+    .project-outcome {
+        border-top-color: color-mix(in srgb, var(--color-primary) 28%, transparent);
+        background-color: color-mix(in srgb, var(--color-primary) 4%, var(--color-base-100));
+        padding: 0.9rem 1.1rem;
+        border-radius: 0.875rem;
+    }
+    :global(html[data-theme="dark"]) .project-outcome {
+        border-top-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
+        background-color: color-mix(in srgb, var(--color-accent) 5%, var(--color-base-200));
+    }
 
     .project-paragraph {
-        @apply text-[15px] leading-7 font-normal text-neutral-600;
-        margin: 0.625rem 0 0;
+        @apply text-[15px] leading-6 font-normal text-neutral-600;
+        margin: 0.5rem 0 0;
     }
     :global(html[data-theme="dark"]) .project-paragraph { @apply text-gray-300; }
 
-    .media-column { @apply flex min-w-0 flex-col gap-5; }
+    .media-column { @apply flex min-w-0 flex-col gap-4; }
 
-    .industrial-matte-sheet {
-        @apply relative z-0 flex h-auto w-full items-center justify-center overflow-hidden rounded-2xl border border-neutral-200/70 bg-white p-2 transition-transform duration-300 sm:p-3;
+    .project-visual { @apply min-w-0; }
+    .project-image-trigger {
+        @apply flex w-full cursor-pointer flex-col rounded-2xl text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary;
     }
-    :global(html[data-theme="dark"]) .industrial-matte-sheet {
-        @apply border-neutral-800/80 bg-neutral-950;
+    :global(html[data-theme="dark"]) .project-image-trigger { @apply focus-visible:outline-accent; }
+
+    .project-image-thumbnail {
+        @apply relative z-0 flex aspect-[16/10] w-full items-center justify-center overflow-hidden rounded-xl border border-base-content/15 bg-base-200/50 transition-transform duration-300;
     }
-    :global(.industrial-matte-sheet img) {
-        @apply relative z-0 h-auto max-h-[360px] w-full rounded-xl object-contain transition-transform duration-500;
+    :global(.project-image-thumbnail img) {
+        @apply relative z-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02];
+    }
+    .project-image-zoom {
+        @apply absolute right-3 top-3 grid h-10 w-10 place-items-center rounded-full border border-base-300/80 bg-base-100/90 text-primary shadow-md backdrop-blur-sm;
+        transition: transform 180ms ease, color 180ms ease, border-color 180ms ease, background-color 180ms ease;
+    }
+    .project-image-zoom svg { @apply h-5 w-5; }
+    .project-image-trigger:hover .project-image-zoom { @apply scale-105 border-primary bg-base-100 text-primary; }
+    :global(html[data-theme="dark"]) .project-image-zoom { @apply border-base-300 bg-base-200 text-accent; }
+    :global(html[data-theme="dark"]) .project-image-trigger:hover .project-image-zoom { @apply border-accent text-accent; }
+
+    .project-image-dialog {
+        padding: 0;
+        border: 0;
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+        background: transparent;
+        animation: none;
+        transition: none;
+    }
+    .project-image-dialog::backdrop {
+        background: rgb(10 14 18 / 82%);
+        backdrop-filter: blur(6px);
+        animation: none;
+        transition: none;
+    }
+    .project-image-dialog-content {
+        @apply relative flex items-center justify-center;
+        max-width: min(70vw, 74rem);
+        max-height: 76dvh;
+    }
+    .project-image-dialog-stage { @apply m-0 flex items-center justify-center; max-width: 100%; max-height: 74dvh; }
+    :global(.project-image-dialog-stage img) {
+        @apply block rounded-xl border border-white/20 object-contain shadow-2xl;
+        max-width: min(68vw, 72rem);
+        max-height: 72dvh;
+        width: auto;
+        height: auto;
+    }
+    .project-image-dialog-close {
+        @apply grid h-11 w-11 cursor-pointer place-items-center rounded-full border border-white/40 bg-neutral-950/75 text-2xl font-light text-white shadow-lg backdrop-blur-md transition hover:bg-neutral-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white;
+        position: absolute;
+        z-index: 1;
+        top: 0.75rem;
+        right: 0.75rem;
+        line-height: 1;
+    }
+
+    @media (max-width: 767px) {
+        .project-image-dialog-content { max-width: calc(100vw - 2rem); max-height: 78dvh; }
+        .project-image-dialog-stage { max-width: 100%; max-height: 76dvh; }
+        :global(.project-image-dialog-stage img) { max-width: calc(100vw - 2rem); max-height: 74dvh; }
     }
 
     .chevron-icon {
@@ -516,7 +642,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     }
 
     .card-footer {
-        @apply mt-6 flex flex-col items-start justify-between gap-4 border-t border-neutral-200 pt-4 sm:flex-row sm:items-center;
+        @apply mt-5 flex flex-col items-start justify-between gap-4 border-t border-neutral-200 pt-4 sm:flex-row sm:items-center;
     }
     :global(html[data-theme="dark"]) .card-footer { @apply border-t border-neutral-800/60; }
 
@@ -540,19 +666,24 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     :global(html[data-theme="dark"]) .text-bullet-separator { @apply text-neutral-700; }
     figure { @apply w-full; }
 
-    @container project-list (min-width: 48rem) {
+    @container project-list (min-width: 36rem) {
         .body-grid {
-            grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-            gap: clamp(1.5rem, 3cqi, 2.5rem);
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+            gap: clamp(1.125rem, 2.5cqi, 1.75rem);
         }
+        .project-outcome { grid-column: 1 / -1; }
     }
 
     @container project-list (max-width: 40rem) {
-        .card-header { @apply gap-3 p-4; padding-right: 3.75rem; }
-        .project-toggle-indicator { @apply right-4 top-4 h-8 w-8; }
+        .card-header { @apply gap-3 px-3 py-4; padding-right: 3.25rem; }
+        .project-toggle-indicator { @apply right-3 top-4 h-8 w-8; }
+        .summary { @apply text-[11px]; }
         .card-body { @apply px-4 pb-4; }
         .body-grid { @apply gap-5; }
-        .tech-container { @apply p-3; }
+    }
+
+    @container project-list (max-width: 36rem) {
+        .project-image-thumbnail { @apply aspect-[16/10]; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -567,12 +698,17 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
         .owner-text,
         .title,
         .summary,
-        :global(.industrial-matte-sheet img) {
+        .project-image-zoom,
+        :global(.project-image-thumbnail img) {
             transition-duration: 0.01ms;
         }
 
         .workcase-card:hover,
         .project-card:hover {
+            transform: none;
+        }
+
+        .project-image-trigger:hover .project-image-zoom {
             transform: none;
         }
     }

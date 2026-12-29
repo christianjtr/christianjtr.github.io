@@ -50,6 +50,8 @@ const CommonTextSchema = z.object({
     compact_view: z.string(),
     laboratory: z.string(),
     project_result_title: z.string(),
+    project_visual: z.string(),
+    expand_image: z.string(),
     stack: z.string(),
     ai_button_text: z.string(),
     ai_copied_text: z.string(),
@@ -118,6 +120,7 @@ const SectionSkillsSchema = BaseSectionSchema.extend({});
 const SectionCredentialSchema = BaseSectionSchema.extend({});
 const SectionProjectsSchema = BaseSectionSchema.extend({
     case_studies_title: z.string(),
+    presented_at: z.string(),
 });
 const SectionExperimentsSchema = BaseSectionSchema.extend({
     github_cta: z.string(),

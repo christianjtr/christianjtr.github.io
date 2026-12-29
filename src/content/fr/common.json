@@ -37,6 +37,8 @@
         "compact_view": "Vue compacte",
         "laboratory": "Laboratoire",
         "project_result_title": "Résultats Clés",
+        "project_visual": "Visuel du projet",
+        "expand_image": "Agrandir l’image",
         "stack": "Domaines et outils",
         "abstract": "Résumé du Projet",
         "ai_button_text": "Envoyer à l'IA",
@@ -336,7 +338,7 @@
         "title": "Projets Phares",
         "subtitle": "Études de cas professionnelles, projets d’ingénierie et travaux présentés lors de conférences",
         "case_studies_title": "Études de cas professionnelles",
-        "presented_at": "Présenté à"
+        "presented_at": "Lieu de présentation"
     },
     "section_experiments": {
         "title": "Sélection de travaux",

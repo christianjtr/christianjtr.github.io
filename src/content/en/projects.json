@@ -22,7 +22,7 @@
         ],
         "contributions": "Collaborated with the engineering team to design and build an AR/MR application for visualizing sales trends and a chatbot interface that allowed users to query and explore data through natural interaction, integrated with Qlik Sense.",
         "overview": "The project combined augmented and mixed reality with a virtual assistant, so people without a technical background could explore large datasets and sales trends in a more intuitive way in Qlik Sense.",
-        "summary": "Explore sales trends through augmented reality and a Qlik Sense chatbot",
+        "summary": "Sales trends with AR and a Qlik Sense chatbot",
         "outcome": "I contributed to the UI and front end of an augmented-reality and chatbot demo for exploring sales data in Qlik Sense.",
         "era_label": "Earlier Engineering & Research"
     },
@@ -48,7 +48,7 @@
         ],
         "contributions": "Worked closely with geologists and geographers to design and implement an automated process for creating and editing KML/KMZ files, so everyday visualization did not depend on opening specialized GIS tools.",
         "overview": "The project simplified access to large volumes of geographical and hydrocarbon data, such as oil fields, geological formations, and infrastructure, that were usually locked in specialized software such as ArcGIS. It automated the creation and management of KML and KMZ files so wider teams could work with that information.",
-        "summary": "Explore geological and infrastructure data in Google Earth without GIS tools",
+        "summary": "Geology in Google Earth, without GIS tools",
         "outcome": "Automated creation and editing of KML/KMZ so geological and infrastructure data could be viewed in Google Earth without opening ArcGIS for every visualization.",
         "era_label": "Earlier Engineering & Research"
     },
@@ -78,7 +78,7 @@
         ],
         "contributions": "Collaborated with a multidisciplinary team of engineers, economists, geologists and geographers to design, develop and launch the platform. Focused on translating complex business and technical requirements into a usable application for executive-level analysis.",
         "overview": "SIPO is a web platform for strategic decision-making in the oil industry. It centralizes technical, economic, and geoscience data in one place, and combines interactive visualizations with Google Earth for real-time economic scenario analysis.",
-        "summary": "Analyze petroleum opportunities with integrated data and interactive maps",
+        "summary": "Oil opportunity analysis with integrated maps",
         "outcome": "Web application that brought technical, economic, and geoscience data into one place for economic scenario analysis, with interactive charts and Google Earth. I worked on the software and the data side with engineers, economists, geologists, and geographers.",
         "era_label": "Earlier Engineering & Research"
     }

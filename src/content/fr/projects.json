@@ -22,7 +22,7 @@
         ],
         "contributions": "J'ai collaboré avec l'équipe d'ingénierie pour concevoir et développer une application de réalité augmentée et mixte (AR/MR) dédiée à la visualisation des tendances de ventes, ainsi qu'une interface de chatbot pour interroger et explorer les données, intégrée à Qlik Sense.",
         "overview": "Le projet combinait réalité augmentée et mixte avec un assistant virtuel, pour que des personnes sans profil technique puissent explorer de grands volumes de données et des tendances de ventes de façon plus intuitive dans Qlik Sense.",
-        "summary": "Explorer les tendances de vente en réalité augmentée avec un chatbot Qlik Sense",
+        "summary": "Ventes en réalité augmentée avec chatbot",
         "outcome": "J'ai contribué au front-end d'une démo de réalité augmentée et d'un chatbot pour explorer des données de ventes dans Qlik Sense.",
         "era_label": "Ingénierie et recherche antérieures"
     },
@@ -48,7 +48,7 @@
         ],
         "contributions": "J'ai travaillé avec des géologues et des géographes pour concevoir et mettre en œuvre un processus automatisé de création et d'édition de fichiers KML/KMZ, afin que la visualisation courante ne dépende pas de l'ouverture d'outils SIG spécialisés.",
         "overview": "Le projet simplifiait l'accès à d'importants volumes de données géographiques et pétrolières, comme les champs pétrolifères, les formations géologiques et les infrastructures, d'habitude enfermés dans un logiciel spécialisé tel qu'ArcGIS. Il automatisait la création et la gestion de fichiers KML et KMZ pour que des équipes plus larges puissent utiliser ces informations.",
-        "summary": "Consulter les données géologiques et d’infrastructure dans Google Earth sans outil SIG",
+        "summary": "Données dans Google Earth, sans outils SIG",
         "outcome": "Automatisation de la création et de l'édition de fichiers KML/KMZ pour consulter des données géologiques et d'infrastructure dans Google Earth sans ouvrir ArcGIS à chaque visualisation.",
         "era_label": "Ingénierie et recherche antérieures"
     },
@@ -78,7 +78,7 @@
         ],
         "contributions": "J'ai collaboré avec une équipe multidisciplinaire d'ingénieurs, d'économistes, de géologues et de géographes pour concevoir, développer et lancer la plateforme. Je me suis concentré sur la traduction d'exigences métier et techniques complexes en une application utilisable pour l'analyse au niveau de la direction.",
         "overview": "SIPO est une plateforme web d'aide à la décision stratégique dans l'industrie pétrolière. Elle centralise les données techniques, économiques et géoscientifiques en un seul endroit, et associe des visualisations interactives à Google Earth pour analyser des scénarios économiques en temps réel.",
-        "summary": "Analyser les opportunités pétrolières avec des données intégrées et des cartes interactives",
+        "summary": "Opportunités pétrolières avec cartes intégrées",
         "outcome": "Application web qui rassemblait des données techniques, économiques et géoscientifiques pour l'analyse de scénarios économiques, avec des graphiques interactifs et Google Earth. J'ai travaillé sur le logiciel et les données avec des ingénieurs, des économistes, des géologues et des géographes.",
         "era_label": "Ingénierie et recherche antérieures"
     }
