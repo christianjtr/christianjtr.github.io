@@ -229,6 +229,7 @@
                     "tools": [
                         "TypeScript",
                         "React",
+                        "Next.js / Astro",
                         "Node.js",
                         "APIs REST et Webhooks",
                         "GraphQL",
@@ -251,9 +252,10 @@
                     "tools": [
                         "Architecture modulaire et monorepos",
                         "Intégration d'APIs et de services",
-                        "AWS (EC2, S3, CloudWatch, X-Ray)",
+                        "AWS (EC2, S3, CloudFront, CloudWatch, X-Ray)",
                         "GraphQL / WebSockets",
                         "Grafana / Sentry",
+                        "Docker / NGINX",
                         "Analyse des causes racines"
                     ]
                 },
@@ -271,6 +273,7 @@
                     "tools": [
                         "Claude / API Anthropic",
                         "OpenAI / Modèles GPT",
+                        "Google Gemini",
                         "MCP (Model Context Protocol)",
                         "Python",
                         "Agent Skills et orchestration",
@@ -293,6 +296,7 @@
                         "Figma",
                         "Jira / Linear",
                         "Notion",
+                        "Segment",
                         "Amplitude / Google Analytics",
                         "Power BI / Tableau"
                     ]
