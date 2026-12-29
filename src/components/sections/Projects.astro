@@ -73,27 +73,25 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
 
                                 <div class="media-column">
                                     <figure class="project-visual">
-                                        <button
-                                            type="button"
-                                            class="project-image-trigger group"
-                                            aria-haspopup="dialog"
-                                            aria-controls={`project-image-dialog-${project.id}`}
-                                            aria-label={`${common.expand_image}: ${project.title}`}
-                                            onclick={`document.getElementById('project-image-dialog-${project.id}').showModal()`}
-                                        >
-                                            <span class="project-image-thumbnail">
-                                                <AsyncImage
-                                                    imagePath={project.project_asset}
-                                                    title={project.title}
-                                                />
-                                                <span class="project-image-zoom" aria-hidden="true">
-                                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                                                        <circle cx="10.8" cy="10.8" r="6.8" />
-                                                        <path d="m16 16 4.5 4.5M10.8 7.5v6.6M7.5 10.8h6.6" />
-                                                    </svg>
-                                                </span>
-                                            </span>
-                                        </button>
+                                        <div class="project-image-thumbnail group">
+                                            <AsyncImage
+                                                imagePath={project.project_asset}
+                                                title={project.title}
+                                            />
+                                            <button
+                                                type="button"
+                                                class="project-image-zoom"
+                                                aria-haspopup="dialog"
+                                                aria-controls={`project-image-dialog-${project.id}`}
+                                                aria-label={`${common.expand_image}: ${project.title}`}
+                                                onclick={`document.getElementById('project-image-dialog-${project.id}').showModal()`}
+                                            >
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <circle cx="10.8" cy="10.8" r="6.8" />
+                                                    <path d="m16 16 4.5 4.5M10.8 7.5v6.6M7.5 10.8h6.6" />
+                                                </svg>
+                                            </button>
+                                        </div>
                                     </figure>
                                     <dialog
                                         id={`project-image-dialog-${project.id}`}
@@ -204,7 +202,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     :global(html[data-theme="dark"]) .primary-text { @apply text-accent; }
 
     .projects-layout {
-        @apply grid grid-cols-1 gap-6 px-0 sm:px-3 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,0.5fr)] lg:items-start lg:px-10;
+        @apply grid grid-cols-1 gap-6 px-3 sm:px-5 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,0.5fr)] lg:items-start lg:px-14;
     }
     .projects-list {
         @apply order-2 min-w-0 lg:order-1;
@@ -337,7 +335,6 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     }
 
     @media (min-width: 768px) and (max-width: 1023px) {
-        .projects-layout { @apply px-4; }
         .workcase-list { @apply grid-cols-2; }
     }
 
@@ -562,11 +559,6 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     .media-column { @apply flex min-w-0 flex-col gap-4; }
 
     .project-visual { @apply min-w-0; }
-    .project-image-trigger {
-        @apply flex w-full cursor-pointer flex-col rounded-2xl text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary;
-    }
-    :global(html[data-theme="dark"]) .project-image-trigger { @apply focus-visible:outline-accent; }
-
     .project-image-thumbnail {
         @apply relative z-0 flex aspect-[16/10] w-full items-center justify-center overflow-hidden rounded-xl border border-base-content/15 bg-base-200/50 transition-transform duration-300;
     }
@@ -574,13 +566,14 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
         @apply relative z-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02];
     }
     .project-image-zoom {
-        @apply absolute right-3 top-3 grid h-10 w-10 place-items-center rounded-full border border-base-300/80 bg-base-100/90 text-primary shadow-md backdrop-blur-sm;
+        @apply absolute right-3 top-3 grid h-10 w-10 cursor-pointer place-items-center rounded-full border border-base-300/80 bg-base-100/90 text-primary shadow-md backdrop-blur-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary;
         transition: transform 180ms ease, color 180ms ease, border-color 180ms ease, background-color 180ms ease;
     }
     .project-image-zoom svg { @apply h-5 w-5; }
-    .project-image-trigger:hover .project-image-zoom { @apply scale-105 border-primary bg-base-100 text-primary; }
+    .project-image-thumbnail:hover .project-image-zoom { @apply scale-105 border-primary bg-base-100 text-primary; }
     :global(html[data-theme="dark"]) .project-image-zoom { @apply border-base-300 bg-base-200 text-accent; }
-    :global(html[data-theme="dark"]) .project-image-trigger:hover .project-image-zoom { @apply border-accent text-accent; }
+    :global(html[data-theme="dark"]) .project-image-zoom:hover { @apply border-accent text-accent; }
+    :global(html[data-theme="dark"]) .project-image-zoom:focus-visible { @apply outline-accent; }
 
     .project-image-dialog {
         padding: 0;
@@ -621,6 +614,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
     }
 
     @media (max-width: 767px) {
+        .project-image-zoom { display: none; }
         .project-image-dialog-content { max-width: calc(100vw - 2rem); max-height: 78dvh; }
         .project-image-dialog-stage { max-width: 100%; max-height: 76dvh; }
         :global(.project-image-dialog-stage img) { max-width: calc(100vw - 2rem); max-height: 74dvh; }

@@ -218,7 +218,7 @@
                 {
                     "name": "Ingeniería de Producto",
                     "category": "coding",
-                    "description": "Interfaces React/TypeScript, APIs e integraciones listas para producción.",
+                    "description": "Construyo aplicaciones e integraciones para necesidades reales.",
                     "topics": [
                         "Aplicaciones web",
                         "APIs e integraciones",
@@ -241,7 +241,7 @@
                 {
                     "name": "Arquitectura de Sistemas",
                     "category": "systems",
-                    "description": "Monorepos, servicios en tiempo real y observabilidad en AWS y Grafana.",
+                    "description": "Conecto servicios y datos mediante arquitecturas fiables y modulares.",
                     "topics": [
                         "Arquitectura modular",
                         "Monorepos",
@@ -262,7 +262,7 @@
                 {
                     "name": "IA Agéntica",
                     "category": "ai",
-                    "description": "MCP, evaluación de RAG y flujos supervisados con agentes de código.",
+                    "description": "Exploro flujos de trabajo con IA agéntica y cómo llevar los prototipos prometedores a producción.",
                     "topics": [
                         "Integración de LLMs",
                         "Orquestación de agentes",
@@ -283,7 +283,7 @@
                 {
                     "name": "Estrategia de Negocio",
                     "category": "product",
-                    "description": "Discovery, priorización técnica y métricas ligadas a objetivos reales.",
+                    "description": "Alineo prioridades, clientes y métricas con objetivos de negocio.",
                     "topics": [
                         "Descubrimiento de clientes",
                         "Priorización",

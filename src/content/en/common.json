@@ -218,7 +218,7 @@
                 {
                     "name": "Product Engineering",
                     "category": "coding",
-                    "description": "React/TypeScript interfaces, APIs, and production integrations.",
+                    "description": "Build apps and integrations around real user needs.",
                     "topics": [
                         "Web applications",
                         "APIs and integrations",
@@ -241,7 +241,7 @@
                 {
                     "name": "Systems Architecture",
                     "category": "systems",
-                    "description": "Monorepos, real-time services, and observability across AWS and Grafana.",
+                    "description": "Connect services and data through reliable, modular systems.",
                     "topics": [
                         "Modular architecture",
                         "Monorepos",
@@ -262,7 +262,7 @@
                 {
                     "name": "Agentic AI",
                     "category": "ai",
-                    "description": "MCP tooling, RAG evaluation, and human-reviewed coding-agent workflows.",
+                    "description": "Exploring agentic AI workflows and how to take promising prototypes into production.",
                     "topics": [
                         "LLM integration",
                         "Agent orchestration",
@@ -283,7 +283,7 @@
                 {
                     "name": "Business Strategy",
                     "category": "product",
-                    "description": "Discovery, technical prioritization, and metrics tied to business goals.",
+                    "description": "Align priorities, customers, and metrics with business goals.",
                     "topics": [
                         "Customer discovery",
                         "Prioritization",

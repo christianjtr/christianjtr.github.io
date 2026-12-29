@@ -67,6 +67,12 @@ const { common } = (commonData?.data as AboutMeData) || {};
         scrollbar-gutter: stable;
     }
 
+    @media (max-width: 639px) {
+        .workcase-modal-box :global(.app-modal-title) {
+            font-size: 1.25rem;
+        }
+    }
+
     .workcase-modal-meta {
         @apply mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm leading-relaxed text-base-content/60;
     }

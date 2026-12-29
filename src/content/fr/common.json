@@ -218,7 +218,7 @@
                 {
                     "name": "Ingénierie Produit",
                     "category": "coding",
-                    "description": "Interfaces React/TypeScript, API et intégrations en production.",
+                    "description": "Je construis des applications et des intégrations pour des besoins réels.",
                     "topics": [
                         "Applications web",
                         "APIs et intégrations",
@@ -241,7 +241,7 @@
                 {
                     "name": "Architecture Système",
                     "category": "systems",
-                    "description": "Monorepos, services temps réel et observabilité sous AWS et Grafana.",
+                    "description": "Je relie services et données dans des systèmes fiables et modulaires.",
                     "topics": [
                         "Architecture modulaire",
                         "Monorepos",
@@ -262,7 +262,7 @@
                 {
                     "name": "IA Agentique",
                     "category": "ai",
-                    "description": "MCP, évaluation de RAG et workflows supervisés pour agents de code.",
+                    "description": "J’explore les workflows d’IA agentique et la manière de faire évoluer des prototypes prometteurs vers la production.",
                     "topics": [
                         "Intégration de LLMs",
                         "Orchestration d'agents",
@@ -283,7 +283,7 @@
                 {
                     "name": "Stratégie Métier",
                     "category": "product",
-                    "description": "Discovery, priorisation technique et indicateurs liés au métier.",
+                    "description": "J’aligne priorités, clients et indicateurs sur les objectifs métier.",
                     "topics": [
                         "Découverte client",
                         "Priorisation",
