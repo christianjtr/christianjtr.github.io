@@ -10,6 +10,7 @@
         "project_asset": "/src/assets/images/ar_project.webp",
         "owner": "© SDG Group",
         "url": "https://cdn2.hubspot.net/hubfs/4041825/SDG_Group_Augmented_Intelligence.pdf",
+        "cta_label": "Abrir PDF (SDG)",
         "period": "Mayo 2019",
         "contribute_as": "Ingeniero de Software Frontend",
         "technologies": [
@@ -20,7 +21,7 @@
             "AR.js"
         ],
         "contributions": "Colaboré con el equipo de ingeniería en el diseño y desarrollo de una aplicación de realidad aumentada y mixta (AR/MR) para la visualización de tendencias de ventas, y de una interfaz de chatbot para consultar y explorar datos, integrada con Qlik Sense.",
-        "overview": "El proyecto combinaba realidad aumentada y mixta con un asistente virtual, para que personas sin perfil técnico pudieran explorar grandes volúmenes de datos y tendencias de ventas de una forma más intuitiva, dentro del ecosistema de Qlik Sense.",
+        "overview": "El proyecto combinaba realidad aumentada y mixta con un asistente virtual, para que personas sin perfil técnico pudieran explorar grandes volúmenes de datos y tendencias de ventas de una forma más intuitiva en Qlik Sense.",
         "summary": "Explorar tendencias de ventas con realidad aumentada y un chatbot en Qlik Sense",
         "outcome": "Contribuí al front-end de una demo de realidad aumentada y de un chatbot para explorar datos de ventas en Qlik Sense.",
         "era_label": "Ingeniería e investigación anteriores"
@@ -36,6 +37,7 @@
         "project_asset": "/src/assets/images/kml_project.webp",
         "owner": "© Petróleos de Venezuela (PDVSA)",
         "url": "https://www.ign.gob.ar/Novedades/FinalizoElSextoCongresoDeLaCienciaCartogr%C3%A1fica.",
+        "cta_label": "Ver nota del congreso",
         "period": "Junio 2012",
         "contribute_as": "Ingeniero de Producto (I+D)",
         "technologies": [
@@ -61,6 +63,7 @@
         "project_asset": "/src/assets/images/sipo_project.webp",
         "owner": "© Petróleos de Venezuela (PDVSA)",
         "url": "https://www.searchanddiscovery.com/pdfz/documents/2011/40798garcia/ndx_garcia.pdf.html",
+        "cta_label": "Ver artículo en AAPG",
         "period": "Agosto 2011",
         "contribute_as": "Desarrollador de Software · Ingeniería de Datos",
         "technologies": [

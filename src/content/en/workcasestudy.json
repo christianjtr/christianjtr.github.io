@@ -44,7 +44,7 @@
         "contributions": [
             "Co-led the TypeScript migration, improving end-to-end type safety and modernizing the data layer with TanStack Query",
             "Drove monorepo adoption to reduce cross-repository integration friction and version inconsistencies",
-            "Simplified dependency management and removed complex DTO/mapper layers to streamline feature delivery"
+            "Simplified dependency management and removed complex DTO/mapper layers to speed up feature delivery"
         ],
         "display": true
     },

@@ -133,8 +133,8 @@
         "greeting": "Te doy la bienvenida, soy",
         "my_name": "Christian José Torrealba Rondón<span class='text-accent text-3xl'>.</span>",
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
-        "about_me_title": "Conecto negocio, sistemas e IA agéntica para construir soluciones útiles.",
-        "about_me": "Aplico el pensamiento sistémico a la ingeniería de producto; para conectar necesidades de negocio y operación con software, integraciones y entregas fiables. Estoy extendiendo ese enfoque a la IA agéntica y explorando el camino de los prototipos a producción.",
+        "about_me_title": "Convierto problemas operativos en software claro y entregas fiables.",
+        "about_me": "Vengo de Ingeniería de Sistemas y paso la mayor parte del tiempo entre producto, código e integraciones. Hoy llevo esa misma práctica a flujos con agentes de IA, probando qué aguanta fuera de un prototipo.",
         "systems_thinking_mindset": "Ingeniero de software orientado a producto",
         "summary": "Ingeniero orientado a producto con formación en <strong>Ingeniería de Sistemas</strong>. Convierto retos de negocio en productos digitales, integraciones y soluciones con IA agéntica.",
         "availability": "Abierto a oportunidades de reubicación y consultoría",
@@ -216,7 +216,7 @@
                 {
                     "name": "Ingeniería de Producto",
                     "category": "coding",
-                    "description": "Construyo aplicaciones e integraciones para necesidades reales.",
+                    "description": "Interfaces React/TypeScript, APIs e integraciones listas para producción.",
                     "topics": [
                         "Aplicaciones web",
                         "APIs e integraciones",
@@ -238,7 +238,7 @@
                 {
                     "name": "Arquitectura de Sistemas",
                     "category": "systems",
-                    "description": "Conecto servicios y datos mediante arquitecturas fiables y modulares.",
+                    "description": "Monorepos, servicios en tiempo real y observabilidad en AWS y Grafana.",
                     "topics": [
                         "Arquitectura modular",
                         "Monorepos",
@@ -258,7 +258,7 @@
                 {
                     "name": "IA Agéntica",
                     "category": "ai",
-                    "description": "Exploro flujos de trabajo con IA agéntica y cómo llevar los prototipos prometedores a producción.",
+                    "description": "MCP, evaluación de RAG y flujos supervisados con agentes de código.",
                     "topics": [
                         "Integración de LLMs",
                         "Orquestación de agentes",
@@ -278,7 +278,7 @@
                 {
                     "name": "Estrategia de Negocio",
                     "category": "product",
-                    "description": "Alineo prioridades, clientes y métricas con objetivos de negocio.",
+                    "description": "Discovery, priorización técnica y métricas ligadas a objetivos reales.",
                     "topics": [
                         "Descubrimiento de clientes",
                         "Priorización",

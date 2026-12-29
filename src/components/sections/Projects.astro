@@ -101,7 +101,7 @@ const { data: workcases } = workcaseData as { data: WorkCaseStudy[] };
                                 </div>
                                 <div class="footer-action-wrapper">
                                     <LinkButton href={project.url} class="view-more-button" target="_blank" rel="noopener noreferrer" displayDefaultIcon>
-                                        {common.view_more}
+                                        {project.cta_label ?? common.view_more}
                                     </LinkButton>
                                 </div>
                             </div>

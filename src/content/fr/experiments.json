@@ -3,7 +3,7 @@
         "id": "tool-development-workflow",
         "pinnedOrder": 1,
         "section": "experiments",
-        "title": "Development Workflow — Un workflow de développement avec validation humaine pour les agents de code",
+        "title": "Development Workflow",
         "description": "Une Agent Skill open source qui fournit aux agents un workflow de dépôt cohérent et supervisé, réunissant pratiques Git, contexte persistant et travail parallèle. Des validations explicites laissent aux personnes le contrôle des plans, des modifications et des déploiements. Compatible avec Claude Code, Codex, OpenCode et Antigravity.",
         "image": "/src/assets/images/experiments/development-workflow.jpeg",
         "tags": [
@@ -25,7 +25,7 @@
         "id": "experiment-rag-three-ways",
         "pinnedOrder": 3,
         "section": "experiments",
-        "title": "RAG: Three Ways — Une expérience contrôlée de retrieval",
+        "title": "RAG: Three Ways",
         "description": "Une expérience de retrieval pour RAG comparant PostgreSQL + pgvector, MongoDB Atlas Local et Qdrant dans des conditions identiques. Le corpus, la stratégie de découpage, les embeddings ONNX locaux et le contrat HTTP sont communs aux trois moteurs. Le projet comprend une évaluation sur 30 requêtes et une présentation pédagogique interactive expliquant l'architecture, le processus de recherche et les compromis techniques.",
         "image": "/src/assets/images/experiments/rag-3-ways.webp",
         "tags": [
@@ -46,7 +46,7 @@
         "id": "experiment-tasklane-local-first-kanban",
         "pinnedOrder": 5,
         "section": "experiments",
-        "title": "Tasklane — tableau Kanban local-first",
+        "title": "Tasklane",
         "description": "Un tableau Kanban local-first pour organiser projets et tâches directement dans le navigateur, sans compte, serveur ni synchronisation cloud. Les données sont stockées localement dans IndexedDB via Dexie, avec navigation au clavier, gestion des thèmes et sauvegarde portable en JSON.",
         "image": "/src/assets/images/experiments/tasklane.webp",
         "tags": [
@@ -93,7 +93,7 @@
         "id": "experiment-data-visualization-error-reporting-chart",
         "pinnedOrder": 6,
         "section": "experiments",
-        "title": "Vitalscope — tableau de bord Web Vitals et santé de la passerelle",
+        "title": "Vitalscope",
         "description": "Un tableau de bord auto-hébergé qui réunit la disponibilité du site, Google PageSpeed et les Web Vitals des utilisateurs, ainsi que l’état de la passerelle backend. Il prend en charge des agents navigateur et Node.js, l’ingestion sécurisée de métriques et la création automatique de panneaux ; le projet est en développement actif.",
         "image": "/src/assets/images/experiments/vitalscope.webp",
         "tags": [
@@ -310,7 +310,7 @@
         "id": "tool-ai-interview-companion",
         "pinnedOrder": 2,
         "section": "experiments",
-        "title": "AI Interview Companion — Un workflow humain pour les entretiens techniques assistés par l'IA",
+        "title": "AI Interview Companion",
         "description": "Une CLI open source qui aide les candidats à aborder les entretiens techniques assistés par l'IA avec un workflow ciblé. Elle recueille le type d'exercice et le temps disponible, puis génère un prompt adapté à l'agent de programmation déjà utilisé. Elle comprend des notes de session facultatives, des playbooks d'ingénierie et un mode pratique pour générer et résoudre des exercices réalistes. Le candidat conserve le contrôle des décisions, de l'implémentation et de la livraison.",
         "image": "/src/assets/images/experiments/ai-interview-companion.jpeg",
         "tags": [

@@ -16,6 +16,7 @@ export const ProjectSchema = z.object({
     project_asset: z.string(),
     owner: z.string(),
     url: z.url().nullable().optional(),
+    cta_label: z.string().optional(),
     period: z.string(),
     location: z.string(),
     contribute_as: z.string(),
