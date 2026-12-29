@@ -17,7 +17,7 @@ const statusCopy = {
     in_progress: common.in_progress,
     evaluation: common.evaluation,
 };
-const isLiveStatus = Boolean(experiment.status);
+const isLiveStatus = experiment.status === 'in_progress';
 ---
 
 <div

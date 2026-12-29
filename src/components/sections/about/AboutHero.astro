@@ -17,7 +17,6 @@ const { sectionAbout, activeAvatar } = Astro.props;
     <div class="about-grid-mark" aria-hidden="true">
         <svg viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M0 20h400M0 80h400M0 140h400M60 0v200M180 0v200M300 0v200" stroke="currentColor" stroke-width="1"/>
-            <circle cx="180" cy="80" r="4" class="fill-accent animate-ping" />
             <circle cx="180" cy="80" r="3" class="fill-accent" />
         </svg>
     </div>
@@ -376,21 +375,11 @@ const { sectionAbout, activeAvatar } = Astro.props;
     }
 
     .avatar-message__status {
-        position: relative;
         width: 0.5rem;
         height: 0.5rem;
         flex: 0 0 auto;
         border-radius: 50%;
         background: var(--color-accent);
-    }
-
-    .avatar-message__status::after {
-        position: absolute;
-        inset: -0.1rem;
-        border-radius: inherit;
-        background: var(--color-accent);
-        content: "";
-        animation: avatar-status-ping 1.8s ease-out infinite;
     }
 
     .text-slider-mask {
@@ -423,11 +412,6 @@ const { sectionAbout, activeAvatar } = Astro.props;
 
     @keyframes orbit-dot-pulse {
         to { opacity: 0.55; transform: scale(0.75); }
-    }
-
-    @keyframes avatar-status-ping {
-        0% { opacity: 0.65; transform: scale(1); }
-        100% { opacity: 0; transform: scale(2.5); }
     }
 
     @keyframes slideText {
@@ -482,8 +466,7 @@ const { sectionAbout, activeAvatar } = Astro.props;
     }
 
     @media (prefers-reduced-motion: reduce) {
-        .text-slider,
-        .avatar-message__status::after {
+        .text-slider {
             animation: none;
         }
     }
