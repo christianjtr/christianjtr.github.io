@@ -135,7 +135,7 @@
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
         "about_me_title": "J’aide les équipes à transformer les problèmes métier en solutions concrètes.",
         "about_me": "L’essentiel de mon travail consiste à faire fonctionner ensemble produit, code et intégrations, en traduisant des besoins flous en logiciels fiables au quotidien. J’applique désormais cette même approche aux flux d’IA, pour tester ce qui tient dans la durée au-delà du prototype.",
-        "systems_thinking_mindset": "Ingénieur logiciel orienté produit",
+        "systems_thinking_mindset": "Ingénieur orienté produit",
         "summary": "Ingénieur orienté produit, de formation en <strong>génie des systèmes</strong>. Je traduis les enjeux métier en produits numériques, intégrations et solutions d'IA agentique.",
         "availability": "Ouvert aux opportunités de mobilité géographique et de conseil",
         "hobbies_title": "Loisirs",
@@ -335,7 +335,8 @@
     "section_projects": {
         "title": "Projets Phares",
         "subtitle": "Études de cas professionnelles, projets d’ingénierie et travaux présentés lors de conférences",
-        "case_studies_title": "Études de cas professionnelles"
+        "case_studies_title": "Études de cas professionnelles",
+        "presented_at": "Présenté à"
     },
     "section_experiments": {
         "title": "Sélection de travaux",

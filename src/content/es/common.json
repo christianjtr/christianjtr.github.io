@@ -135,7 +135,7 @@
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
         "about_me_title": "Ayudo a los equipos a convertir problemas de negocio en soluciones prácticas.",
         "about_me": "La mayor parte de mi trabajo consiste en hacer que producto, código e integraciones funcionen juntos, convirtiendo requisitos difusos en software fiable para el día a día. Ahora estoy aplicando ese mismo enfoque en flujos de IA, probando qué se sostiene más allá de un prototipo.",
-        "systems_thinking_mindset": "Ingeniero de software orientado a producto",
+        "systems_thinking_mindset": "Ingeniero orientado a producto",
         "summary": "Ingeniero orientado a producto con formación en <strong>Ingeniería de Sistemas</strong>. Convierto retos de negocio en productos digitales, integraciones y soluciones con IA agéntica.",
         "availability": "Abierto a oportunidades de reubicación y consultoría",
         "hobbies_title": "Aficiones",
@@ -335,7 +335,8 @@
     "section_projects": {
         "title": "Proyectos Destacados",
         "subtitle": "Casos profesionales, proyectos de ingeniería y trabajos presentados en congresos",
-        "case_studies_title": "Casos de estudio profesionales"
+        "case_studies_title": "Casos de estudio profesionales",
+        "presented_at": "Presentado en"
     },
     "section_experiments": {
         "title": "Selección de Trabajos",

@@ -135,7 +135,7 @@
         "my_name_template": "Christian José <br><span class='text-[0.85em] font-medium tracking-wide inline-block mt-1'>Torrealba Rondón<span class='text-accent'>.</span></span>",
         "about_me_title": "I help teams turn business problems into practical solutions.",
         "about_me": "Most of my work is about getting products, code and integrations to work together, turning vague requirements into reliable software for everyday use. I'm now using the same approach with AI flows, testing what can be sustained beyond a prototype.",
-        "systems_thinking_mindset": "Product-minded Software Engineer",
+        "systems_thinking_mindset": "Product-minded Engineer",
         "summary": "Product-minded engineer with a <strong>Systems Engineering background</strong>. I turn business challenges into digital products, integrations, and agentic AI solutions.",
         "availability": "Open to relocation / consulting opportunities",
         "hobbies_title": "Hobbies",
@@ -335,7 +335,8 @@
     "section_projects": {
         "title": "Featured Projects",
         "subtitle": "Professional case studies, selected engineering projects, and conference presentations",
-        "case_studies_title": "Professional Case Studies"
+        "case_studies_title": "Professional Case Studies",
+        "presented_at": "Presented at"
     },
     "section_experiments": {
         "title": "Selected Works",
